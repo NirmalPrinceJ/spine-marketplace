@@ -12,8 +12,16 @@
     "5": "executable",
     "6": "operationally-verified"
   },
+  "predicates": {
+    "contract-verified": "The observed tool or operation set matches the published contract.",
+    "tenant-isolation": "A second tenant was refused access to this resource.",
+    "governance-enforced": "A disallowed operation was blocked by policy, not by the client.",
+    "readback-verified": "The provider result was read back and reconciled, not merely accepted.",
+    "credential-scope": "The credential was shown to be tenant-scoped and independently revocable.",
+    "usage-recorded": "The invocation produced a usage record attributable to the tenant."
+  },
   "requirements": {
-    "byKind": {
+    "levelByKind": {
       "mcp": 5,
       "connector": 5,
       "agent": 5,
@@ -26,10 +34,52 @@
       "provider": 4,
       "model": 5
     },
-    "byProfile": {
+    "levelByProfile": {
       "development": 3,
       "customer_zero": 4,
       "external": 5
+    },
+    "predicatesByKind": {
+      "mcp": [
+        "contract-verified"
+      ],
+      "connector": [
+        "tenant-isolation"
+      ],
+      "capability": [
+        "governance-enforced"
+      ],
+      "workflow": [
+        "governance-enforced",
+        "readback-verified"
+      ],
+      "agent": [
+        "governance-enforced"
+      ],
+      "provider": [
+        "credential-scope"
+      ],
+      "model": [
+        "usage-recorded"
+      ],
+      "service": [
+        "tenant-isolation"
+      ],
+      "plugin": [
+        "credential-scope"
+      ],
+      "package": [],
+      "skill": []
+    },
+    "predicatesByProfile": {
+      "development": [],
+      "customer_zero": [
+        "tenant-isolation"
+      ],
+      "external": [
+        "tenant-isolation",
+        "readback-verified"
+      ]
     }
   },
   "note": "Installable means the bound evidence reaches the level this listing kind requires for that audience. Discovery, deployment and authentication are not installation, and none of these levels is an authorization or a business outcome.",

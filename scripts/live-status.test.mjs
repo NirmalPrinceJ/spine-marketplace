@@ -17,8 +17,11 @@ const listings = [
   ...external.shelves.flatMap((shelf) => shelf.packages.map((pkg) => ({ ...pkg, market: "external" }))),
 ];
 
+const ALL_PREDICATES = ["contract-verified", "tenant-isolation", "governance-enforced",
+  "readback-verified", "credential-scope", "usage-recorded"];
 const proof = (overrides = {}) => ({
   id: "p",
+  predicates: ALL_PREDICATES,
   kind: "platform-endpoint",
   url: "https://example.test",
   expect: [200],
@@ -54,7 +57,7 @@ test("every committed probe states its level, window and validated outcome", () 
 });
 
 test("an mcp listing cannot be installed from tools/list alone", () => {
-  const discovery = buildLiveStatus({ proofs: doc([proof({ level: 3, covers: ["a"] })]), packages: [pkg()] });
+  const discovery = buildLiveStatus({ proofs: doc([proof({ level: 3, covers: ["a"], predicates: [] })]), packages: [pkg()] });
   assert.equal(discovery.assign.get("a").evidenceLevel, 3);
   assert.deepEqual(discovery.assign.get("a").installableFor, []);
   assert.equal(discovery.live.length, 0, "authentication is not execution");
@@ -131,6 +134,65 @@ test("the gate refuses claims its evidence cannot support", () => {
   assert.throws(
     () => buildLiveStatus({ proofs: doc([proof()]), packages: [pkg({ kind: "unknown-kind" })] }),
     /No evidence requirement for kind/,
+  );
+});
+
+test("levels do not authorize: predicates must be evidenced separately", () => {
+  const mcp = pkg(); // kind mcp requires contract-verified
+  const bare = buildLiveStatus({ proofs: doc([proof({ level: 5, covers: ["a"], predicates: [] })]), packages: [mcp] });
+  assert.equal(bare.assign.get("a").evidenceLevel, 5);
+  assert.deepEqual(bare.assign.get("a").installableFor, [], "an invocation alone proves no contract");
+  assert.deepEqual(bare.assign.get("a").missingPredicates, ["contract-verified", "tenant-isolation", "readback-verified"]);
+
+  const contract = buildLiveStatus({
+    proofs: doc([proof({ level: 5, covers: ["a"], predicates: ["contract-verified"] })]),
+    packages: [mcp],
+  });
+  assert.deepEqual(contract.assign.get("a").installableFor, ["development"], "customer audiences need isolation evidence");
+  assert.deepEqual(contract.assign.get("a").missingPredicates, ["tenant-isolation", "readback-verified"]);
+
+  const isolated = buildLiveStatus({
+    proofs: doc([proof({ level: 5, covers: ["a"], predicates: ["contract-verified", "tenant-isolation"] })]),
+    packages: [mcp],
+  });
+  assert.deepEqual(isolated.assign.get("a").installableFor, ["development", "customer_zero"]);
+  assert.deepEqual(isolated.assign.get("a").missingPredicates, ["readback-verified"]);
+
+  const readback = buildLiveStatus({
+    proofs: doc([proof({ level: 5, covers: ["a"], predicates: ["contract-verified", "tenant-isolation", "readback-verified"] })]),
+    packages: [mcp],
+  });
+  assert.deepEqual(readback.assign.get("a").installableFor, ["development", "customer_zero", "external"]);
+  assert.deepEqual(readback.assign.get("a").missingPredicates, []);
+});
+
+test("a workflow needs governance and readback, not only a level", () => {
+  const workflow = pkg({ id: "wf", kind: "workflow" });
+  const executed = buildLiveStatus({ proofs: doc([proof({ level: 6, covers: ["wf"], predicates: [] })]), packages: [workflow] });
+  assert.deepEqual(executed.assign.get("wf").installableFor, [], "an execution without governance evidence installs nothing");
+  const governed = buildLiveStatus({
+    proofs: doc([proof({ level: 6, covers: ["wf"], predicates: ["governance-enforced", "readback-verified", "tenant-isolation"] })]),
+    packages: [workflow],
+  });
+  assert.deepEqual(governed.assign.get("wf").installableFor, ["development", "customer_zero", "external"]);
+});
+
+test("predicates accumulate across proofs and unknown ones are refused", () => {
+  const mcp = pkg();
+  const split = buildLiveStatus({
+    proofs: doc([
+      proof({ id: "p1", level: 5, covers: ["a"], predicates: ["contract-verified"] }),
+      proof({ id: "p2", level: 4, covers: ["a"], predicates: ["tenant-isolation", "readback-verified"] }),
+    ]),
+    packages: [mcp],
+  });
+  assert.equal(split.assign.get("a").evidenceLevel, 5, "the highest level wins");
+  assert.deepEqual(split.assign.get("a").evidencePredicates, ["contract-verified", "readback-verified", "tenant-isolation"]);
+  assert.deepEqual(split.assign.get("a").installableFor, ["development", "customer_zero", "external"]);
+
+  assert.throws(
+    () => buildLiveStatus({ proofs: doc([proof({ level: 5, predicates: ["vibes-are-good"] })]), packages: [mcp] }),
+    /unknown predicate/,
   );
 });
 

@@ -26,6 +26,7 @@ test("a rejected credential records a failure that covers nothing", async () => 
   assert.equal(proof.ok, false);
   assert.equal(proof.status, 401);
   assert.deepEqual(proof.covers, []);
+  assert.deepEqual(proof.predicates ?? [], [], "a rejected credential proves no predicate");
   assert.equal(proof.error, "invalid_token: Bearer token required");
   assert(!JSON.stringify(proof).includes("not-a-real-token"), "the credential must never reach the evidence");
 });
@@ -55,6 +56,7 @@ test("a completed handshake covers the tool listing and reports contract drift",
   assert.equal(proof.toolCount, 2);
   assert.equal(proof.sessionEstablished, true);
   assert.match(proof.contractDrift, /lists 29 tools; the server listed 2/u);
+  assert.deepEqual(proof.predicates, [], "a drifted surface does not verify the contract");
   assert.deepEqual(calls.map((c) => c.method), ["initialize", "notifications/initialized", "tools/list"]);
   assert.equal(calls[2].session, "sess-1", "the session id is carried from initialize");
   assert(!JSON.stringify(proof).includes("secret-token"));

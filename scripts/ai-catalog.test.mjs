@@ -77,9 +77,11 @@ test("every generated listing still satisfies the package contract after assignm
 
 test("providers need a bound credential and models need an invocation", () => {
   const doc = (probes) => ({ version: "spine-marketplace-live-proofs.v1", checkedAt: proofs.checkedAt, proofs: probes, counts: {} });
+  const ALL = ["contract-verified", "tenant-isolation", "governance-enforced",
+    "readback-verified", "credential-scope", "usage-recorded"];
   const p = (level) => ({
     id: "p", kind: "platform-endpoint", url: "https://example.test", expect: [200], status: 200, ok: true,
-    latencyMs: 1, proves: "observed", covers: ["x"], level, ttlHours: 24,
+    latencyMs: 1, proves: "observed", covers: ["x"], level, predicates: ALL, ttlHours: 24,
     expiresAt: new Date(Date.parse(proofs.checkedAt) + 3600_000).toISOString(),
   });
   const provider = { id: "x", market: "external", kind: "provider", category: "AI providers" };

@@ -138,6 +138,8 @@ for (const group of [...externalShelves, ...internalGroups]) {
     pkg.liveState = state.liveState;
     pkg.installable = state.installable;
     pkg.evidenceLevel = state.evidenceLevel;
+    if (state.evidencePredicates.length > 0) pkg.evidencePredicates = state.evidencePredicates;
+    if (state.missingPredicates.length > 0) pkg.missingPredicates = state.missingPredicates;
     if (state.installableFor.length > 0) pkg.installableFor = state.installableFor;
     if (state.liveProofs.length > 0) pkg.liveProofs = state.liveProofs;
   }
@@ -319,7 +321,7 @@ function compact(pkg) {
   const keys = [
     "id", "name", "kind", "published", "connected", "source", "platformId", "aliases", "domainSlug",
     "domainId", "surfaceSlug", "delivery", "profiles", "liveState", "installable", "installableFor",
-    "evidenceLevel", "liveProofs",
+    "evidenceLevel", "evidencePredicates", "missingPredicates", "liveProofs",
     "routes", "availability", "liveRead", "hostMarketplaceSubmitted", "distribution",
   ];
   return Object.fromEntries(keys.filter((key) => key in pkg).map((key) => [key, pkg[key]]));

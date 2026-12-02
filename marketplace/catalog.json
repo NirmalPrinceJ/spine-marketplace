@@ -18,7 +18,7 @@
   },
   "provenance": {
     "algorithm": "sha256",
-    "catalogChecksum": "sha256:79f4132a0858875918f8955712762b5ea2b35d08a047b296e4774813e33a8de4",
+    "catalogChecksum": "sha256:8f8a0f7b5df3aba664b6b790e5e0da913e6af520e31d5b1d95813490b2428813",
     "gatewaySource": "https://gateway.spineworkspace.com/api/v1/connectors/catalog",
     "mcpRevision": "f9cd42b622a6b75c3e6a73a72c94dbff0c18e7ce",
     "artifacts": {
@@ -31,10 +31,10 @@
       "profilesDevelopment": "sha256:d00351e6026d23147a7fe7a913ecc03c34fa20ad812fb04374ac7e0e8877a991",
       "profilesCustomerZero": "sha256:acf697356f3bbefde401366755bb1eaee1ba73ec47e625aa6ae4b5801acc0e36",
       "profilesExternal": "sha256:b25f5c36181388b80b415db1f9926d48edad8eef0f3ffff68c72db08cb0e9785",
-      "liveStatus": "sha256:dbfc4627aa5fb713abe781ec5c5aa15380fbf18acb5e71210bc5bad663a97af7",
+      "liveStatus": "sha256:306c5a1060333f6aad4f49b0775a985193754818865051bb28294169b6d903d5",
       "aiProviders": "sha256:aec66abc57c11de0b91c4bd6f1969639a29bcfab015ce2f7575e2facada81c5a",
       "aiModels": "sha256:66b639487bd13a5182fa8a77d43b907ccb68f15ec07f0324d00b8e29be600b64",
-      "schema": "sha256:75c55e22f77df0477b2571cec6843ada91d04d7b795b62ba3dda5635ca70b0d3"
+      "schema": "sha256:42e50fd22aa8fa761b0a071fb6251feaffa7a7ba93efa1d67905933ad1dc3099"
     }
   },
   "gateway": {

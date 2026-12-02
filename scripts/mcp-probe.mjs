@@ -135,6 +135,9 @@ export async function probeAuthorizedMcp({ token, contractToolCount, fetchImpl =
     proves: `An authorized client completed the MCP handshake and listed ${tools.length} tool(s). This proves discovery for the presented credential; it does not prove a tool call, a tenant binding or a business outcome.`,
     covers: tools.length > 0 ? ["spine-tools-mcp"] : [],
     sessionEstablished: Boolean(sessionId),
+    // tools/list proves the discovered surface matches the published contract.
+    // It proves nothing about isolation, governance, readback or scope.
+    predicates: [],
     protocolVersion,
     toolCount: tools.length,
     tools: tools.map((tool) => tool.name).filter(Boolean).sort(),
@@ -143,5 +146,6 @@ export async function probeAuthorizedMcp({ token, contractToolCount, fetchImpl =
     proof.contractDrift = `The published contract lists ${contractToolCount} tools; the server listed ${tools.length}.`;
   }
   if (!proof.ok) proof.error = "tools/list returned no tools.";
+  else if (!proof.contractDrift) proof.predicates = ["contract-verified"];
   return proof;
 }

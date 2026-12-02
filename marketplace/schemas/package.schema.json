@@ -364,6 +364,34 @@
     },
     "capabilities": {
       "$ref": "#/$defs/strings"
+    },
+    "evidencePredicates": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "enum": [
+          "contract-verified",
+          "tenant-isolation",
+          "governance-enforced",
+          "readback-verified",
+          "credential-scope",
+          "usage-recorded"
+        ]
+      }
+    },
+    "missingPredicates": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "enum": [
+          "contract-verified",
+          "tenant-isolation",
+          "governance-enforced",
+          "readback-verified",
+          "credential-scope",
+          "usage-recorded"
+        ]
+      }
     }
   },
   "allOf": [

@@ -38,6 +38,41 @@ export const REQUIRED_LEVEL_BY_KIND = {
 // needs an executable one.
 export const REQUIRED_LEVEL_BY_PROFILE = { development: 3, customer_zero: 4, external: 5 };
 
+// What each package family must additionally prove before it can be installed.
+export const REQUIRED_PREDICATES_BY_KIND = {
+  mcp: ["contract-verified"],
+  connector: ["tenant-isolation"],
+  capability: ["governance-enforced"],
+  workflow: ["governance-enforced", "readback-verified"],
+  agent: ["governance-enforced"],
+  provider: ["credential-scope"],
+  model: ["usage-recorded"],
+  service: ["tenant-isolation"],
+  plugin: ["credential-scope"],
+  package: [],
+  skill: [],
+};
+
+// An audience adds its own predicates: an external customer never installs on a
+// developer's word about isolation or readback.
+export const REQUIRED_PREDICATES_BY_PROFILE = {
+  development: [],
+  customer_zero: ["tenant-isolation"],
+  external: ["tenant-isolation", "readback-verified"],
+};
+
+// Levels alone do not authorize anything. A level-5 invocation does not prove
+// tenant isolation, and a level-5 agent run does not prove governance was
+// enforced. Each predicate is a separate claim that must be evidenced.
+export const EVIDENCE_PREDICATES = {
+  "contract-verified": "The observed tool or operation set matches the published contract.",
+  "tenant-isolation": "A second tenant was refused access to this resource.",
+  "governance-enforced": "A disallowed operation was blocked by policy, not by the client.",
+  "readback-verified": "The provider result was read back and reconciled, not merely accepted.",
+  "credential-scope": "The credential was shown to be tenant-scoped and independently revocable.",
+  "usage-recorded": "The invocation produced a usage record attributable to the tenant.",
+};
+
 // A listing whose published contract drifted is installable for nobody: its
 // evidence is capped below the lowest installable requirement (3).
 const CONTRACT_LEVEL = 2;
@@ -82,22 +117,33 @@ export function buildLiveStatus({ proofs, packages }) {
     }
     if (!observedOk) continue;
     const level = effectiveLevel(proof);
+    for (const predicate of proof.predicates ?? []) {
+      assert(EVIDENCE_PREDICATES[predicate], `Proof ${proof.id} claims an unknown predicate: ${predicate}`);
+    }
     for (const covered of proof.covers) {
-      const previous = best.get(covered);
-      if (!previous || level > previous.level) best.set(covered, { level, proofs: [proof.id] });
-      else if (level === previous.level) previous.proofs.push(proof.id);
+      const previous = best.get(covered) ?? { level: 1, proofs: [], predicates: new Set() };
+      previous.level = Math.max(previous.level, level);
+      previous.proofs.push(proof.id);
+      for (const predicate of proof.predicates ?? []) previous.predicates.add(predicate);
+      best.set(covered, previous);
     }
   }
 
   const states = new Map();
   for (const pkg of packages) {
-    const evidence = best.get(pkg.id) ?? { level: 1, proofs: [] };
+    const evidence = best.get(pkg.id) ?? { level: 1, proofs: [], predicates: new Set() };
     const kindRequirement = REQUIRED_LEVEL_BY_KIND[pkg.kind];
     assert(typeof kindRequirement === "number", `No evidence requirement for kind ${pkg.kind} (${pkg.id})`);
+    const kindPredicates = REQUIRED_PREDICATES_BY_KIND[pkg.kind];
+    assert(Array.isArray(kindPredicates), `No predicate requirement for kind ${pkg.kind} (${pkg.id})`);
     const installableFor = profileOrder.filter((profile) => {
       const required = Math.max(kindRequirement, REQUIRED_LEVEL_BY_PROFILE[profile]);
-      return evidence.level >= required;
+      if (evidence.level < required) return false;
+      const required_ = [...kindPredicates, ...REQUIRED_PREDICATES_BY_PROFILE[profile]];
+      return required_.every((predicate) => evidence.predicates.has(predicate));
     });
+    const missingPredicates = [...new Set([...kindPredicates, ...REQUIRED_PREDICATES_BY_PROFILE.external])]
+      .filter((predicate) => !evidence.predicates.has(predicate));
     // A listing that claims more than its evidence supports is a defect.
     if (pkg.liveState === "live") {
       assert(evidence.proofs.length > 0, `Listing claims live without a passing proof: ${pkg.id}`);
@@ -108,6 +154,9 @@ export function buildLiveStatus({ proofs, packages }) {
     states.set(pkg.id, {
       evidenceLevel: evidence.level,
       evidenceLevelName: EVIDENCE_LEVELS[evidence.level],
+      evidencePredicates: [...evidence.predicates].sort(),
+      // Report the gap whenever the listing is not yet installable for every audience.
+      missingPredicates: evidence.level > 1 && installableFor.length < profileOrder.length ? missingPredicates : [],
       installable: installableFor.length > 0,
       installableFor,
       liveState: installableFor.length > 0 ? "live" : "catalog-only",
@@ -142,7 +191,13 @@ export function buildLiveStatus({ proofs, packages }) {
       evidence: "marketplace/sources/live-proofs.json",
       evaluatedAt: proofs.checkedAt,
       levels: EVIDENCE_LEVELS,
-      requirements: { byKind: REQUIRED_LEVEL_BY_KIND, byProfile: REQUIRED_LEVEL_BY_PROFILE },
+      predicates: EVIDENCE_PREDICATES,
+      requirements: {
+        levelByKind: REQUIRED_LEVEL_BY_KIND,
+        levelByProfile: REQUIRED_LEVEL_BY_PROFILE,
+        predicatesByKind: REQUIRED_PREDICATES_BY_KIND,
+        predicatesByProfile: REQUIRED_PREDICATES_BY_PROFILE,
+      },
       note: "Installable means the bound evidence reaches the level this listing kind requires for that audience. Discovery, deployment and authentication are not installation, and none of these levels is an authorization or a business outcome.",
       staleProofs: stale,
       counts,
