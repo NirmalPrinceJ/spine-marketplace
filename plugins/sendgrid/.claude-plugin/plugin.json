@@ -1,0 +1,18 @@
+{
+  "name": "spine-sendgrid",
+  "displayName": "Spine · SendGrid",
+  "version": "0.1.0",
+  "description": "Work with SendGrid (Marketing automation and email) through Spine Workspace connectors and Spine Network MCP.",
+  "author": {
+    "name": "Spine Workspace",
+    "url": "https://spineworkspace.com"
+  },
+  "homepage": "https://spineworkspace.com",
+  "repository": "https://github.com/NirmalPrinceJ/spine-marketplace",
+  "keywords": [
+    "spine",
+    "sendgrid",
+    "marketing automation and email",
+    "marketing"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "name": "spine-shopify",
+  "displayName": "Spine · Shopify",
+  "version": "0.1.0",
+  "description": "Work with Shopify (Commerce and logistics) through Spine Workspace connectors and Spine Network MCP.",
+  "author": {
+    "name": "Spine Workspace",
+    "url": "https://spineworkspace.com"
+  },
+  "homepage": "https://spineworkspace.com",
+  "repository": "https://github.com/NirmalPrinceJ/spine-marketplace",
+  "keywords": [
+    "spine",
+    "shopify",
+    "commerce and logistics",
+    "supply chain"
+  ]
+}

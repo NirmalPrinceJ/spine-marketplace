@@ -46,6 +46,7 @@
     "departments": {"$ref": "#/$defs/strings"},
     "domains": {"$ref": "#/$defs/strings"},
     "requiredConnectorIds": {"$ref": "#/$defs/ids"},
+    "supportedConnectorIds": {"$ref": "#/$defs/references"},
     "description": {"type": "string"},
     "routes": {
       "type": "array",

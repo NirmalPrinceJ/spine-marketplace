@@ -1,0 +1,19 @@
+{
+  "name": "spine-slab",
+  "displayName": "Spine · Slab",
+  "version": "0.1.0",
+  "description": "Slab (Files and knowledge) Spine Workspace listing. The connection route is not available yet.",
+  "author": {
+    "name": "Spine Workspace",
+    "url": "https://spineworkspace.com"
+  },
+  "homepage": "https://spineworkspace.com",
+  "repository": "https://github.com/NirmalPrinceJ/spine-marketplace",
+  "keywords": [
+    "spine",
+    "slab",
+    "files and knowledge",
+    "service operations",
+    "product"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "name": "spine-microsoft-365",
+  "displayName": "Spine · Microsoft 365",
+  "version": "0.1.0",
+  "description": "Microsoft 365 (Communication) Spine Workspace listing. The connection route is not available yet.",
+  "author": {
+    "name": "Spine Workspace",
+    "url": "https://spineworkspace.com"
+  },
+  "homepage": "https://spineworkspace.com",
+  "repository": "https://github.com/NirmalPrinceJ/spine-marketplace",
+  "keywords": [
+    "spine",
+    "microsoft-365",
+    "communication",
+    "sales",
+    "marketing",
+    "customer success",
+    "support"
+  ]
+}

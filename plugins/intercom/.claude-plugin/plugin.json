@@ -1,0 +1,18 @@
+{
+  "name": "spine-intercom",
+  "displayName": "Spine · Intercom",
+  "version": "0.1.0",
+  "description": "Work with Intercom (Customer support) through Spine Workspace connectors and Spine Network MCP.",
+  "author": {
+    "name": "Spine Workspace",
+    "url": "https://spineworkspace.com"
+  },
+  "homepage": "https://spineworkspace.com",
+  "repository": "https://github.com/NirmalPrinceJ/spine-marketplace",
+  "keywords": [
+    "spine",
+    "intercom",
+    "customer support",
+    "support"
+  ]
+}

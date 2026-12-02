@@ -1,3 +1,4 @@
+import { author } from "./claude-marketplace.mjs";
 import { catalogUrl, json, mcpEndpoint } from "./sources.mjs";
 
 const packageVersion = "0.1.0";
@@ -23,6 +24,7 @@ export function buildDistribution(contractVersion) {
         name: "spine-network",
         version: packageVersion,
         description,
+        author,
         homepage: "https://spineworkspace.com",
         repository: catalogUrl,
       }),

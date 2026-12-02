@@ -7,6 +7,7 @@ Public discovery catalog and distribution packages for Spine Workspace. Start wi
 | External | Platform apps, AI hosts, third-party MCP servers, and discovery listings for widely used apps the Gateway does not publish yet | [External marketplace](marketplace/external/marketplace.json) · [Discovery connectors](marketplace/external/discovery-connectors.json) |
 | Internal | Spine services, Twin, agents, skills, workflows, knowledge packs, MCP tool listings, Workbench packs, accelerators, MCP bundles, and distribution packages | [Internal marketplace](marketplace/internal/marketplace.json) |
 | Distribution | AI host setup and a generic MCP Registry descriptor for the shared Spine Network MCP endpoint | [Distribution index](distribution/index.json) |
+| Claude Code marketplace | The Spine Network plugin and one plugin for each Spine Workspace connector | [Claude marketplace](.claude-plugin/marketplace.json) |
 
 The Platform Gateway supplies the public app, AI host, third-party MCP, accelerator, and bundle inventories. The repository maintains editorial shelves and adds discovery entries for Spine packages. One Auth and the Platform connection registry own identity, installation, authorization, and account state. [Public Gateway catalog](https://gateway.spineworkspace.com/api/v1/connectors/catalog)
 
@@ -23,7 +24,7 @@ The Platform Gateway supplies the public app, AI host, third-party MCP, accelera
 
 The domain packs cover the 13 Platform domain apps. The Customer Success pack has dedicated Technical Account Success entries alongside Account Success. Filter the catalog by `domainId` and, for a scoped entry, `surfaceSlug`. [Domain packs](marketplace/internal/domain-packs.json)
 
-- Skills declare required context, public MCP capability references, and the artifact they prepare. [Skills](marketplace/internal/skills.json)
+- Skills declare required context, public MCP capability references, the Gateway connectors they support (`supportedConnectorIds`), and the artifact they prepare. A supported connector can still be `not_available_yet`; check its availability in the external catalog. [Skills](marketplace/internal/skills.json)
 - Workflows declare an ordered list of skills, a trigger, the authorized human approval point, an output, and the evidence needed to verify the result. [Workflows](marketplace/internal/workflows.json)
 - Spine Network MCP opens permitted Work and capabilities on supported hosts. IW-Continuity Bridge carries scoped context and commitments so an authorized participant can resume the same Work ID. Both have reusable skills and workflows in the domain pack index.
 
@@ -38,7 +39,7 @@ Use `https://mcp.spineworkspace.com/mcp` with Streamable HTTP and OAuth. Add the
 | Client | Setup | Package or instructions |
 |---|---|---|
 | ChatGPT | Add a custom MCP server and enter the Spine Network endpoint. | [Package](distribution/chatgpt/package.json) · [OpenAI docs](https://developers.openai.com/api/docs/guides/custom-mcp-server) |
-| Claude Code | Load the local plugin with `claude --plugin-dir ./distribution/claude` from the repository root. Open `/mcp` to authorize it. | [Plugin](distribution/claude/) · [Claude Code docs](https://code.claude.com/docs/en/mcp) |
+| Claude Code | Add this repository as a plugin marketplace and install `spine-network` (see [Claude Code marketplace](#claude-code-marketplace)). Open `/mcp` to authorize it. | [Plugin](distribution/claude/) · [Claude Code docs](https://code.claude.com/docs/en/mcp) |
 | Cursor | Merge the `mcpServers.spine` entry into `.cursor/mcp.json` and authorize the server in MCP settings. | [Config](distribution/cursor/mcp.json) · [Cursor docs](https://cursor.com/docs/mcp) |
 | Gemini CLI | Merge the entry into `.gemini/settings.json` and run `/mcp auth spine` if the CLI prompts for OAuth. | [Config](distribution/gemini/settings.json) · [Gemini CLI docs](https://geminicli.com/docs/tools/mcp-server/) |
 | Grok | Add a custom connector in Grok. In Grok Build, merge the TOML entry into `.grok/config.toml` or run `grok mcp add --transport http spine https://mcp.spineworkspace.com/mcp`. | [Config](distribution/grok/config.toml) · [Grok docs](https://docs.x.ai/grok/connectors) · [Grok Build docs](https://docs.x.ai/developers/docs-mcp) |
@@ -47,6 +48,22 @@ Use `https://mcp.spineworkspace.com/mcp` with Streamable HTTP and OAuth. Add the
 | Windsurf | Merge the entry into `~/.codeium/windsurf/mcp_config.json` and refresh MCP servers in Cascade. | [Config](distribution/windsurf/mcp_config.json) |
 | Perplexity | In Connectors, add a custom remote connector, enter the endpoint, and choose OAuth. | [Package](distribution/perplexity/package.json) · [Perplexity docs](https://www.perplexity.ai/help-center/en/articles/11502712-local-and-remote-mcps-for-perplexity) |
 | Generic MCP client or registry | For a compatible client, select Streamable HTTP and enter the endpoint. The descriptor supplies remote server metadata for a future registry submission. | [Server descriptor](distribution/generic-mcp/server.json) · [MCP Registry docs](https://github.com/modelcontextprotocol/registry/blob/main/docs/modelcontextprotocol-io/remote-servers.mdx) |
+
+## Claude Code marketplace
+
+This repository is a Claude Code plugin marketplace named `spineworkspace`. It lists the `spine-network` plugin and one plugin per Spine Workspace connector: every `connector` listing on the external shelves, including connectors whose route is not available yet.
+
+```bash
+claude plugin marketplace add NirmalPrinceJ/spine-marketplace
+claude plugin install spine-network@spineworkspace
+claude plugin install spine-hubspot@spineworkspace   # any connector: spine-<catalog id>
+```
+
+- Each connector plugin is `plugins/<catalog id>/` with one skill that tells Claude how to reach that connector through the Spine Network MCP tools and the human approval step.
+- Connector plugins declare `spine-network` as a dependency, so installing one installs the shared MCP server. They carry no MCP server of their own, so every connector uses the same One Auth connection.
+- Inside a session, `/plugin marketplace add NirmalPrinceJ/spine-marketplace` and `/plugin` do the same thing.
+
+The marketplace and plugins are generated from the catalog by `npm run generate`. Do not edit `.claude-plugin/` or `plugins/` by hand. Run `claude plugin validate .` to check them with Claude Code.
 
 ## Refresh and verify the catalog
 
@@ -63,7 +80,7 @@ npm test
 - `sync:gateway` reads the signed-out public Gateway response and keeps the discovery fields in [the Gateway snapshot](marketplace/sources/gateway.json). Run `npm run sync:gateway -- --check` to compare the live response with the committed snapshot. Use `--from <gateway-response.json>` to refresh from a captured response.
 - `sync:mcp` reads tool names from `services/mcp-connector/server.json` at a specified Platform commit and records the revision in [the tool snapshot](marketplace/sources/public-tools.json).
 - Edit the public descriptions, shelf assignments, Workbench mappings, and discovery listings in [the editorial source](marketplace/sources/editorial.json). Give a discovery listing the ID the Gateway would use, so the Gateway entry replaces it when published. `npm test` rejects a listing whose name repeats another connector. Workbench route IDs follow [the Platform domain catalog](https://github.com/SpineInnovTech/spineworkspace-live/blob/f9cd42b622a6b75c3e6a73a72c94dbff0c18e7ce/packages/workbench-config/src/domain-catalog.ts).
-- `npm test` verifies the source projections, domain coverage, skill and workflow references, routing, host artifacts, and generated files offline. Package details use [the JSON Schema](marketplace/schemas/package.schema.json).
+- `npm test` verifies the source projections, domain coverage, skill and workflow references, routing, host artifacts, the Claude Code marketplace, and generated files offline. Package details use [the JSON Schema](marketplace/schemas/package.schema.json).
 
 ## Consume the catalog in product surfaces
 
