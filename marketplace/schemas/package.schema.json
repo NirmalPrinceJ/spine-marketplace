@@ -392,6 +392,17 @@
           "usage-recorded"
         ]
       }
+    },
+    "worker": {
+      "$ref": "#/$defs/id"
+    },
+    "path": {
+      "type": "string",
+      "pattern": "^(services|packages)/[a-z0-9-]+$"
+    },
+    "version": {
+      "type": "string",
+      "pattern": "^\\d+\\.\\d+\\.\\d+"
     }
   },
   "allOf": [

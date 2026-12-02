@@ -12,6 +12,16 @@
       "detail": "marketplace/internal/host-packages.json"
     },
     {
+      "id": "internal-mcp",
+      "name": "Internal MCP",
+      "detail": "marketplace/internal/internal-mcp.json"
+    },
+    {
+      "id": "packages",
+      "name": "SDKs and contracts",
+      "detail": "marketplace/internal/packages.json"
+    },
+    {
       "id": "core",
       "name": "Core services",
       "detail": "marketplace/internal/core-services.json"
@@ -258,6 +268,244 @@
       "hostMarketplaceSubmitted": false,
       "distribution": "distribution/generic-mcp/package.json",
       "category": "host"
+    },
+    {
+      "id": "mcp-service-ai-provider-mcp",
+      "name": "@spineworkspace/ai-provider-mcp",
+      "kind": "mcp",
+      "published": true,
+      "connected": false,
+      "source": "spine-catalog",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
+      "category": "internal-mcp"
+    },
+    {
+      "id": "mcp-service-deployment-mcp",
+      "name": "@spineworkspace/deployment-mcp",
+      "kind": "mcp",
+      "published": true,
+      "connected": false,
+      "source": "spine-catalog",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
+      "category": "internal-mcp"
+    },
+    {
+      "id": "mcp-service-dev-mcp",
+      "name": "@spineworkspace/dev-mcp",
+      "kind": "mcp",
+      "published": true,
+      "connected": false,
+      "source": "spine-catalog",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
+      "category": "internal-mcp"
+    },
+    {
+      "id": "mcp-service-integration-management-mcp",
+      "name": "@spineworkspace/integration-management-mcp",
+      "kind": "mcp",
+      "published": true,
+      "connected": false,
+      "source": "spine-catalog",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
+      "category": "internal-mcp"
+    },
+    {
+      "id": "mcp-service-mcp-connector",
+      "name": "@spineworkspace/mcp-connector",
+      "kind": "mcp",
+      "published": true,
+      "connected": false,
+      "source": "spine-catalog",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
+      "category": "internal-mcp"
+    },
+    {
+      "id": "mcp-service-mcp-gateway",
+      "name": "spine-mcp-gateway",
+      "kind": "mcp",
+      "published": true,
+      "connected": false,
+      "source": "spine-catalog",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
+      "category": "internal-mcp"
+    },
+    {
+      "id": "mcp-service-mcp-pool",
+      "name": "@spineworkspace/mcp-pool",
+      "kind": "mcp",
+      "published": true,
+      "connected": false,
+      "source": "spine-catalog",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
+      "category": "internal-mcp"
+    },
+    {
+      "id": "mcp-service-provider-management-mcp",
+      "name": "@spineworkspace/provider-management-mcp",
+      "kind": "mcp",
+      "published": true,
+      "connected": false,
+      "source": "spine-catalog",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
+      "category": "internal-mcp"
+    },
+    {
+      "id": "pkg-connector-contracts",
+      "name": "@spineworkspace/connector-contracts",
+      "kind": "package",
+      "published": true,
+      "connected": false,
+      "source": "spine-catalog",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
+      "category": "packages"
+    },
+    {
+      "id": "pkg-contracts",
+      "name": "@spineworkspace/contracts",
+      "kind": "package",
+      "published": true,
+      "connected": false,
+      "source": "spine-catalog",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
+      "category": "packages"
+    },
+    {
+      "id": "pkg-gateway-sdk",
+      "name": "@spineworkspace/gateway-sdk",
+      "kind": "package",
+      "published": true,
+      "connected": false,
+      "source": "spine-catalog",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
+      "category": "packages"
+    },
+    {
+      "id": "pkg-projection-contracts",
+      "name": "@spineworkspace/projection-contracts",
+      "kind": "package",
+      "published": true,
+      "connected": false,
+      "source": "spine-catalog",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
+      "category": "packages"
+    },
+    {
+      "id": "pkg-sdk",
+      "name": "@spineworkspace/sdk",
+      "kind": "package",
+      "published": true,
+      "connected": false,
+      "source": "spine-catalog",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
+      "category": "packages"
+    },
+    {
+      "id": "pkg-spine-network",
+      "name": "iw-spine-network",
+      "kind": "package",
+      "published": true,
+      "connected": false,
+      "source": "spine-catalog",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
+      "category": "packages"
     },
     {
       "id": "spine-fabric",

@@ -1,0 +1,112 @@
+{
+  "version": "spine-marketplace-canonical-catalog.v1",
+  "source": {
+    "repository": "SpineInnovTech/spineworkspace-live",
+    "revision": "a09f81aa61ce",
+    "extractedAt": "2026-12-02",
+    "method": "services/*mcp*/wrangler.toml + packages/*/package.json where private is not true"
+  },
+  "note": "Inventory of the canonical repository's internal MCP services and publishable packages. A definition is not a deployment and not an authorization: every entry is discovery only until a live probe and a tenant binding exist.",
+  "services": [
+    {
+      "id": "ai-provider-mcp",
+      "name": "@spineworkspace/ai-provider-mcp",
+      "path": "services/ai-provider-mcp",
+      "worker": "spineworkspace-ai-provider-mcp",
+      "version": "1.0.0"
+    },
+    {
+      "id": "deployment-mcp",
+      "name": "@spineworkspace/deployment-mcp",
+      "path": "services/deployment-mcp",
+      "worker": "spineworkspace-deployment-mcp",
+      "version": "1.0.0"
+    },
+    {
+      "id": "dev-mcp",
+      "name": "@spineworkspace/dev-mcp",
+      "path": "services/dev-mcp",
+      "worker": "spineworkspace-dev-mcp",
+      "version": "1.0.0"
+    },
+    {
+      "id": "integration-management-mcp",
+      "name": "@spineworkspace/integration-management-mcp",
+      "path": "services/integration-management-mcp",
+      "worker": "spineworkspace-integration-management-mcp",
+      "version": "1.0.0"
+    },
+    {
+      "id": "mcp-connector",
+      "name": "@spineworkspace/mcp-connector",
+      "path": "services/mcp-connector",
+      "worker": "spineworkspace-mcp-connector",
+      "version": "1.0.0"
+    },
+    {
+      "id": "mcp-gateway",
+      "name": "spine-mcp-gateway",
+      "path": "services/mcp-gateway",
+      "worker": "spine-mcp-gateway",
+      "version": "2.0.0"
+    },
+    {
+      "id": "mcp-pool",
+      "name": "@spineworkspace/mcp-pool",
+      "path": "services/mcp-pool",
+      "worker": "spineworkspace-mcp-pool",
+      "version": "1.0.0"
+    },
+    {
+      "id": "provider-management-mcp",
+      "name": "@spineworkspace/provider-management-mcp",
+      "path": "services/provider-management-mcp",
+      "worker": "spineworkspace-provider-management-mcp",
+      "version": "1.0.0"
+    }
+  ],
+  "packages": [
+    {
+      "id": "connector-contracts",
+      "name": "@spineworkspace/connector-contracts",
+      "path": "packages/connector-contracts",
+      "version": "1.0.0",
+      "private": false
+    },
+    {
+      "id": "contracts",
+      "name": "@spineworkspace/contracts",
+      "path": "packages/contracts",
+      "version": "1.1.0",
+      "private": false
+    },
+    {
+      "id": "gateway-sdk",
+      "name": "@spineworkspace/gateway-sdk",
+      "path": "packages/gateway-sdk",
+      "version": "0.2.0",
+      "private": false
+    },
+    {
+      "id": "projection-contracts",
+      "name": "@spineworkspace/projection-contracts",
+      "path": "packages/projection-contracts",
+      "version": "1.0.0",
+      "private": false
+    },
+    {
+      "id": "sdk",
+      "name": "@spineworkspace/sdk",
+      "path": "packages/sdk",
+      "version": "1.2.0",
+      "private": false
+    },
+    {
+      "id": "spine-network",
+      "name": "iw-spine-network",
+      "path": "packages/spine-network",
+      "version": "1.1.0",
+      "private": false
+    }
+  ]
+}

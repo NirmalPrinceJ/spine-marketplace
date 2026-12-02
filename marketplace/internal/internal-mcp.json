@@ -1,0 +1,183 @@
+{
+  "marketplace": "internal",
+  "category": "Internal MCP",
+  "published": true,
+  "packages": [
+    {
+      "source": "spine-catalog",
+      "category": "Internal MCP",
+      "id": "mcp-service-ai-provider-mcp",
+      "name": "@spineworkspace/ai-provider-mcp",
+      "kind": "mcp",
+      "worker": "spineworkspace-ai-provider-mcp",
+      "path": "services/ai-provider-mcp",
+      "version": "1.0.0",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "note": "Internal MCP service in the canonical repository at a09f81aa61ce. A definition is not a deployment: tenant registration, authorization and invocation are separate and unproven here.",
+      "market": "internal",
+      "published": true,
+      "connected": false,
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Internal MCP",
+      "id": "mcp-service-deployment-mcp",
+      "name": "@spineworkspace/deployment-mcp",
+      "kind": "mcp",
+      "worker": "spineworkspace-deployment-mcp",
+      "path": "services/deployment-mcp",
+      "version": "1.0.0",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "note": "Internal MCP service in the canonical repository at a09f81aa61ce. A definition is not a deployment: tenant registration, authorization and invocation are separate and unproven here.",
+      "market": "internal",
+      "published": true,
+      "connected": false,
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Internal MCP",
+      "id": "mcp-service-dev-mcp",
+      "name": "@spineworkspace/dev-mcp",
+      "kind": "mcp",
+      "worker": "spineworkspace-dev-mcp",
+      "path": "services/dev-mcp",
+      "version": "1.0.0",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "note": "Internal MCP service in the canonical repository at a09f81aa61ce. A definition is not a deployment: tenant registration, authorization and invocation are separate and unproven here.",
+      "market": "internal",
+      "published": true,
+      "connected": false,
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Internal MCP",
+      "id": "mcp-service-integration-management-mcp",
+      "name": "@spineworkspace/integration-management-mcp",
+      "kind": "mcp",
+      "worker": "spineworkspace-integration-management-mcp",
+      "path": "services/integration-management-mcp",
+      "version": "1.0.0",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "note": "Internal MCP service in the canonical repository at a09f81aa61ce. A definition is not a deployment: tenant registration, authorization and invocation are separate and unproven here.",
+      "market": "internal",
+      "published": true,
+      "connected": false,
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Internal MCP",
+      "id": "mcp-service-mcp-connector",
+      "name": "@spineworkspace/mcp-connector",
+      "kind": "mcp",
+      "worker": "spineworkspace-mcp-connector",
+      "path": "services/mcp-connector",
+      "version": "1.0.0",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "note": "Internal MCP service in the canonical repository at a09f81aa61ce. A definition is not a deployment: tenant registration, authorization and invocation are separate and unproven here.",
+      "market": "internal",
+      "published": true,
+      "connected": false,
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Internal MCP",
+      "id": "mcp-service-mcp-gateway",
+      "name": "spine-mcp-gateway",
+      "kind": "mcp",
+      "worker": "spine-mcp-gateway",
+      "path": "services/mcp-gateway",
+      "version": "2.0.0",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "note": "Internal MCP service in the canonical repository at a09f81aa61ce. A definition is not a deployment: tenant registration, authorization and invocation are separate and unproven here.",
+      "market": "internal",
+      "published": true,
+      "connected": false,
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Internal MCP",
+      "id": "mcp-service-mcp-pool",
+      "name": "@spineworkspace/mcp-pool",
+      "kind": "mcp",
+      "worker": "spineworkspace-mcp-pool",
+      "path": "services/mcp-pool",
+      "version": "1.0.0",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "note": "Internal MCP service in the canonical repository at a09f81aa61ce. A definition is not a deployment: tenant registration, authorization and invocation are separate and unproven here.",
+      "market": "internal",
+      "published": true,
+      "connected": false,
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Internal MCP",
+      "id": "mcp-service-provider-management-mcp",
+      "name": "@spineworkspace/provider-management-mcp",
+      "kind": "mcp",
+      "worker": "spineworkspace-provider-management-mcp",
+      "path": "services/provider-management-mcp",
+      "version": "1.0.0",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "note": "Internal MCP service in the canonical repository at a09f81aa61ce. A definition is not a deployment: tenant registration, authorization and invocation are separate and unproven here.",
+      "market": "internal",
+      "published": true,
+      "connected": false,
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
+    }
+  ]
+}
