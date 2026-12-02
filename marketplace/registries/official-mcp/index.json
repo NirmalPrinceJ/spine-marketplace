@@ -7,7 +7,7 @@
     "apiVersion": "v0.1",
     "terms": "https://github.com/modelcontextprotocol/registry/blob/main/docs/modelcontextprotocol-io/registry-aggregators.mdx"
   },
-  "fetchedAt": "2026-12-02T09:15:05.464Z",
+  "fetchedAt": "2026-12-02T09:30:38.850Z",
   "lifecycle": {
     "stage": "cataloged",
     "trust": "unverified",
@@ -20,8 +20,8 @@
     "maxServersPerPublisher": 10
   },
   "counts": {
-    "fetched": 80034,
-    "admitted": 52756,
+    "fetched": 80039,
+    "admitted": 52761,
     "rejected": {
       "invalid": 0,
       "duplicate": 0,
@@ -34,83 +34,83 @@
   "shards": [
     {
       "file": "servers-0.json",
-      "servers": 3317,
-      "sha256": "sha256:29c8da4b61c6b5c4eb0da83a14b3236b2feacfa8891b92d1398bc8dd673d3c27"
+      "servers": 3318,
+      "sha256": "sha256:3dc33b5d65123c857df9ad27af87bcc01a6a34fd10d92714553241b34a54182a"
     },
     {
       "file": "servers-1.json",
-      "servers": 3267,
-      "sha256": "sha256:f629c0c867817597e2a2ef7f765de0940719f08ce04d2499a7810967770e88f9"
+      "servers": 3268,
+      "sha256": "sha256:22061ca1d65d65d6c50083cf755229c5ef5c29f6e52bf315288b623db5570a04"
     },
     {
       "file": "servers-2.json",
       "servers": 3281,
-      "sha256": "sha256:f27cce8c044da4ab3af12692ead67c2bb0c1dcca21ec4c52e0fae4272612fedb"
+      "sha256": "sha256:ce559b51fe3e1644965e81a9bd92f035a66b3a6544c4b3061a9cefa36655c0e9"
     },
     {
       "file": "servers-3.json",
       "servers": 3266,
-      "sha256": "sha256:58c1c55266d4c8118c5b3aa2b6e9205913b1055bb3952bd00f12592177ce1abf"
+      "sha256": "sha256:1947759325e7c07da345748de80fdfee0d3e1468be75505802d27ab1ec1ab765"
     },
     {
       "file": "servers-4.json",
       "servers": 3344,
-      "sha256": "sha256:754076bbda122fe7471160512ca7c70be67156beb3c11cda2c0e83975d076c03"
+      "sha256": "sha256:1ba0263eb7ba7634dbb1b030d78d19207ed12107cf225749d23b107f929e3bc3"
     },
     {
       "file": "servers-5.json",
-      "servers": 3262,
-      "sha256": "sha256:5f8674feb97e79504a265e68a24ee497bb7541607287fe9ba3212ae0e6a5cfcc"
+      "servers": 3263,
+      "sha256": "sha256:7ad4d22c54263545275e31014317fa455bef0e344e8c0ace688da32f8af982bf"
     },
     {
       "file": "servers-6.json",
       "servers": 3285,
-      "sha256": "sha256:7471b26b9754c8f4af8432698b4ad92b1664f7cc31f0447e6c24e1d00bc7b8df"
+      "sha256": "sha256:300126d9f69ed5e70830cddf93cd7de10f57044a673cc27f17c7627aaf48af0e"
     },
     {
       "file": "servers-7.json",
       "servers": 3281,
-      "sha256": "sha256:1cad6c5a0bef8bc1c4de12b34ad614e5a965bb3d059b04f5c343801cdd7863cd"
+      "sha256": "sha256:4c94b4d473736eea507d8e568fd33f5b1e6d8580e507474b5a8c8dca3f725ca3"
     },
     {
       "file": "servers-8.json",
       "servers": 3371,
-      "sha256": "sha256:7844879e163de6507a079b0325b804efc918709797eac15fd1b52ab9b3fa114c"
+      "sha256": "sha256:420dc0802abc810d1d60481c63aed5428f8dea61367cbabe51fd01ebe065de82"
     },
     {
       "file": "servers-9.json",
       "servers": 3248,
-      "sha256": "sha256:799eebe31668d03f8a30f34f89d78dbfb1eafafd95342a0de97c7ea565670351"
+      "sha256": "sha256:3e0ec1fb024efd2a3df670f17bb4557368f15fe385b9c55d7947daa78d596d53"
     },
     {
       "file": "servers-a.json",
-      "servers": 3334,
-      "sha256": "sha256:243801b05ae6a3b3c26503598d0743a0fab45691b2a34395e8fdd2722c9132fb"
+      "servers": 3335,
+      "sha256": "sha256:249203b282d4f2f5c9bc0922e9786f894b53c41acdfcefca7bec8743a30f507f"
     },
     {
       "file": "servers-b.json",
       "servers": 3260,
-      "sha256": "sha256:dfa52b5284b0cc97a92a1441b8e03f67b2ef12db64e807db1b93002537a3a066"
+      "sha256": "sha256:d60a058359582357b607bcc4706135440159399bc034de7e188b4d3469a893bf"
     },
     {
       "file": "servers-c.json",
       "servers": 3336,
-      "sha256": "sha256:3a6035d792cabf4f3fd2c4f49823c83d80fc9c40cc41024bdec26cd4d03e17ba"
+      "sha256": "sha256:ad0b610f40b44e3f1399a3b6726c29c566f99ec51fa43b4c5da5f4546e547fc7"
     },
     {
       "file": "servers-d.json",
-      "servers": 3268,
-      "sha256": "sha256:67fb3edefa0cbfa5c50a9dd595eac3b2fa28d2d3c2fe67d1ec61e797478d55a9"
+      "servers": 3269,
+      "sha256": "sha256:1f1ea20e704e9d7ff121723ead096f222080fd242305a4de44b34789b59dcf46"
     },
     {
       "file": "servers-e.json",
       "servers": 3371,
-      "sha256": "sha256:364e3ece46b90460db020598c076bb6bbfb1d699f92c28412ab1e84943654350"
+      "sha256": "sha256:493551e0d7a28cffd6ac8ab29ff61c5131b6d216b6591b71b741734f9e70dbf7"
     },
     {
       "file": "servers-f.json",
       "servers": 3265,
-      "sha256": "sha256:485ba5bf4c0f3201e51a9e20b95152748f37d03906b3e7053b25a5cf2254a27a"
+      "sha256": "sha256:1831257b5f4ef8134b299bc5ff77d93e78e99d4dfaac0be0985fa42d1a414e53"
     }
   ]
 }
