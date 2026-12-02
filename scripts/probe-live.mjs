@@ -4,8 +4,9 @@
 // installed. Regenerating in --check mode diffs against the committed file and
 // never invents a pass when a probe fails.
 import assert from "node:assert/strict";
-import { writeFileSync } from "node:fs";
+import { existsSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
+import { probeAuthorizedMcp } from "./mcp-probe.mjs";
 import { json, root } from "./sources.mjs";
 
 const TIMEOUT_MS = 12000;
@@ -126,12 +127,34 @@ async function probe(target) {
 const results = [];
 for (const target of LIVE_TARGETS) results.push(await probe(target));
 
+// The authorized handshake needs a credential this repository must not hold.
+// With a token it runs; without one the previously committed evidence is kept
+// rather than erased, and the run says so instead of pretending.
+const target = join(root, "marketplace/sources/live-proofs.json");
+const committed = existsSync(target) ? JSON.parse(readFileSync(target, "utf8")) : null;
+const token = process.env.SPINE_MCP_TOKEN;
+const contract = JSON.parse(readFileSync(join(root, "marketplace/sources/public-tools.json"), "utf8"));
+let authorized = null;
+if (token) {
+  authorized = await probeAuthorizedMcp({ token, contractToolCount: contract.tools.length });
+  results.push(authorized);
+} else {
+  authorized = committed?.proofs?.find((proof) => proof.id === "spine-tools-authorized") ?? null;
+  if (authorized) results.push(authorized);
+  console.log(
+    authorized
+      ? `SPINE_MCP_TOKEN is not set: keeping the committed authorized proof from ${committed.checkedAt}.`
+      : "SPINE_MCP_TOKEN is not set: the authorized MCP handshake was not attempted.",
+  );
+}
+
 const checkedAt = new Date().toISOString();
 const document = {
   version: "spine-marketplace-live-proofs.v1",
   note: "Observed results from real requests. A passing probe proves only the behavior named in `proves`. It is not an installation, an authorization, a tenant binding or a verified business outcome.",
   checkedAt,
-  endpoint: "GET, no credentials, redirects not followed",
+  endpoint: "GET for reachability targets, POST JSON-RPC for the MCP handshake; redirects not followed",
+  authenticatedProbe: Boolean(token),
   proofs: results,
   counts: {
     targets: results.length,
@@ -140,7 +163,6 @@ const document = {
   },
 };
 
-const target = join(root, "marketplace/sources/live-proofs.json");
 const content = json(document);
 
 if (process.argv.includes("--check")) {
