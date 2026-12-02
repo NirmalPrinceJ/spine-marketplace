@@ -1,0 +1,45 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Federated registry server",
+  "description": "Public discovery metadata for a server cataloged from an external registry. It carries no credentials and grants no trust or access.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["name", "description", "version", "status", "declaresSecrets"],
+  "$defs": {
+    "text": {"type": "string", "minLength": 1},
+    "url": {"type": "string", "pattern": "^https?://"}
+  },
+  "anyOf": [{"required": ["remotes"]}, {"required": ["packages"]}],
+  "properties": {
+    "name": {"type": "string", "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]*/[A-Za-z0-9._/-]+$"},
+    "title": {"$ref": "#/$defs/text"},
+    "description": {"$ref": "#/$defs/text"},
+    "version": {"$ref": "#/$defs/text"},
+    "status": {"const": "active"},
+    "websiteUrl": {"$ref": "#/$defs/url"},
+    "repository": {"$ref": "#/$defs/url"},
+    "remotes": {
+      "type": "array", "minItems": 1,
+      "items": {
+        "type": "object", "additionalProperties": false, "required": ["type", "url"],
+        "properties": {
+          "type": {"enum": ["streamable-http", "sse"]},
+          "url": {"type": "string", "pattern": "^https://"}
+        }
+      }
+    },
+    "packages": {
+      "type": "array", "minItems": 1,
+      "items": {
+        "type": "object", "additionalProperties": false, "required": ["registryType", "identifier", "transport"],
+        "properties": {
+          "registryType": {"$ref": "#/$defs/text"},
+          "identifier": {"$ref": "#/$defs/text"},
+          "transport": {"enum": ["stdio", "streamable-http", "sse"]}
+        }
+      }
+    },
+    "declaresSecrets": {"type": "boolean"},
+    "updatedAt": {"type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T"}
+  }
+}

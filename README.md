@@ -8,6 +8,7 @@ Public discovery catalog and distribution packages for Spine Workspace. Start wi
 | Internal | Spine services, Twin, agents, skills, workflows, knowledge packs, MCP tool listings, Workbench packs, accelerators, MCP bundles, and distribution packages | [Internal marketplace](marketplace/internal/marketplace.json) |
 | Distribution | AI host setup and a generic MCP Registry descriptor for the shared Spine Network MCP endpoint | [Distribution index](distribution/index.json) |
 | Claude Code marketplace | The Spine Network plugin and one plugin for each Spine Workspace connector | [Claude marketplace](.claude-plugin/marketplace.json) |
+| Federated registries | Public MCP servers cataloged from external registries, starting with the Official MCP Registry. Listed for discovery only and unverified for trust | [Official MCP Registry snapshot](marketplace/registries/official-mcp/index.json) |
 
 The Platform Gateway supplies the public app, AI host, third-party MCP, accelerator, and bundle inventories. The repository maintains editorial shelves and adds discovery entries for Spine packages. One Auth and the Platform connection registry own identity, installation, authorization, and account state. [Public Gateway catalog](https://gateway.spineworkspace.com/api/v1/connectors/catalog)
 
@@ -65,6 +66,17 @@ claude plugin install spine-hubspot@spineworkspace   # any connector: spine-<cat
 
 The marketplace and plugins are generated from the catalog by `npm run generate`. Do not edit `.claude-plugin/` or `plugins/` by hand. Run `claude plugin validate .` to check them with Claude Code.
 
+## Federated MCP registries
+
+Spine Marketplace catalogs public MCP servers from external registries through one adapter per registry. The first adapter reads the [Official MCP Registry](https://registry.modelcontextprotocol.io), whose read API is intended for aggregators ([registry guidance](https://github.com/modelcontextprotocol/registry/blob/main/docs/modelcontextprotocol-io/registry-aggregators.mdx)).
+
+- **Discovery, not activation.** A cataloged server is `trust: "unverified"`. It is not trusted or executable in Spine until the Platform verifies compatibility and an organization selects, registers, authorizes and activates it in its tenant MCP Pool.
+- **Admission policy.** The adapter keeps the latest version of each server, removes duplicates by name, and admits a server only if it is active, has a source repository or website, has a remote endpoint or an installable package, and comes from a publisher with no more than 10 servers in the registry. Rejections are counted by reason in the index.
+- **Public metadata only.** Each record keeps name, title, description, version, links, remote endpoints, package identifiers and whether the server declares a secret input. Input descriptions, argument templates and icons are dropped. Records follow [the registry server schema](marketplace/schemas/registry-server.schema.json).
+- **Separate from the main catalog.** Registry servers are stored in `marketplace/registries/<registry>/` as an index and 16 shards keyed by a hash of the server name. The external marketplace lists each registry with its count and index, so consumers load registry data only when they need it.
+
+`npm run sync:registry` fetches the registry and rewrites the snapshot. Use `--from <capture.json[.gz]>` to build from a captured `/v0.1/servers` response. When no server changed, the snapshot keeps its previous `fetchedAt` and the command leaves the files untouched. The [registry sync workflow](.github/workflows/sync-registry.yml) runs weekly and opens a pull request like the Gateway sync.
+
 ## Refresh and verify the catalog
 
 Use Node.js 22 or later. Commit source and generated changes together so consumers can use the JSON directly.
@@ -73,6 +85,7 @@ Use Node.js 22 or later. Commit source and generated changes together so consume
 npm ci --ignore-scripts
 npm run sync:gateway
 npm run sync:mcp -- ../spineworkspace-live main
+npm run sync:registry
 npm run generate
 npm test
 ```
