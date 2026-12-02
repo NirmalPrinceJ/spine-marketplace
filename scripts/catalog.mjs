@@ -4,11 +4,12 @@ import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 
 import { dirname, join } from "node:path";
 import Ajv from "ajv/dist/2020.js";
 import { buildAppShelves } from "./app-shelves.mjs";
+import { buildModels, buildProviders, modelShelf, providerShelf } from "./ai-catalog.mjs";
 import { buildClaudeMarketplace, claudeMarketplacePath } from "./claude-marketplace.mjs";
 import { buildDistribution } from "./distribution.mjs";
 import { buildDomainPacks, domainPackPath } from "./domain-packs.mjs";
 import { buildLiveStatus, liveStatusPath } from "./live-status.mjs";
-import { buildProfiles, profileIndexPath, profilePath } from "./profiles.mjs";
+import { buildProfiles, profileIndexPath, profileOrder, profilePath } from "./profiles.mjs";
 import {
   catalogUrl, gatewayUrl, json, projectGateway, readJson, root, uniqueBy,
 } from "./sources.mjs";
@@ -59,6 +60,18 @@ const external = [
       id: mcpLegacyIds.get(id) ?? id, platformId: id, kind: "mcp", source: "platform-gateway",
       note: "Third-party MCP listing awaiting tenant registration and authorization.",
     })),
+  },
+  {
+    ...providerShelf,
+    packages: buildProviders({ providers: load("sources/ai-providers.json"), profiles: profileOrder }),
+  },
+  {
+    ...modelShelf,
+    packages: buildModels({
+      models: load("sources/ai-models.json"),
+      providers: load("sources/ai-providers.json"),
+      profiles: profileOrder,
+    }),
   },
   ...specialtyApps,
   {
@@ -179,6 +192,8 @@ const claudeMarketplace = buildClaudeMarketplace({
 for (const [path, content] of claudeMarketplace.files) files.set(path, content);
 const sha256 = (text) => `sha256:${createHash("sha256").update(text).digest("hex")}`;
 const schemaContent = readFileSync(join(root, "marketplace/schemas/package.schema.json"), "utf8");
+const aiProviderSource = readFileSync(join(root, "marketplace/sources/ai-providers.json"), "utf8");
+const aiModelSource = readFileSync(join(root, "marketplace/sources/ai-models.json"), "utf8");
 const artifactChecksums = {
   external: sha256(files.get("marketplace/external/marketplace.json")),
   internal: sha256(files.get("marketplace/internal/marketplace.json")),
@@ -190,6 +205,8 @@ const artifactChecksums = {
   profilesCustomerZero: sha256(files.get(profilePath("customer_zero"))),
   profilesExternal: sha256(files.get(profilePath("external"))),
   liveStatus: sha256(files.get(liveStatusPath)),
+  aiProviders: sha256(aiProviderSource),
+  aiModels: sha256(aiModelSource),
   schema: sha256(schemaContent),
 };
 const catalogChecksum = sha256(

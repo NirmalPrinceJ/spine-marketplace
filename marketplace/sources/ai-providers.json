@@ -1,0 +1,27 @@
+{
+  "version": "spine-marketplace-ai-providers.v1",
+  "note": "Candidate AI provider integrations. Every entry is discovery only: no credential is held, no capability is asserted, and no model is routed. A provider becomes usable in Spine after its adapter is deployed and a tenant authorization is verified.",
+  "verified": false,
+  "providers": [
+    {"id": "openai", "name": "OpenAI", "tier": "foundation", "adapterId": "openai", "homepage": "https://openai.com", "deploymentModes": ["customer-owned", "host-managed"]},
+    {"id": "anthropic", "name": "Anthropic", "tier": "foundation", "adapterId": "anthropic", "homepage": "https://www.anthropic.com", "deploymentModes": ["customer-owned", "host-managed"]},
+    {"id": "google", "name": "Google AI", "tier": "foundation", "adapterId": "google-genai", "homepage": "https://ai.google.dev", "deploymentModes": ["customer-owned", "host-managed"]},
+    {"id": "xai", "name": "xAI", "tier": "foundation", "adapterId": "xai", "homepage": "https://x.ai", "deploymentModes": ["customer-owned"]},
+    {"id": "mistral", "name": "Mistral AI", "tier": "foundation", "adapterId": "mistral", "homepage": "https://mistral.ai", "deploymentModes": ["customer-owned"]},
+    {"id": "cohere", "name": "Cohere", "tier": "foundation", "adapterId": "cohere", "homepage": "https://cohere.com", "deploymentModes": ["customer-owned"]},
+    {"id": "deepseek", "name": "DeepSeek", "tier": "foundation", "adapterId": "deepseek", "homepage": "https://www.deepseek.com", "deploymentModes": ["customer-owned"]},
+    {"id": "azure-ai", "name": "Azure AI", "tier": "cloud", "adapterId": "azure-openai", "homepage": "https://azure.microsoft.com", "deploymentModes": ["customer-owned", "spine-managed"]},
+    {"id": "bedrock", "name": "Amazon Bedrock", "tier": "cloud", "adapterId": "aws-bedrock", "homepage": "https://aws.amazon.com/bedrock", "deploymentModes": ["customer-owned", "spine-managed"]},
+    {"id": "vertex-ai", "name": "Google Vertex AI", "tier": "cloud", "adapterId": "google-vertex", "homepage": "https://cloud.google.com/vertex-ai", "deploymentModes": ["customer-owned", "spine-managed"]},
+    {"id": "workers-ai", "name": "Cloudflare Workers AI", "tier": "cloud", "adapterId": "cloudflare-workers-ai", "homepage": "https://www.cloudflare.com", "deploymentModes": ["customer-owned", "spine-managed"]},
+    {"id": "openrouter", "name": "OpenRouter", "tier": "gateway", "adapterId": "openrouter", "homepage": "https://openrouter.ai", "deploymentModes": ["customer-owned", "spine-managed"]},
+    {"id": "groq", "name": "Groq", "tier": "gateway", "adapterId": "groq", "homepage": "https://groq.com", "deploymentModes": ["customer-owned"]},
+    {"id": "together", "name": "Together AI", "tier": "gateway", "adapterId": "together", "homepage": "https://www.together.ai", "deploymentModes": ["customer-owned"]},
+    {"id": "fireworks", "name": "Fireworks AI", "tier": "gateway", "adapterId": "fireworks", "homepage": "https://fireworks.ai", "deploymentModes": ["customer-owned"]},
+    {"id": "huggingface", "name": "Hugging Face", "tier": "gateway", "adapterId": "huggingface", "homepage": "https://huggingface.co", "deploymentModes": ["customer-owned", "self-hosted"]},
+    {"id": "replicate", "name": "Replicate", "tier": "gateway", "adapterId": "replicate", "homepage": "https://replicate.com", "deploymentModes": ["customer-owned"]},
+    {"id": "ollama", "name": "Ollama", "tier": "self-hosted", "adapterId": "ollama", "homepage": "https://ollama.com", "deploymentModes": ["self-hosted"]},
+    {"id": "vllm", "name": "vLLM", "tier": "self-hosted", "adapterId": "vllm", "homepage": "https://vllm.ai", "deploymentModes": ["self-hosted"]},
+    {"id": "lmstudio", "name": "LM Studio", "tier": "self-hosted", "adapterId": "lmstudio", "homepage": "https://lmstudio.ai", "deploymentModes": ["self-hosted"]}
+  ]
+}

@@ -1,0 +1,756 @@
+{
+  "marketplace": "external",
+  "category": "AI providers",
+  "published": true,
+  "packages": [
+    {
+      "source": "provider-catalog",
+      "category": "AI providers",
+      "id": "ai-provider-openai",
+      "name": "OpenAI",
+      "kind": "provider",
+      "providerId": "openai",
+      "adapterId": "openai",
+      "tier": "foundation",
+      "homepage": "https://openai.com",
+      "authMethods": [
+        "api-key"
+      ],
+      "capabilities": [],
+      "deploymentModes": [
+        "customer-owned",
+        "host-managed"
+      ],
+      "supportedProfiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "verified": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "note": "Candidate foundation provider integration. No credential is held, no capability is asserted and no model is routed until its adapter is deployed and a tenant authorization is verified.",
+      "market": "external",
+      "shelf": "ai-providers",
+      "published": true,
+      "connected": false,
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
+    },
+    {
+      "source": "provider-catalog",
+      "category": "AI providers",
+      "id": "ai-provider-anthropic",
+      "name": "Anthropic",
+      "kind": "provider",
+      "providerId": "anthropic",
+      "adapterId": "anthropic",
+      "tier": "foundation",
+      "homepage": "https://www.anthropic.com",
+      "authMethods": [
+        "api-key"
+      ],
+      "capabilities": [],
+      "deploymentModes": [
+        "customer-owned",
+        "host-managed"
+      ],
+      "supportedProfiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "verified": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "note": "Candidate foundation provider integration. No credential is held, no capability is asserted and no model is routed until its adapter is deployed and a tenant authorization is verified.",
+      "market": "external",
+      "shelf": "ai-providers",
+      "published": true,
+      "connected": false,
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
+    },
+    {
+      "source": "provider-catalog",
+      "category": "AI providers",
+      "id": "ai-provider-google",
+      "name": "Google AI",
+      "kind": "provider",
+      "providerId": "google",
+      "adapterId": "google-genai",
+      "tier": "foundation",
+      "homepage": "https://ai.google.dev",
+      "authMethods": [
+        "api-key"
+      ],
+      "capabilities": [],
+      "deploymentModes": [
+        "customer-owned",
+        "host-managed"
+      ],
+      "supportedProfiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "verified": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "note": "Candidate foundation provider integration. No credential is held, no capability is asserted and no model is routed until its adapter is deployed and a tenant authorization is verified.",
+      "market": "external",
+      "shelf": "ai-providers",
+      "published": true,
+      "connected": false,
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
+    },
+    {
+      "source": "provider-catalog",
+      "category": "AI providers",
+      "id": "ai-provider-xai",
+      "name": "xAI",
+      "kind": "provider",
+      "providerId": "xai",
+      "adapterId": "xai",
+      "tier": "foundation",
+      "homepage": "https://x.ai",
+      "authMethods": [
+        "api-key"
+      ],
+      "capabilities": [],
+      "deploymentModes": [
+        "customer-owned"
+      ],
+      "supportedProfiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "verified": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "note": "Candidate foundation provider integration. No credential is held, no capability is asserted and no model is routed until its adapter is deployed and a tenant authorization is verified.",
+      "market": "external",
+      "shelf": "ai-providers",
+      "published": true,
+      "connected": false,
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
+    },
+    {
+      "source": "provider-catalog",
+      "category": "AI providers",
+      "id": "ai-provider-mistral",
+      "name": "Mistral AI",
+      "kind": "provider",
+      "providerId": "mistral",
+      "adapterId": "mistral",
+      "tier": "foundation",
+      "homepage": "https://mistral.ai",
+      "authMethods": [
+        "api-key"
+      ],
+      "capabilities": [],
+      "deploymentModes": [
+        "customer-owned"
+      ],
+      "supportedProfiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "verified": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "note": "Candidate foundation provider integration. No credential is held, no capability is asserted and no model is routed until its adapter is deployed and a tenant authorization is verified.",
+      "market": "external",
+      "shelf": "ai-providers",
+      "published": true,
+      "connected": false,
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
+    },
+    {
+      "source": "provider-catalog",
+      "category": "AI providers",
+      "id": "ai-provider-cohere",
+      "name": "Cohere",
+      "kind": "provider",
+      "providerId": "cohere",
+      "adapterId": "cohere",
+      "tier": "foundation",
+      "homepage": "https://cohere.com",
+      "authMethods": [
+        "api-key"
+      ],
+      "capabilities": [],
+      "deploymentModes": [
+        "customer-owned"
+      ],
+      "supportedProfiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "verified": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "note": "Candidate foundation provider integration. No credential is held, no capability is asserted and no model is routed until its adapter is deployed and a tenant authorization is verified.",
+      "market": "external",
+      "shelf": "ai-providers",
+      "published": true,
+      "connected": false,
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
+    },
+    {
+      "source": "provider-catalog",
+      "category": "AI providers",
+      "id": "ai-provider-deepseek",
+      "name": "DeepSeek",
+      "kind": "provider",
+      "providerId": "deepseek",
+      "adapterId": "deepseek",
+      "tier": "foundation",
+      "homepage": "https://www.deepseek.com",
+      "authMethods": [
+        "api-key"
+      ],
+      "capabilities": [],
+      "deploymentModes": [
+        "customer-owned"
+      ],
+      "supportedProfiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "verified": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "note": "Candidate foundation provider integration. No credential is held, no capability is asserted and no model is routed until its adapter is deployed and a tenant authorization is verified.",
+      "market": "external",
+      "shelf": "ai-providers",
+      "published": true,
+      "connected": false,
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
+    },
+    {
+      "source": "provider-catalog",
+      "category": "AI providers",
+      "id": "ai-provider-azure-ai",
+      "name": "Azure AI",
+      "kind": "provider",
+      "providerId": "azure-ai",
+      "adapterId": "azure-openai",
+      "tier": "cloud",
+      "homepage": "https://azure.microsoft.com",
+      "authMethods": [
+        "api-key"
+      ],
+      "capabilities": [],
+      "deploymentModes": [
+        "customer-owned",
+        "spine-managed"
+      ],
+      "supportedProfiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "verified": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "note": "Candidate cloud provider integration. No credential is held, no capability is asserted and no model is routed until its adapter is deployed and a tenant authorization is verified.",
+      "market": "external",
+      "shelf": "ai-providers",
+      "published": true,
+      "connected": false,
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
+    },
+    {
+      "source": "provider-catalog",
+      "category": "AI providers",
+      "id": "ai-provider-bedrock",
+      "name": "Amazon Bedrock",
+      "kind": "provider",
+      "providerId": "bedrock",
+      "adapterId": "aws-bedrock",
+      "tier": "cloud",
+      "homepage": "https://aws.amazon.com/bedrock",
+      "authMethods": [
+        "api-key"
+      ],
+      "capabilities": [],
+      "deploymentModes": [
+        "customer-owned",
+        "spine-managed"
+      ],
+      "supportedProfiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "verified": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "note": "Candidate cloud provider integration. No credential is held, no capability is asserted and no model is routed until its adapter is deployed and a tenant authorization is verified.",
+      "market": "external",
+      "shelf": "ai-providers",
+      "published": true,
+      "connected": false,
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
+    },
+    {
+      "source": "provider-catalog",
+      "category": "AI providers",
+      "id": "ai-provider-vertex-ai",
+      "name": "Google Vertex AI",
+      "kind": "provider",
+      "providerId": "vertex-ai",
+      "adapterId": "google-vertex",
+      "tier": "cloud",
+      "homepage": "https://cloud.google.com/vertex-ai",
+      "authMethods": [
+        "api-key"
+      ],
+      "capabilities": [],
+      "deploymentModes": [
+        "customer-owned",
+        "spine-managed"
+      ],
+      "supportedProfiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "verified": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "note": "Candidate cloud provider integration. No credential is held, no capability is asserted and no model is routed until its adapter is deployed and a tenant authorization is verified.",
+      "market": "external",
+      "shelf": "ai-providers",
+      "published": true,
+      "connected": false,
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
+    },
+    {
+      "source": "provider-catalog",
+      "category": "AI providers",
+      "id": "ai-provider-workers-ai",
+      "name": "Cloudflare Workers AI",
+      "kind": "provider",
+      "providerId": "workers-ai",
+      "adapterId": "cloudflare-workers-ai",
+      "tier": "cloud",
+      "homepage": "https://www.cloudflare.com",
+      "authMethods": [
+        "api-key"
+      ],
+      "capabilities": [],
+      "deploymentModes": [
+        "customer-owned",
+        "spine-managed"
+      ],
+      "supportedProfiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "verified": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "note": "Candidate cloud provider integration. No credential is held, no capability is asserted and no model is routed until its adapter is deployed and a tenant authorization is verified.",
+      "market": "external",
+      "shelf": "ai-providers",
+      "published": true,
+      "connected": false,
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
+    },
+    {
+      "source": "provider-catalog",
+      "category": "AI providers",
+      "id": "ai-provider-openrouter",
+      "name": "OpenRouter",
+      "kind": "provider",
+      "providerId": "openrouter",
+      "adapterId": "openrouter",
+      "tier": "gateway",
+      "homepage": "https://openrouter.ai",
+      "authMethods": [
+        "api-key"
+      ],
+      "capabilities": [],
+      "deploymentModes": [
+        "customer-owned",
+        "spine-managed"
+      ],
+      "supportedProfiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "verified": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "note": "Candidate gateway provider integration. No credential is held, no capability is asserted and no model is routed until its adapter is deployed and a tenant authorization is verified.",
+      "market": "external",
+      "shelf": "ai-providers",
+      "published": true,
+      "connected": false,
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
+    },
+    {
+      "source": "provider-catalog",
+      "category": "AI providers",
+      "id": "ai-provider-groq",
+      "name": "Groq",
+      "kind": "provider",
+      "providerId": "groq",
+      "adapterId": "groq",
+      "tier": "gateway",
+      "homepage": "https://groq.com",
+      "authMethods": [
+        "api-key"
+      ],
+      "capabilities": [],
+      "deploymentModes": [
+        "customer-owned"
+      ],
+      "supportedProfiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "verified": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "note": "Candidate gateway provider integration. No credential is held, no capability is asserted and no model is routed until its adapter is deployed and a tenant authorization is verified.",
+      "market": "external",
+      "shelf": "ai-providers",
+      "published": true,
+      "connected": false,
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
+    },
+    {
+      "source": "provider-catalog",
+      "category": "AI providers",
+      "id": "ai-provider-together",
+      "name": "Together AI",
+      "kind": "provider",
+      "providerId": "together",
+      "adapterId": "together",
+      "tier": "gateway",
+      "homepage": "https://www.together.ai",
+      "authMethods": [
+        "api-key"
+      ],
+      "capabilities": [],
+      "deploymentModes": [
+        "customer-owned"
+      ],
+      "supportedProfiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "verified": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "note": "Candidate gateway provider integration. No credential is held, no capability is asserted and no model is routed until its adapter is deployed and a tenant authorization is verified.",
+      "market": "external",
+      "shelf": "ai-providers",
+      "published": true,
+      "connected": false,
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
+    },
+    {
+      "source": "provider-catalog",
+      "category": "AI providers",
+      "id": "ai-provider-fireworks",
+      "name": "Fireworks AI",
+      "kind": "provider",
+      "providerId": "fireworks",
+      "adapterId": "fireworks",
+      "tier": "gateway",
+      "homepage": "https://fireworks.ai",
+      "authMethods": [
+        "api-key"
+      ],
+      "capabilities": [],
+      "deploymentModes": [
+        "customer-owned"
+      ],
+      "supportedProfiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "verified": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "note": "Candidate gateway provider integration. No credential is held, no capability is asserted and no model is routed until its adapter is deployed and a tenant authorization is verified.",
+      "market": "external",
+      "shelf": "ai-providers",
+      "published": true,
+      "connected": false,
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
+    },
+    {
+      "source": "provider-catalog",
+      "category": "AI providers",
+      "id": "ai-provider-huggingface",
+      "name": "Hugging Face",
+      "kind": "provider",
+      "providerId": "huggingface",
+      "adapterId": "huggingface",
+      "tier": "gateway",
+      "homepage": "https://huggingface.co",
+      "authMethods": [
+        "api-key"
+      ],
+      "capabilities": [],
+      "deploymentModes": [
+        "customer-owned",
+        "self-hosted"
+      ],
+      "supportedProfiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "verified": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "note": "Candidate gateway provider integration. No credential is held, no capability is asserted and no model is routed until its adapter is deployed and a tenant authorization is verified.",
+      "market": "external",
+      "shelf": "ai-providers",
+      "published": true,
+      "connected": false,
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
+    },
+    {
+      "source": "provider-catalog",
+      "category": "AI providers",
+      "id": "ai-provider-replicate",
+      "name": "Replicate",
+      "kind": "provider",
+      "providerId": "replicate",
+      "adapterId": "replicate",
+      "tier": "gateway",
+      "homepage": "https://replicate.com",
+      "authMethods": [
+        "api-key"
+      ],
+      "capabilities": [],
+      "deploymentModes": [
+        "customer-owned"
+      ],
+      "supportedProfiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "verified": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "note": "Candidate gateway provider integration. No credential is held, no capability is asserted and no model is routed until its adapter is deployed and a tenant authorization is verified.",
+      "market": "external",
+      "shelf": "ai-providers",
+      "published": true,
+      "connected": false,
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
+    },
+    {
+      "source": "provider-catalog",
+      "category": "AI providers",
+      "id": "ai-provider-ollama",
+      "name": "Ollama",
+      "kind": "provider",
+      "providerId": "ollama",
+      "adapterId": "ollama",
+      "tier": "self-hosted",
+      "homepage": "https://ollama.com",
+      "authMethods": [
+        "api-key"
+      ],
+      "capabilities": [],
+      "deploymentModes": [
+        "self-hosted"
+      ],
+      "supportedProfiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "verified": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "note": "Candidate self-hosted provider integration. No credential is held, no capability is asserted and no model is routed until its adapter is deployed and a tenant authorization is verified.",
+      "market": "external",
+      "shelf": "ai-providers",
+      "published": true,
+      "connected": false,
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
+    },
+    {
+      "source": "provider-catalog",
+      "category": "AI providers",
+      "id": "ai-provider-vllm",
+      "name": "vLLM",
+      "kind": "provider",
+      "providerId": "vllm",
+      "adapterId": "vllm",
+      "tier": "self-hosted",
+      "homepage": "https://vllm.ai",
+      "authMethods": [
+        "api-key"
+      ],
+      "capabilities": [],
+      "deploymentModes": [
+        "self-hosted"
+      ],
+      "supportedProfiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "verified": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "note": "Candidate self-hosted provider integration. No credential is held, no capability is asserted and no model is routed until its adapter is deployed and a tenant authorization is verified.",
+      "market": "external",
+      "shelf": "ai-providers",
+      "published": true,
+      "connected": false,
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
+    },
+    {
+      "source": "provider-catalog",
+      "category": "AI providers",
+      "id": "ai-provider-lmstudio",
+      "name": "LM Studio",
+      "kind": "provider",
+      "providerId": "lmstudio",
+      "adapterId": "lmstudio",
+      "tier": "self-hosted",
+      "homepage": "https://lmstudio.ai",
+      "authMethods": [
+        "api-key"
+      ],
+      "capabilities": [],
+      "deploymentModes": [
+        "self-hosted"
+      ],
+      "supportedProfiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "verified": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "note": "Candidate self-hosted provider integration. No credential is held, no capability is asserted and no model is routed until its adapter is deployed and a tenant authorization is verified.",
+      "market": "external",
+      "shelf": "ai-providers",
+      "published": true,
+      "connected": false,
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
+    }
+  ]
+}

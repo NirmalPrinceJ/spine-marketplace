@@ -21,13 +21,15 @@
         "stable"
       ],
       "counts": {
-        "total": 598,
+        "total": 1083,
         "internal": 194,
-        "external": 404,
+        "external": 889,
         "byKind": {
           "plugin": 18,
           "connector": 380,
           "mcp": 18,
+          "provider": 20,
+          "model": 465,
           "service": 5,
           "agent": 6,
           "skill": 66,
@@ -52,6 +54,8 @@
           "Marketing automation and email": 22,
           "Content, CMS and design": 16,
           "MCP registry": 15,
+          "AI providers": 20,
+          "AI models": 465,
           "Project infrastructure": 21,
           "Conversation intelligence": 8,
           "Proposals and e-signature": 8,
@@ -91,13 +95,15 @@
         "stable"
       ],
       "counts": {
-        "total": 597,
+        "total": 1082,
         "internal": 193,
-        "external": 404,
+        "external": 889,
         "byKind": {
           "plugin": 18,
           "connector": 380,
           "mcp": 17,
+          "provider": 20,
+          "model": 465,
           "service": 5,
           "agent": 6,
           "skill": 66,
@@ -122,6 +128,8 @@
           "Marketing automation and email": 22,
           "Content, CMS and design": 16,
           "MCP registry": 15,
+          "AI providers": 20,
+          "AI models": 465,
           "Project infrastructure": 21,
           "Conversation intelligence": 8,
           "Proposals and e-signature": 8,
@@ -160,13 +168,15 @@
         "stable"
       ],
       "counts": {
-        "total": 597,
+        "total": 1082,
         "internal": 193,
-        "external": 404,
+        "external": 889,
         "byKind": {
           "plugin": 18,
           "connector": 380,
           "mcp": 17,
+          "provider": 20,
+          "model": 465,
           "service": 5,
           "agent": 6,
           "skill": 66,
@@ -191,6 +201,8 @@
           "Marketing automation and email": 22,
           "Content, CMS and design": 16,
           "MCP registry": 15,
+          "AI providers": 20,
+          "AI models": 465,
           "Project infrastructure": 21,
           "Conversation intelligence": 8,
           "Proposals and e-signature": 8,
@@ -221,8 +233,8 @@
     }
   ],
   "counts": {
-    "development": 598,
-    "customer_zero": 597,
-    "external": 597
+    "development": 1083,
+    "customer_zero": 1082,
+    "external": 1082
   }
 }

@@ -22,7 +22,9 @@
       "service": 4,
       "plugin": 4,
       "package": 3,
-      "skill": 3
+      "skill": 3,
+      "provider": 4,
+      "model": 5
     },
     "byProfile": {
       "development": 3,
@@ -37,9 +39,9 @@
     "proofsPassed": 9,
     "proofsFailed": 0,
     "proofsStale": 0,
-    "listings": 598,
+    "listings": 1083,
     "live": 0,
-    "catalogOnly": 598,
+    "catalogOnly": 1083,
     "byProfile": {
       "development": 0,
       "customer_zero": 0,

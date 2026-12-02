@@ -14,7 +14,8 @@
     "sync:mcp": "node scripts/sync-mcp.mjs",
     "probe:live": "node scripts/probe-live.mjs",
     "probe:live:check": "node scripts/probe-live.mjs --check",
-    "token:mcp": "node scripts/get-mcp-token.mjs"
+    "token:mcp": "node scripts/get-mcp-token.mjs",
+    "sync:models": "node scripts/sync-models.mjs"
   },
   "devDependencies": {
     "ajv": "8.20.0"

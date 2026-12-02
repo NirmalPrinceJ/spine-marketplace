@@ -28,6 +28,10 @@ export const REQUIRED_LEVEL_BY_KIND = {
   plugin: 4,
   package: 3,
   skill: 3,
+  // A provider needs an authorized, tenant-bound credential (4). A model needs a
+  // real inference to have run (5); appearing in a provider catalog is level 1.
+  provider: 4,
+  model: 5,
 };
 
 // A developer may install against an authenticated surface; an external customer
