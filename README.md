@@ -82,6 +82,17 @@ npm test
 - Edit the public descriptions, shelf assignments, Workbench mappings, and discovery listings in [the editorial source](marketplace/sources/editorial.json). Give a discovery listing the ID the Gateway would use, so the Gateway entry replaces it when published. `npm test` rejects a listing whose name repeats another connector. Workbench route IDs follow [the Platform domain catalog](https://github.com/SpineInnovTech/spineworkspace-live/blob/f9cd42b622a6b75c3e6a73a72c94dbff0c18e7ce/packages/workbench-config/src/domain-catalog.ts).
 - `npm test` verifies the source projections, domain coverage, skill and workflow references, routing, host artifacts, the Claude Code marketplace, and generated files offline. Package details use [the JSON Schema](marketplace/schemas/package.schema.json).
 
+## Automated Gateway sync
+
+[The sync workflow](.github/workflows/sync-catalog.yml) runs every six hours. When the live Gateway differs from the committed snapshot, it regenerates the catalog, runs the tests, and opens or updates a pull request from `automation/sync-gateway-catalog`.
+
+Give the workflow a GitHub App so that CI runs on that pull request without manual approval:
+
+1. Create a GitHub App with no webhook and two repository permissions: **Contents: Read and write** and **Pull requests: Read and write**. Install it on this repository only.
+2. Add a repository variable `SYNC_APP_CLIENT_ID` containing the App's client ID, and a repository secret `SYNC_APP_PRIVATE_KEY` containing a private key generated for the App.
+
+Until both values are set, the workflow uses `GITHUB_TOKEN`, and it logs a warning when only one of them is set. Opening the pull request then requires **Settings > Actions > General > Allow GitHub Actions to create and approve pull requests**, and the pull request's CI waits until someone with write access selects **Approve workflows to run**.
+
 ## Consume the catalog in product surfaces
 
 See [catalog consumption](docs/catalog-consumption.md) for the dependency-free discovery module, domain projection lookup, and Platform authorization boundaries.
