@@ -14,6 +14,7 @@
           "id": "objective-evidence", "name": "Review objective evidence",
           "reads": ["Adopted objectives", "KPI history", "Source evidence"],
           "tools": ["get_goals", "get_kpis", "get_evidence"],
+          "connectors": ["google-sheets", "notion", "metabase", "tableau"],
           "output": "Objective scorecard with source references and evidence gaps",
           "note": "Trace progress against adopted objectives and flag gaps that require an owner."
         },
@@ -21,6 +22,7 @@
           "id": "decision-brief", "name": "Prepare a decision brief",
           "reads": ["Open decisions", "Prior commitments", "Dependencies"],
           "tools": ["get_decisions", "get_commitments", "get_related"],
+          "connectors": ["notion", "confluence", "google-docs", "slack"],
           "output": "Decision brief with options, dependencies and proposed owners",
           "note": "Connect a pending leadership decision to the commitments it changes."
         },
@@ -28,8 +30,17 @@
           "id": "portfolio-impact", "name": "Summarize portfolio impact",
           "reads": ["Portfolio Work", "Changes", "Impact evidence"],
           "tools": ["get_work", "get_impact_summary"],
+          "connectors": ["jira", "asana", "monday", "smartsheet"],
           "output": "Portfolio impact brief ordered by affected objectives and Work",
           "note": "Group changes by business impact and identify the Work that requires leadership attention."
+        },
+        {
+          "id": "strategy-context", "name": "Assemble strategic planning context",
+          "reads": ["Adopted objectives", "Market signals", "Prior plan outcomes"],
+          "tools": ["get_goals", "get_signals", "get_history", "get_business_context"],
+          "connectors": ["google-docs", "notion", "confluence", "similarweb"],
+          "output": "Planning pack with prior outcomes, market signals and candidate objectives",
+          "note": "Ground a planning cycle in what the last plan delivered and what has changed since."
         }
       ],
       "workflows": [
@@ -50,6 +61,15 @@
           "output": "Versioned decision and linked commitments",
           "verification": "Read back the decision version and confirm affected Work links and owner acknowledgments.",
           "note": "Carry leadership decisions into the Work they affect."
+        },
+        {
+          "id": "strategic-planning", "name": "Strategic planning cycle",
+          "trigger": "Leadership opens an annual or quarterly planning cycle.",
+          "skills": ["strategy-context", "objective-evidence", "decision-brief"],
+          "approval": {"reviewer": "Executive sponsor", "requiredFor": "Adopting new objectives, targets and owners"},
+          "output": "Adopted plan with versioned objectives, owners and target dates",
+          "verification": "Read back each adopted objective version and confirm it has an owner, a KPI and a target date.",
+          "note": "Turn planning evidence into adopted objectives the operating review can track."
         }
       ]
     },
@@ -63,6 +83,7 @@
           "id": "deal-qualification", "name": "Qualify deal evidence",
           "reads": ["Account ID", "Opportunity records", "Stakeholders", "Next steps"],
           "tools": ["get_entity_detail", "get_related", "get_evidence"],
+          "connectors": ["salesforce", "hubspot", "dynamics-365", "gong"],
           "output": "Opportunity brief with verified signals and missing qualification evidence",
           "note": "Check stage evidence and buyer commitments against the authorized account context."
         },
@@ -70,6 +91,7 @@
           "id": "forecast-review", "name": "Review forecast assumptions",
           "reads": ["Pipeline snapshot", "Forecast changes", "Commitments"],
           "tools": ["get_kpis", "get_changes", "get_commitments"],
+          "connectors": ["salesforce", "hubspot", "dynamics-365", "clari"],
           "output": "Forecast variance brief with traceable deals and assumptions",
           "note": "Explain movements in the forecast and call out assumptions that need seller confirmation."
         },
@@ -77,8 +99,25 @@
           "id": "customer-handoff", "name": "Prepare a closed-won handoff",
           "reads": ["Account ID", "Closed opportunity", "Commercial commitments"],
           "tools": ["get_context", "get_commitments", "get_work"],
+          "connectors": ["salesforce", "hubspot", "dynamics-365", "docusign", "slack"],
           "output": "Account Success handoff brief linked to the originating Work",
           "note": "Carry customer objectives, stakeholders and commitments into post-sale ownership."
+        },
+        {
+          "id": "account-research", "name": "Research a target account",
+          "reads": ["Account record", "Contacts", "Firmographic signals", "Prior interactions"],
+          "tools": ["get_entity_detail", "get_related", "get_signals", "get_history"],
+          "connectors": ["salesforce", "hubspot", "dynamics-365", "apollo", "crunchbase", "zoominfo", "linkedin-sales-navigator"],
+          "output": "Account brief with buying group, signals and open questions",
+          "note": "Collect what is already known about an account before outreach or a planning session."
+        },
+        {
+          "id": "opportunity-plan", "name": "Draft an opportunity plan",
+          "reads": ["Opportunity", "Buying group", "Mutual plan commitments"],
+          "tools": ["get_entity_detail", "get_commitments", "get_available_actions", "prepare_action"],
+          "connectors": ["salesforce", "hubspot", "dynamics-365", "gong", "google-docs"],
+          "output": "Opportunity plan with next steps, owners and exit criteria per stage",
+          "note": "Turn account evidence into a stage-by-stage plan with named owners."
         }
       ],
       "workflows": [
@@ -99,6 +138,24 @@
           "output": "Accepted handoff with an accountable next owner",
           "verification": "Verify Account ID, originating Work ID and the receiving owner's acknowledgment.",
           "note": "Keep the customer commitments traceable when responsibility passes from Sales to Account Success."
+        },
+        {
+          "id": "deal-inspection", "name": "Deal inspection",
+          "trigger": "A manager inspects a committed or at-risk deal before forecast call.",
+          "skills": ["deal-qualification", "account-research"],
+          "approval": {"reviewer": "Sales manager", "requiredFor": "Changing deal stage, close date, amount or forecast category"},
+          "output": "Inspection notes and approved deal updates",
+          "verification": "Confirm approved field changes are reflected on the CRM record with their evidence links.",
+          "note": "Check each committed deal against its evidence before it counts in the forecast."
+        },
+        {
+          "id": "opportunity-planning", "name": "Account and opportunity planning",
+          "trigger": "A new strategic opportunity is created or an account plan is due.",
+          "skills": ["account-research", "opportunity-plan"],
+          "approval": {"reviewer": "Account owner", "requiredFor": "Publishing the plan and assigning next steps to others"},
+          "output": "Published opportunity plan linked to the account",
+          "verification": "Confirm every next step has an owner and date and is visible on the linked opportunity.",
+          "note": "Move from account research to an owned opportunity plan."
         }
       ]
     },
@@ -112,6 +169,7 @@
           "id": "pipeline-reconciliation", "name": "Reconcile pipeline records",
           "reads": ["Source CRM records", "Pipeline snapshots", "Entity relationships"],
           "tools": ["get_changes", "get_related", "get_evidence"],
+          "connectors": ["salesforce", "hubspot", "dynamics-365", "google-sheets"],
           "output": "Discrepancy register with source versions and affected records",
           "note": "Identify duplicate, stale and conflicting CRM records that distort reporting."
         },
@@ -119,6 +177,7 @@
           "id": "funnel-diagnostics", "name": "Diagnose funnel changes",
           "reads": ["Stage transitions", "Conversion KPIs", "Attribution evidence"],
           "tools": ["get_kpis", "get_history", "get_signals"],
+          "connectors": ["salesforce", "hubspot", "dynamics-365", "hubspot-marketing", "google-analytics"],
           "output": "Funnel variance brief with impacted stages and evidence gaps",
           "note": "Compare conversion and aging against the authorized funnel definitions."
         },
@@ -126,8 +185,25 @@
           "id": "routing-impact", "name": "Assess routing change impact",
           "reads": ["Routing rules", "Ownership assignments", "Affected Work"],
           "tools": ["get_context", "get_change_impact", "get_available_actions"],
+          "connectors": ["salesforce", "hubspot", "dynamics-365", "chili-piper"],
           "output": "Proposed routing change with affected owners and verification conditions",
           "note": "Prepare the impact case for an ownership, territory or routing change."
+        },
+        {
+          "id": "forecast-reconciliation", "name": "Reconcile forecast to bookings",
+          "reads": ["Submitted forecast", "Closed bookings", "Billing records"],
+          "tools": ["get_kpis", "get_changes", "get_evidence"],
+          "connectors": ["salesforce", "hubspot", "dynamics-365", "clari", "netsuite", "quickbooks"],
+          "output": "Forecast-to-bookings reconciliation with unexplained differences",
+          "note": "Compare what was forecast, booked and billed and explain every difference."
+        },
+        {
+          "id": "revenue-leakage", "name": "Detect revenue leakage",
+          "reads": ["Contracts", "Subscriptions", "Invoices", "Discount approvals"],
+          "tools": ["get_signals", "get_entity_detail", "get_change_impact"],
+          "connectors": ["salesforce", "hubspot", "dynamics-365", "stripe", "chargebee", "recurly"],
+          "output": "Leakage register ordered by estimated value with source evidence",
+          "note": "Find unbilled usage, expired discounts and contract-to-billing mismatches."
         }
       ],
       "workflows": [
@@ -148,6 +224,24 @@
           "output": "Versioned routing proposal and verification plan",
           "verification": "Read back the activated rule version and compare approved sample assignments to expected ownership.",
           "note": "Review how a rule change will affect current accounts and opportunities."
+        },
+        {
+          "id": "forecast-reconciliation", "name": "Forecast reconciliation",
+          "trigger": "A forecast period closes or finance requests a bookings reconciliation.",
+          "skills": ["pipeline-reconciliation", "forecast-reconciliation"],
+          "approval": {"reviewer": "RevOps lead", "requiredFor": "Correcting system-of-record values or restating forecast figures"},
+          "output": "Reconciled forecast and approved record corrections",
+          "verification": "Re-run the reconciliation after corrections and confirm remaining differences are explained.",
+          "note": "Close the loop between forecast, bookings and billing."
+        },
+        {
+          "id": "revenue-leakage-review", "name": "Revenue leakage review",
+          "trigger": "A scheduled leakage review runs or a billing anomaly signal fires.",
+          "skills": ["revenue-leakage", "funnel-diagnostics"],
+          "approval": {"reviewer": "Finance and RevOps owners", "requiredFor": "Issuing billing corrections or contacting customers"},
+          "output": "Approved recovery actions with owners",
+          "verification": "Confirm each recovery action is reflected in billing and the register item is closed with evidence.",
+          "note": "Turn leakage findings into owned recovery actions."
         }
       ]
     },
@@ -161,6 +255,7 @@
           "id": "account-health", "name": "Explain account health",
           "reads": ["Account ID", "Health signals", "Source evidence"],
           "tools": ["get_context", "get_signals", "get_evidence"],
+          "connectors": ["gainsight", "vitally", "churnzero", "salesforce", "hubspot"],
           "output": "Account health brief with cited drivers and confidence gaps",
           "note": "Explain changes in account health using evidence linked to the authorized Account ID."
         },
@@ -168,6 +263,7 @@
           "id": "renewal-readiness", "name": "Assess renewal readiness",
           "reads": ["Account ID", "Renewal dates", "Adoption KPIs", "Commitments"],
           "tools": ["get_kpis", "get_commitments", "get_history"],
+          "connectors": ["salesforce", "hubspot", "gainsight", "chargebee"],
           "output": "Renewal brief with value evidence, owners and decision dates",
           "note": "Identify open obligations and evidence needed before a renewal decision."
         },
@@ -175,6 +271,7 @@
           "id": "success-plan", "name": "Prepare a success plan",
           "reads": ["Account ID", "Customer objectives", "Open risks", "Active Work"],
           "tools": ["get_goals", "get_signals", "get_work"],
+          "connectors": ["gainsight", "vitally", "google-docs", "notion"],
           "output": "Draft success plan with milestones, dependencies and proposed owners",
           "note": "Align proposed actions to the customer's recorded objectives and known risks."
         },
@@ -183,6 +280,7 @@
           "surfaceSlug": "technical-account-success",
           "reads": ["Account ID", "Integration health", "Technical incidents", "Change events"],
           "tools": ["get_signals", "get_changes", "get_evidence"],
+          "connectors": ["datadog", "sentry", "jira", "zendesk"],
           "output": "Technical health brief with confirmed signals and investigation priorities",
           "note": "Correlate recent integration changes with observed customer impact."
         },
@@ -191,6 +289,7 @@
           "surfaceSlug": "technical-account-success",
           "reads": ["Account ID", "Incident evidence", "Technical ownership", "Reproduction evidence"],
           "tools": ["get_context", "get_related", "get_work"],
+          "connectors": ["jira", "zendesk", "slack", "pagerduty"],
           "output": "Engineering handoff with severity, impact, Work ID and evidence",
           "note": "Package the authorized evidence an engineering owner needs to act on a customer blocker."
         },
@@ -199,8 +298,17 @@
           "surfaceSlug": "technical-account-success",
           "reads": ["Account ID", "Implementation milestones", "Acceptance criteria", "Integration test evidence"],
           "tools": ["get_work", "get_commitments", "get_evidence"],
+          "connectors": ["jira", "asana", "confluence", "smartsheet"],
           "output": "Readiness brief with customer acceptance, open risks and validation evidence",
           "note": "Check implementation gates against agreed criteria and identify unresolved blockers."
+        },
+        {
+          "id": "qbr-prep", "name": "Prepare a QBR",
+          "reads": ["Account health", "Adoption metrics", "Success plan outcomes", "Open issues"],
+          "tools": ["get_kpis", "get_impact_summary", "get_commitments", "get_entity_detail"],
+          "connectors": ["gainsight", "salesforce", "hubspot", "amplitude", "google-docs"],
+          "output": "QBR deck outline with value delivered, risks and proposed next-quarter goals",
+          "note": "Show the value delivered against the success plan and agree next-quarter goals."
         }
       ],
       "workflows": [
@@ -241,6 +349,15 @@
           "output": "Reviewed technical milestone with acceptance and validation evidence",
           "verification": "Confirm test results, approved exceptions and customer acceptance against the exact milestone version.",
           "note": "Carry implementation readiness decisions into continued Account Success Work."
+        },
+        {
+          "id": "quarterly-business-review", "name": "Quarterly business review",
+          "trigger": "A customer's QBR is scheduled.",
+          "skills": ["account-health", "qbr-prep"],
+          "approval": {"reviewer": "Account Success owner", "requiredFor": "Sharing QBR material with the customer and committing next-quarter goals"},
+          "output": "Customer-ready QBR and updated success plan",
+          "verification": "Match every QBR metric to its source and confirm agreed goals are recorded in the success plan.",
+          "note": "Run a QBR from evidence and record what was agreed."
         }
       ]
     },
@@ -254,6 +371,7 @@
           "id": "case-triage", "name": "Triage case evidence",
           "reads": ["Support case", "Service targets", "Customer context"],
           "tools": ["get_context", "get_signals", "get_related"],
+          "connectors": ["zendesk", "freshdesk", "intercom", "jira-service-management", "servicenow"],
           "output": "Case triage brief with urgency, owner and escalation criteria",
           "note": "Identify operational impact and tie the case to its authorized customer and related incidents."
         },
@@ -261,6 +379,7 @@
           "id": "response-draft", "name": "Draft an evidence-based response",
           "reads": ["Case history", "Approved knowledge", "Prior customer commitments"],
           "tools": ["get_history", "get_relevant_knowledge", "get_commitments"],
+          "connectors": ["zendesk", "freshdesk", "intercom", "helpscout", "front"],
           "output": "Reviewed-source response draft with evidence references",
           "note": "Prepare a response using permitted case evidence and verified knowledge."
         },
@@ -268,8 +387,17 @@
           "id": "resolution-review", "name": "Verify resolution evidence",
           "reads": ["Case lifecycle", "Resolution evidence", "Related incidents"],
           "tools": ["get_work", "get_evidence", "get_related"],
+          "connectors": ["zendesk", "freshdesk", "intercom", "jira"],
           "output": "Resolution brief with remaining follow-up and customer verification",
           "note": "Establish whether the observed customer issue is resolved before recommending closure."
+        },
+        {
+          "id": "sla-risk", "name": "Assess SLA risk",
+          "reads": ["Open cases", "SLA policies", "Queue load"],
+          "tools": ["get_signals", "get_work", "get_kpis"],
+          "connectors": ["zendesk", "freshdesk", "jira-service-management", "servicenow", "pagerduty"],
+          "output": "SLA risk list with breach times, owners and proposed reassignments",
+          "note": "Find cases about to breach SLA while there is still time to act."
         }
       ],
       "workflows": [
@@ -290,6 +418,15 @@
           "output": "Verified case outcome and approved customer follow-up",
           "verification": "Read back the source case status and verify the resolution evidence and any communication receipt.",
           "note": "Close support Work after verifying the observed result and next customer commitment."
+        },
+        {
+          "id": "sla-management", "name": "SLA management",
+          "trigger": "A case approaches its SLA threshold or queue load exceeds plan.",
+          "skills": ["sla-risk", "case-triage"],
+          "approval": {"reviewer": "Support lead", "requiredFor": "Reassigning cases, changing priority or notifying customers of delays"},
+          "output": "Approved reassignments and customer notices",
+          "verification": "Confirm reassigned cases have new owners and check breach status at the SLA deadline.",
+          "note": "Prevent SLA breaches with owned, approved interventions."
         }
       ]
     },
@@ -303,6 +440,7 @@
           "id": "campaign-brief", "name": "Prepare a campaign brief",
           "reads": ["Campaign objectives", "Approved messaging", "Channel plan"],
           "tools": ["get_goals", "get_context", "get_relevant_knowledge"],
+          "connectors": ["hubspot-marketing", "marketo", "mailchimp", "google-docs"],
           "output": "Campaign brief with audience, messaging, owner and success measures",
           "note": "Align campaign planning to adopted objectives and approved source material."
         },
@@ -310,6 +448,7 @@
           "id": "audience-review", "name": "Review audience readiness",
           "reads": ["Audience definitions", "Approved targeting rules", "Campaign dependencies"],
           "tools": ["get_entity_detail", "get_related", "get_evidence"],
+          "connectors": ["hubspot-marketing", "marketo", "segment", "salesforce"],
           "output": "Audience readiness brief with evidence and unresolved approval checks",
           "note": "Surface missing audience approvals and confirm launch dependencies."
         },
@@ -317,8 +456,17 @@
           "id": "performance-attribution", "name": "Explain campaign performance",
           "reads": ["Campaign metrics", "Attribution basis", "Channel changes"],
           "tools": ["get_kpis", "get_changes", "get_evidence"],
+          "connectors": ["google-analytics", "google-ads", "meta-ads", "linkedin-ads", "hubspot-marketing"],
           "output": "Performance brief with contributing channels and attribution limits",
           "note": "Compare outcomes to agreed campaign measures and explain supported changes."
+        },
+        {
+          "id": "lead-qualification", "name": "Qualify inbound leads",
+          "reads": ["Lead records", "Engagement history", "Ideal customer profile"],
+          "tools": ["get_entity_detail", "get_history", "get_relevant_knowledge"],
+          "connectors": ["hubspot-marketing", "marketo", "salesforce", "hubspot", "clay"],
+          "output": "Qualified lead list with fit, intent and routing recommendation",
+          "note": "Score inbound leads against the agreed profile before they reach Sales."
         }
       ],
       "workflows": [
@@ -339,6 +487,15 @@
           "output": "Performance review with proposed experiments and evidence",
           "verification": "Compare reported metrics to the approved attribution window and record any adopted change and its owner.",
           "note": "Translate performance evidence into reviewable campaign adjustments."
+        },
+        {
+          "id": "lead-qualification-handoff", "name": "Lead qualification and Sales handoff",
+          "trigger": "New inbound leads arrive or a campaign response batch is ready.",
+          "skills": ["lead-qualification", "audience-review"],
+          "approval": {"reviewer": "Marketing operations owner", "requiredFor": "Changing lead status or routing leads to Sales"},
+          "output": "Routed qualified leads with qualification notes",
+          "verification": "Confirm routed leads appear in the CRM with owner, status and qualification evidence.",
+          "note": "Hand Sales only leads with recorded qualification evidence."
         }
       ]
     },
@@ -352,6 +509,7 @@
           "id": "invoice-reconciliation", "name": "Reconcile invoice evidence",
           "reads": ["Invoice records", "Payment receipts", "Ledger references"],
           "tools": ["get_entity_detail", "get_related", "get_evidence"],
+          "connectors": ["quickbooks", "xero", "netsuite", "stripe", "bill"],
           "output": "Invoice reconciliation list with matched receipts and unresolved differences",
           "note": "Match amounts, currencies and record versions across permitted billing and payment evidence."
         },
@@ -359,6 +517,7 @@
           "id": "variance-review", "name": "Explain financial variance",
           "reads": ["Approved financial baseline", "Actuals", "Period-end evidence"],
           "tools": ["get_kpis", "get_changes", "get_evidence"],
+          "connectors": ["netsuite", "quickbooks", "xero", "google-sheets"],
           "output": "Source-backed variance brief with timing and data gaps",
           "note": "Explain observed variances against the approved baseline and surface unresolved items for Finance."
         },
@@ -366,8 +525,25 @@
           "id": "billing-exception", "name": "Prepare a billing exception",
           "reads": ["Account and invoice references", "Billing terms", "Prior approvals"],
           "tools": ["get_context", "get_history", "get_available_actions"],
+          "connectors": ["stripe", "chargebee", "recurly", "paddle", "razorpay"],
           "output": "Billing exception brief with proposed resolution and expected readback",
           "note": "Gather the relevant invoice and contract evidence before preparing an exception for review."
+        },
+        {
+          "id": "cash-forecast", "name": "Forecast cash position",
+          "reads": ["Bank balances", "Receivables", "Payables", "Committed spend"],
+          "tools": ["get_kpis", "get_commitments", "get_signals"],
+          "connectors": ["netsuite", "quickbooks", "xero", "brex", "google-sheets"],
+          "output": "13-week cash view with assumptions and low-balance risks",
+          "note": "Project cash from receivables, payables and committed spend."
+        },
+        {
+          "id": "collections-review", "name": "Review collections",
+          "reads": ["Aged receivables", "Payment history", "Customer contacts"],
+          "tools": ["get_entity_detail", "get_history", "get_available_actions", "prepare_action"],
+          "connectors": ["quickbooks", "xero", "netsuite", "stripe", "chargebee"],
+          "output": "Collections worklist with prioritized accounts and drafted reminders",
+          "note": "Prioritize overdue accounts and prepare reminders for approval."
         }
       ],
       "workflows": [
@@ -388,6 +564,24 @@
           "output": "Documented billing decision and independent readback",
           "verification": "Verify the expected amount, currency and invoice status against the billing provider receipt and readback.",
           "note": "Resolve billing exceptions with approval and source evidence."
+        },
+        {
+          "id": "cash-flow-review", "name": "Cash flow review",
+          "trigger": "The weekly cash review opens or a low-balance signal fires.",
+          "skills": ["cash-forecast", "variance-review"],
+          "approval": {"reviewer": "Finance controller", "requiredFor": "Changing payment runs or committing spend decisions"},
+          "output": "Reviewed cash forecast and approved payment decisions",
+          "verification": "Compare the forecast with actual balances at the next review and record the variance.",
+          "note": "Keep cash decisions tied to a current, reviewed forecast."
+        },
+        {
+          "id": "collections-follow-up", "name": "Collections follow-up",
+          "trigger": "Invoices pass their due date or the collections cycle starts.",
+          "skills": ["collections-review", "invoice-reconciliation"],
+          "approval": {"reviewer": "Accounts receivable owner", "requiredFor": "Sending reminders, offering payment plans or escalating accounts"},
+          "output": "Sent reminders and recorded payment commitments",
+          "verification": "Confirm each reminder was sent and track promised payments against receipts.",
+          "note": "Chase overdue invoices with reconciled, approved outreach."
         }
       ]
     },
@@ -401,6 +595,7 @@
           "id": "handoff-mapping", "name": "Trace process handoffs",
           "reads": ["Process stages", "Work owners", "Dependencies"],
           "tools": ["get_work", "get_related", "get_commitments"],
+          "connectors": ["asana", "monday", "jira", "smartsheet"],
           "output": "Process map with pending handoffs, owners and blocking commitments",
           "note": "Identify where ownership changes and what evidence a receiving team needs."
         },
@@ -408,6 +603,7 @@
           "id": "cycle-time-analysis", "name": "Analyze process cycle time",
           "reads": ["Work timestamps", "Process targets", "Exception history"],
           "tools": ["get_kpis", "get_history", "get_signals"],
+          "connectors": ["jira", "asana", "monday", "clickup"],
           "output": "Bottleneck brief with elapsed-time breakdown and source context",
           "note": "Compare observed cycle time against operating targets and identify recurring delays."
         },
@@ -415,8 +611,17 @@
           "id": "runbook-readiness", "name": "Review runbook readiness",
           "reads": ["Runbook versions", "Process dependencies", "Control evidence"],
           "tools": ["get_relevant_knowledge", "get_related", "get_evidence"],
+          "connectors": ["confluence", "notion", "google-docs"],
           "output": "Runbook revision brief with control checks and validation criteria",
           "note": "Compare the proposed runbook to current practice and identify missing controls or owners."
+        },
+        {
+          "id": "improvement-case", "name": "Build a process improvement case",
+          "reads": ["Cycle-time history", "Handoff map", "Exception volume"],
+          "tools": ["get_kpis", "get_change_impact", "get_related"],
+          "connectors": ["asana", "jira", "google-sheets", "notion"],
+          "output": "Improvement proposal with expected impact, owners and measures",
+          "note": "Quantify a process bottleneck and the change expected to remove it."
         }
       ],
       "workflows": [
@@ -437,6 +642,15 @@
           "output": "Approved runbook revision and validation record",
           "verification": "Read back the published version and check a representative case against the approved handoff and controls.",
           "note": "Turn recurring process evidence into a reviewable runbook improvement."
+        },
+        {
+          "id": "process-optimization", "name": "Process optimization",
+          "trigger": "A process misses its cycle-time target or an improvement review is scheduled.",
+          "skills": ["cycle-time-analysis", "improvement-case"],
+          "approval": {"reviewer": "Process owner", "requiredFor": "Changing the process, its owners or its targets"},
+          "output": "Approved improvement with baseline and target measures",
+          "verification": "Measure cycle time after the change against the recorded baseline.",
+          "note": "Change a process only with a measured baseline and target."
         }
       ]
     },
@@ -450,6 +664,7 @@
           "id": "feedback-synthesis", "name": "Synthesize product feedback",
           "reads": ["Customer feedback", "Related requests", "Adoption context"],
           "tools": ["get_context", "get_related", "get_evidence"],
+          "connectors": ["intercom", "zendesk", "gong", "typeform", "surveymonkey"],
           "output": "Evidence-linked feedback themes with affected customers and gaps",
           "note": "Group related requests and connect them to account context where authorized."
         },
@@ -457,6 +672,7 @@
           "id": "adoption-review", "name": "Assess feature adoption",
           "reads": ["Adoption KPIs", "Feature changes", "Support signals"],
           "tools": ["get_kpis", "get_changes", "get_signals"],
+          "connectors": ["amplitude", "mixpanel", "pendo", "posthog", "heap"],
           "output": "Adoption brief with measured usage and unresolved friction",
           "note": "Compare usage against adopted success criteria and identify follow-up needs."
         },
@@ -464,6 +680,7 @@
           "id": "priority-brief", "name": "Prepare a roadmap priority brief",
           "reads": ["Product objectives", "Affected Work", "Evidence of impact"],
           "tools": ["get_goals", "get_work", "get_impact_summary"],
+          "connectors": ["jira", "linear", "notion"],
           "output": "Roadmap options with evidence, trade-offs and known dependencies",
           "note": "Compare candidate Work against customer needs, objectives and delivery dependencies."
         }
@@ -486,6 +703,15 @@
           "output": "Release adoption review with agreed success measures and follow-up",
           "verification": "Compare reported adoption to the approved measurement window and confirm owned follow-up Work.",
           "note": "Review observed usage and customer friction after a release."
+        },
+        {
+          "id": "roadmap-planning", "name": "Roadmap planning",
+          "trigger": "A quarterly roadmap planning session opens.",
+          "skills": ["adoption-review", "feedback-synthesis", "priority-brief"],
+          "approval": {"reviewer": "Product lead", "requiredFor": "Committing roadmap items and communicating them outside Product"},
+          "output": "Committed roadmap with evidence for each item",
+          "verification": "Confirm every committed item links to adoption or feedback evidence and has an owner.",
+          "note": "Commit roadmap items that trace back to adoption and feedback evidence."
         }
       ]
     },
@@ -499,6 +725,7 @@
           "id": "incident-evidence", "name": "Assemble incident evidence",
           "reads": ["Service signals", "Change timeline", "Verification evidence"],
           "tools": ["get_signals", "get_changes", "get_evidence"],
+          "connectors": ["pagerduty", "datadog", "sentry", "github", "slack"],
           "output": "Incident timeline with affected services and verified observations",
           "note": "Match operational symptoms to deployments and dependencies using the permitted evidence."
         },
@@ -506,6 +733,7 @@
           "id": "release-readiness", "name": "Assess release readiness",
           "reads": ["Release scope", "Acceptance tests", "Change and rollback plans"],
           "tools": ["get_work", "get_evidence", "get_change_impact"],
+          "connectors": ["github", "gitlab", "jira", "linear"],
           "output": "Readiness brief with test coverage, change risk and rollback checks",
           "note": "Identify missing validation and confirm the expected outcome for the release candidate."
         },
@@ -513,8 +741,25 @@
           "id": "delivery-risk", "name": "Assess delivery risk",
           "reads": ["Milestones", "Blocking Work", "Commitments"],
           "tools": ["get_work", "get_related", "get_commitments"],
+          "connectors": ["jira", "linear", "github", "gitlab"],
           "output": "Delivery risk brief with dependencies, owners and checkpoints",
           "note": "Trace dependencies and commitments that could affect the delivery plan."
+        },
+        {
+          "id": "delivery-status", "name": "Report delivery status",
+          "reads": ["Planned Work", "Issue and pull request status", "Milestones"],
+          "tools": ["get_work", "get_changes", "get_commitments"],
+          "connectors": ["jira", "linear", "github", "gitlab", "asana"],
+          "output": "Delivery status by milestone with slipped items and causes",
+          "note": "Compare delivery commitments with the current state of the Work."
+        },
+        {
+          "id": "postmortem-prep", "name": "Prepare a post-incident review",
+          "reads": ["Incident timeline", "Alerts", "Changes before the incident"],
+          "tools": ["get_history", "get_change_impact", "get_evidence"],
+          "connectors": ["pagerduty", "datadog", "sentry", "confluence", "notion"],
+          "output": "Post-incident review draft with timeline, contributing factors and actions",
+          "note": "Assemble a blameless review from recorded incident evidence."
         }
       ],
       "workflows": [
@@ -535,6 +780,24 @@
           "output": "Release decision with acceptance evidence and observed rollout status",
           "verification": "Confirm deployed version, health indicators and acceptance results against the approved release plan.",
           "note": "Connect release approval to independent evidence of the actual rollout."
+        },
+        {
+          "id": "delivery-tracking", "name": "Delivery tracking",
+          "trigger": "A weekly delivery review opens or a milestone date approaches.",
+          "skills": ["delivery-status", "delivery-risk"],
+          "approval": {"reviewer": "Engineering manager", "requiredFor": "Moving milestone dates or changing committed scope"},
+          "output": "Delivery report and approved scope or date changes",
+          "verification": "Confirm changed dates and scope are reflected on the milestone and communicated to dependents.",
+          "note": "Keep delivery commitments current and owned."
+        },
+        {
+          "id": "post-incident-review", "name": "Post-incident review",
+          "trigger": "An incident is resolved and its review is due.",
+          "skills": ["incident-evidence", "postmortem-prep"],
+          "approval": {"reviewer": "Incident commander", "requiredFor": "Publishing the review and assigning corrective actions"},
+          "output": "Published post-incident review with owned corrective actions",
+          "verification": "Confirm each corrective action has an owner and due date and track it to closure.",
+          "note": "Learn from incidents with evidence-based reviews and owned follow-ups."
         }
       ]
     },
@@ -548,6 +811,7 @@
           "id": "hiring-coordination", "name": "Prepare hiring process coordination",
           "reads": ["Authorized requisition", "Interview milestones", "Pending process tasks"],
           "tools": ["get_work", "get_context", "get_commitments"],
+          "connectors": ["greenhouse", "lever", "ashby", "google-calendar"],
           "output": "Process brief with interview schedules, owners and outstanding steps",
           "note": "Track authorized recruiting process tasks and route human hiring decisions to their owners."
         },
@@ -555,6 +819,7 @@
           "id": "onboarding-readiness", "name": "Review employee onboarding readiness",
           "reads": ["Authorized onboarding tasks", "Joiner milestones", "Equipment and access status"],
           "tools": ["get_work", "get_related", "get_evidence"],
+          "connectors": ["bamboohr", "rippling", "hibob", "workday"],
           "output": "Onboarding readiness brief with restricted references and responsible owners",
           "note": "Identify outstanding onboarding work from access-controlled People context."
         },
@@ -562,8 +827,25 @@
           "id": "policy-guidance", "name": "Find approved People policy",
           "reads": ["Published People policy", "Effective dates", "Role-specific guidance"],
           "tools": ["get_relevant_knowledge", "get_history", "get_evidence"],
+          "connectors": ["confluence", "notion", "google-drive", "sharepoint"],
           "output": "Policy references and questions for the authorized People owner",
           "note": "Retrieve policy versions applicable to the requested process and surface items for human review."
+        },
+        {
+          "id": "workforce-plan", "name": "Draft a workforce plan",
+          "reads": ["Headcount", "Open roles", "Attrition", "Budget"],
+          "tools": ["get_kpis", "get_goals", "get_commitments"],
+          "connectors": ["workday", "bamboohr", "rippling", "hibob", "google-sheets"],
+          "output": "Workforce plan with hiring needs by team and budget impact",
+          "note": "Align hiring needs with goals and approved budget."
+        },
+        {
+          "id": "performance-review-prep", "name": "Prepare a performance review cycle",
+          "reads": ["Review calendar", "Goals", "Approved review policy"],
+          "tools": ["get_goals", "get_relevant_knowledge", "get_work"],
+          "connectors": ["workday", "hibob", "bamboohr", "rippling"],
+          "output": "Review cycle plan with participants, deadlines and policy references",
+          "note": "Organize the review cycle. Individual ratings stay with managers and People."
         }
       ],
       "workflows": [
@@ -584,6 +866,24 @@
           "output": "Onboarding checklist with verified readiness and outstanding tasks",
           "verification": "Read back approved access and task statuses from the responsible source systems.",
           "note": "Coordinate new-joiner tasks while preserving employee record permissions."
+        },
+        {
+          "id": "workforce-planning", "name": "Workforce planning",
+          "trigger": "Annual planning opens or a team requests headcount.",
+          "skills": ["workforce-plan", "policy-guidance"],
+          "approval": {"reviewer": "People lead and budget owner", "requiredFor": "Approving headcount and opening roles"},
+          "output": "Approved workforce plan and opened roles",
+          "verification": "Confirm opened roles match the approved plan and budget.",
+          "note": "Open roles only against an approved plan."
+        },
+        {
+          "id": "performance-review-cycle", "name": "Performance review cycle",
+          "trigger": "A scheduled performance review cycle starts.",
+          "skills": ["performance-review-prep", "policy-guidance"],
+          "approval": {"reviewer": "People lead", "requiredFor": "Launching the cycle and finalizing any rating or compensation outcome"},
+          "output": "Launched review cycle and tracked completion",
+          "verification": "Confirm every participant has a completed review by the deadline and outcomes were approved by People.",
+          "note": "Run review cycles on policy and deadlines, with decisions left to people."
         }
       ]
     },
@@ -597,6 +897,7 @@
           "id": "contract-review-prep", "name": "Prepare a contract review packet",
           "reads": ["Authorized drafts", "Version history", "Approved playbook references"],
           "tools": ["get_history", "get_relevant_knowledge", "get_evidence"],
+          "connectors": ["ironclad", "docusign", "google-drive", "sharepoint"],
           "output": "Versioned review packet with sourced differences and questions for counsel",
           "note": "Collect changed clauses and policy references for the authorized legal reviewer."
         },
@@ -604,6 +905,7 @@
           "id": "obligation-index", "name": "Index approved obligations",
           "reads": ["Executed agreement", "Confirmed obligations", "Owners and dates"],
           "tools": ["get_context", "get_commitments", "get_related"],
+          "connectors": ["ironclad", "docusign", "salesforce"],
           "output": "Obligation review list with source references, dates and owners",
           "note": "Trace approved obligations to agreement evidence and identify follow-ups for counsel."
         },
@@ -611,8 +913,17 @@
           "id": "control-evidence", "name": "Assemble compliance control evidence",
           "reads": ["Applicable controls", "Source evidence", "Open findings"],
           "tools": ["get_evidence", "get_signals", "get_work"],
+          "connectors": ["vanta", "drata", "onetrust", "google-drive"],
           "output": "Control evidence packet with scope, dates and evidence gaps",
           "note": "Link control evidence to the applicable Work and record gaps requiring a human decision."
+        },
+        {
+          "id": "obligation-deadlines", "name": "Track obligation deadlines",
+          "reads": ["Approved obligations", "Renewal and notice dates", "Owners"],
+          "tools": ["get_commitments", "get_signals", "get_work"],
+          "connectors": ["ironclad", "docusign", "google-calendar", "outlook-calendar"],
+          "output": "Upcoming obligation calendar with owners and required actions",
+          "note": "Surface notice periods, renewals and deliverables before they are missed."
         }
       ],
       "workflows": [
@@ -633,6 +944,15 @@
           "output": "Scoped evidence packet and reviewed remediation Work",
           "verification": "Confirm evidence freshness and match the reviewed decision to the correct obligation or control version.",
           "note": "Keep compliance findings connected to the evidence reviewed and the responsible owner."
+        },
+        {
+          "id": "obligation-tracking", "name": "Contract obligation tracking",
+          "trigger": "An obligation deadline enters its notice window.",
+          "skills": ["obligation-index", "obligation-deadlines"],
+          "approval": {"reviewer": "Legal owner", "requiredFor": "Sending notices, renewing or terminating agreements"},
+          "output": "Actioned obligations with recorded decisions",
+          "verification": "Confirm each due obligation has a recorded decision and evidence before its deadline.",
+          "note": "Meet contract obligations on time with recorded decisions."
         }
       ]
     },
@@ -662,6 +982,20 @@
           "tools": ["get_my_continuity", "get_context_continuity", "get_work"],
           "output": "Continuity verification brief with matched Work, decisions and outstanding steps",
           "note": "Compare authorized source and destination context for the same shared Work."
+        },
+        {
+          "id": "governance-audit", "name": "Audit governance policy",
+          "reads": ["Approval policies", "Action history", "Capability grants"],
+          "tools": ["get_history", "get_evidence", "get_available_actions"],
+          "output": "Governance audit with policy gaps and unapproved actions",
+          "note": "Check that governed actions followed their approval policy."
+        },
+        {
+          "id": "tenant-config-review", "name": "Review tenant configuration",
+          "reads": ["Tenant settings", "Connected sources", "Member roles"],
+          "tools": ["get_business_context", "get_entity_detail", "get_changes"],
+          "output": "Tenant configuration report with recent changes and drift",
+          "note": "Review tenant settings and roles for drift from the approved baseline."
         }
       ],
       "workflows": [
@@ -682,6 +1016,24 @@
           "output": "Resume checkpoint with verified Work ID, decisions and next action",
           "verification": "Read back the same Work on the destination through Spine Network MCP and compare the scoped IW-Continuity references with Platform.",
           "note": "Verify cross-host continuity while retaining the effective workspace and actor grants."
+        },
+        {
+          "id": "governance-review", "name": "Governance review",
+          "trigger": "A scheduled governance review opens or a policy exception is reported.",
+          "skills": ["governance-audit", "mcp-access-review"],
+          "approval": {"reviewer": "Platform administrator", "requiredFor": "Changing approval policies or revoking capability grants"},
+          "output": "Governance review with approved policy and access changes",
+          "verification": "Re-run the audit after changes and confirm the reported gaps are closed.",
+          "note": "Keep approval policies and capability grants aligned with actual use."
+        },
+        {
+          "id": "tenant-administration", "name": "Tenant administration review",
+          "trigger": "A tenant is onboarded, its plan changes, or configuration drift is reported.",
+          "skills": ["tenant-config-review", "connector-readiness"],
+          "approval": {"reviewer": "Tenant administrator", "requiredFor": "Changing tenant settings, roles or connected sources"},
+          "output": "Approved tenant configuration changes",
+          "verification": "Read back tenant settings after the change and confirm they match the approved request.",
+          "note": "Administer tenants through reviewed, recorded changes."
         }
       ]
     }

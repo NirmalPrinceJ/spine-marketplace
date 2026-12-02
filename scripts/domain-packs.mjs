@@ -18,7 +18,7 @@ const sharedDomainDependencies = {
   },
 };
 
-export function buildDomainPacks({ source, domains }, workbenches, publicTools) {
+export function buildDomainPacks({ source, domains }, workbenches, publicTools, connectorIds) {
   assert.match(source.revision, /^[0-9a-f]{40}$/u);
   assert.equal(source.path, "packages/workbench-config/src/domain-apps.ts");
   uniqueBy(domains, (domain) => domain.id);
@@ -47,6 +47,10 @@ export function buildDomainPacks({ source, domains }, workbenches, publicTools) 
     const skillById = new Map(domain.skills.map((skill) => [skill.id, skill]));
     const domainSkills = domain.skills.map((skill) => {
       assert.match(skill.id, idPattern);
+      const connectors = skill.connectors ?? [];
+      assert(domain.id === platformDomain || connectors.length, `Missing supported connectors in ${domain.id}/${skill.id}`);
+      uniqueBy(connectors, (id) => id);
+      for (const id of connectors) assert(connectorIds.has(id), `Unknown Gateway connector ${id} in ${domain.id}/${skill.id}`);
       const capabilityIds = skill.tools.map((name) => {
         assert(toolNames.has(name), `Unknown public MCP tool ${name} in ${domain.id}/${skill.id}`);
         return `cap-${name}`;
@@ -55,6 +59,7 @@ export function buildDomainPacks({ source, domains }, workbenches, publicTools) 
         ...scopedFields(domain, skill, "skill"),
         reads: skill.reads,
         capabilityIds,
+        ...(connectors.length && { supportedConnectorIds: connectors }),
         output: skill.output,
       };
     });

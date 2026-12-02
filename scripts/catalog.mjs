@@ -67,7 +67,7 @@ const external = [
 
 const network = gateway.internal.spineNetwork;
 const workbench = editorial.internalGroups.find((group) => group.id === "workbench");
-const domainPacks = buildDomainPacks(load("sources/domain-packs.json"), workbench.packages, contract.tools);
+const domainPacks = buildDomainPacks(load("sources/domain-packs.json"), workbench.packages, contract.tools, connectorIds);
 const domainEntries = new Map([["skill", domainPacks.skills], ["workflow", domainPacks.workflows]]);
 const internal = [
   {
@@ -245,7 +245,7 @@ function generateGroup(market, group) {
     }
     if (entry.domainSlug) assert.equal(entry.id, `wb-${entry.domainSlug}`);
     if (entry.distribution) assert(files.has(entry.distribution), `Missing distribution: ${entry.distribution}`);
-    for (const id of [entry.linkedConnector, ...(entry.requiredConnectorIds ?? [])].filter(Boolean)) {
+    for (const id of [entry.linkedConnector, ...(entry.requiredConnectorIds ?? []), ...(entry.supportedConnectorIds ?? [])].filter(Boolean)) {
       assert(connectorIds.has(id), `Unknown Gateway connector ${id} in ${entry.id}`);
     }
     return entry;
