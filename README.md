@@ -4,7 +4,7 @@ Public discovery catalog and distribution packages for Spine Workspace. Start wi
 
 | Catalog | Contents | Index |
 |---|---|---|
-| External | Platform apps, AI hosts, third-party MCP servers, and additional discovery listings | [External marketplace](marketplace/external/marketplace.json) |
+| External | Platform apps, AI hosts, third-party MCP servers, and discovery listings for widely used apps the Gateway does not publish yet | [External marketplace](marketplace/external/marketplace.json) · [Discovery connectors](marketplace/external/discovery-connectors.json) |
 | Internal | Spine services, Twin, agents, skills, workflows, knowledge packs, MCP tool listings, Workbench packs, accelerators, MCP bundles, and distribution packages | [Internal marketplace](marketplace/internal/marketplace.json) |
 | Distribution | AI host setup and a generic MCP Registry descriptor for the shared Spine Network MCP endpoint | [Distribution index](distribution/index.json) |
 
@@ -15,6 +15,7 @@ The Platform Gateway supplies the public app, AI host, third-party MCP, accelera
 - `id` is the public catalog ID. When present, `platformId` identifies the corresponding Gateway entry. `aliases` records previous catalog IDs. A Workbench package uses `wb-<domainSlug>` and carries its canonical routing slug.
 - `routes` lists the Gateway's connection options. `liveRead` mirrors the Gateway's read-path flag.
 - `published: true` denotes discovery in the Spine catalog. The legacy `connected: false` field is constant export metadata. Signed-in Platform responses supply actual connection state.
+- A connector with `source: "spine-catalog"` is a discovery listing. It has no `routes` and its `availability` is `not_available_yet`. On the Discovery connectors shelf, each listing uses a Gateway category and carries the departments and domains the Gateway assigns to that category. When the Gateway publishes an app with the same ID, the next sync replaces the listing with the Gateway entry.
 - `hostMarketplaceSubmitted: false` and `hostVerification: "unverified"` describe the distribution records in this repository. Host approval, installation, and OAuth consent have separate lifecycles.
 - Capability listings mirror public MCP tool names. Effective tool access depends on the signed-in user, workspace, and Platform policy.
 
@@ -61,5 +62,5 @@ npm test
 
 - `sync:gateway` reads the signed-out public Gateway response and keeps the discovery fields in [the Gateway snapshot](marketplace/sources/gateway.json). Run `npm run sync:gateway -- --check` to compare the live response with the committed snapshot. Use `--from <gateway-response.json>` to refresh from a captured response.
 - `sync:mcp` reads tool names from `services/mcp-connector/server.json` at a specified Platform commit and records the revision in [the tool snapshot](marketplace/sources/public-tools.json).
-- Edit the public descriptions, shelf assignments, and Workbench mappings in [the editorial source](marketplace/sources/editorial.json). Workbench route IDs follow [the Platform domain catalog](https://github.com/SpineInnovTech/spineworkspace-live/blob/f9cd42b622a6b75c3e6a73a72c94dbff0c18e7ce/packages/workbench-config/src/domain-catalog.ts).
+- Edit the public descriptions, shelf assignments, Workbench mappings, and discovery listings in [the editorial source](marketplace/sources/editorial.json). Give a discovery listing the ID the Gateway would use, so the Gateway entry replaces it when published. `npm test` rejects a listing whose name repeats another connector. Workbench route IDs follow [the Platform domain catalog](https://github.com/SpineInnovTech/spineworkspace-live/blob/f9cd42b622a6b75c3e6a73a72c94dbff0c18e7ce/packages/workbench-config/src/domain-catalog.ts).
 - `npm test` verifies the source projections, domain coverage, skill and workflow references, routing, host artifacts, and generated files offline. Package details use [the JSON Schema](marketplace/schemas/package.schema.json).

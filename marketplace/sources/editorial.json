@@ -223,6 +223,110 @@
             "Incidents",
             "Services"
           ]
+        },
+        {
+          "id": "netlify",
+          "name": "Netlify",
+          "reads": [
+            "Sites",
+            "Deploys"
+          ]
+        },
+        {
+          "id": "cloudflare",
+          "name": "Cloudflare",
+          "reads": [
+            "Zones",
+            "Workers"
+          ]
+        },
+        {
+          "id": "supabase",
+          "name": "Supabase",
+          "reads": [
+            "Projects",
+            "Databases"
+          ]
+        },
+        {
+          "id": "neon",
+          "name": "Neon",
+          "reads": [
+            "Projects",
+            "Branches"
+          ]
+        },
+        {
+          "id": "heroku",
+          "name": "Heroku",
+          "reads": [
+            "Apps",
+            "Releases"
+          ]
+        },
+        {
+          "id": "render",
+          "name": "Render",
+          "reads": [
+            "Services",
+            "Deploys"
+          ]
+        },
+        {
+          "id": "railway",
+          "name": "Railway",
+          "reads": [
+            "Projects",
+            "Deployments"
+          ]
+        },
+        {
+          "id": "digitalocean",
+          "name": "DigitalOcean",
+          "reads": [
+            "Droplets",
+            "Apps"
+          ]
+        },
+        {
+          "id": "fly-io",
+          "name": "Fly.io",
+          "reads": [
+            "Apps",
+            "Machines"
+          ]
+        },
+        {
+          "id": "firebase",
+          "name": "Firebase",
+          "reads": [
+            "Projects",
+            "Apps"
+          ]
+        },
+        {
+          "id": "circleci",
+          "name": "CircleCI",
+          "reads": [
+            "Pipelines",
+            "Workflows"
+          ]
+        },
+        {
+          "id": "jenkins",
+          "name": "Jenkins",
+          "reads": [
+            "Jobs",
+            "Builds"
+          ]
+        },
+        {
+          "id": "pulumi",
+          "name": "Pulumi",
+          "reads": [
+            "Stacks",
+            "Updates"
+          ]
         }
       ]
     },
@@ -261,6 +365,848 @@
           "reads": [
             "Events"
           ]
+        }
+      ]
+    },
+    {
+      "id": "discovery",
+      "name": "Discovery connectors",
+      "file": "discovery-connectors",
+      "packages": [
+        {
+          "id": "keap",
+          "name": "Keap",
+          "category": "CRM"
+        },
+        {
+          "id": "insightly",
+          "name": "Insightly",
+          "category": "CRM"
+        },
+        {
+          "id": "sugarcrm",
+          "name": "SugarCRM",
+          "category": "CRM"
+        },
+        {
+          "id": "affinity",
+          "name": "Affinity",
+          "category": "CRM"
+        },
+        {
+          "id": "capsule-crm",
+          "name": "Capsule CRM",
+          "category": "CRM"
+        },
+        {
+          "id": "bitrix24",
+          "name": "Bitrix24",
+          "category": "CRM"
+        },
+        {
+          "id": "hunter",
+          "name": "Hunter",
+          "category": "Sales engagement and prospecting"
+        },
+        {
+          "id": "seamless-ai",
+          "name": "Seamless.AI",
+          "category": "Sales engagement and prospecting"
+        },
+        {
+          "id": "instantly",
+          "name": "Instantly",
+          "category": "Sales engagement and prospecting"
+        },
+        {
+          "id": "reply-io",
+          "name": "Reply.io",
+          "category": "Sales engagement and prospecting"
+        },
+        {
+          "id": "rocketreach",
+          "name": "RocketReach",
+          "category": "Sales engagement and prospecting"
+        },
+        {
+          "id": "smartlead",
+          "name": "Smartlead",
+          "category": "Sales engagement and prospecting"
+        },
+        {
+          "id": "avoma",
+          "name": "Avoma",
+          "category": "Conversation intelligence"
+        },
+        {
+          "id": "tldv",
+          "name": "tl;dv",
+          "category": "Conversation intelligence"
+        },
+        {
+          "id": "grain",
+          "name": "Grain",
+          "category": "Conversation intelligence"
+        },
+        {
+          "id": "read-ai",
+          "name": "Read AI",
+          "category": "Conversation intelligence"
+        },
+        {
+          "id": "acuity-scheduling",
+          "name": "Acuity Scheduling",
+          "category": "Scheduling"
+        },
+        {
+          "id": "savvycal",
+          "name": "SavvyCal",
+          "category": "Scheduling"
+        },
+        {
+          "id": "microsoft-bookings",
+          "name": "Microsoft Bookings",
+          "category": "Scheduling"
+        },
+        {
+          "id": "youcanbookme",
+          "name": "YouCanBook.me",
+          "category": "Scheduling"
+        },
+        {
+          "id": "adobe-acrobat-sign",
+          "name": "Adobe Acrobat Sign",
+          "category": "Proposals and e-signature"
+        },
+        {
+          "id": "signnow",
+          "name": "signNow",
+          "category": "Proposals and e-signature"
+        },
+        {
+          "id": "proposify",
+          "name": "Proposify",
+          "category": "Proposals and e-signature"
+        },
+        {
+          "id": "qwilr",
+          "name": "Qwilr",
+          "category": "Proposals and e-signature"
+        },
+        {
+          "id": "6sense",
+          "name": "6sense",
+          "category": "Revenue intelligence"
+        },
+        {
+          "id": "demandbase",
+          "name": "Demandbase",
+          "category": "Revenue intelligence"
+        },
+        {
+          "id": "people-ai",
+          "name": "People.ai",
+          "category": "Revenue intelligence"
+        },
+        {
+          "id": "aviso",
+          "name": "Aviso",
+          "category": "Revenue intelligence"
+        },
+        {
+          "id": "salesforce-marketing-cloud",
+          "name": "Salesforce Marketing Cloud",
+          "category": "Marketing automation and email"
+        },
+        {
+          "id": "oracle-eloqua",
+          "name": "Oracle Eloqua",
+          "category": "Marketing automation and email"
+        },
+        {
+          "id": "constant-contact",
+          "name": "Constant Contact",
+          "category": "Marketing automation and email"
+        },
+        {
+          "id": "kit",
+          "name": "Kit",
+          "category": "Marketing automation and email"
+        },
+        {
+          "id": "mailerlite",
+          "name": "MailerLite",
+          "category": "Marketing automation and email"
+        },
+        {
+          "id": "omnisend",
+          "name": "Omnisend",
+          "category": "Marketing automation and email"
+        },
+        {
+          "id": "campaign-monitor",
+          "name": "Campaign Monitor",
+          "category": "Marketing automation and email"
+        },
+        {
+          "id": "postmark",
+          "name": "Postmark",
+          "category": "Marketing automation and email"
+        },
+        {
+          "id": "resend",
+          "name": "Resend",
+          "category": "Marketing automation and email"
+        },
+        {
+          "id": "zoho-campaigns",
+          "name": "Zoho Campaigns",
+          "category": "Marketing automation and email"
+        },
+        {
+          "id": "amazon-ads",
+          "name": "Amazon Ads",
+          "category": "Advertising"
+        },
+        {
+          "id": "pinterest-ads",
+          "name": "Pinterest Ads",
+          "category": "Advertising"
+        },
+        {
+          "id": "snapchat-ads",
+          "name": "Snapchat Ads",
+          "category": "Advertising"
+        },
+        {
+          "id": "reddit-ads",
+          "name": "Reddit Ads",
+          "category": "Advertising"
+        },
+        {
+          "id": "x-ads",
+          "name": "X Ads",
+          "category": "Advertising"
+        },
+        {
+          "id": "moz",
+          "name": "Moz",
+          "category": "SEO and market intelligence"
+        },
+        {
+          "id": "bing-webmaster-tools",
+          "name": "Bing Webmaster Tools",
+          "category": "SEO and market intelligence"
+        },
+        {
+          "id": "se-ranking",
+          "name": "SE Ranking",
+          "category": "SEO and market intelligence"
+        },
+        {
+          "id": "spyfu",
+          "name": "SpyFu",
+          "category": "SEO and market intelligence"
+        },
+        {
+          "id": "facebook-pages",
+          "name": "Facebook Pages",
+          "category": "Social media"
+        },
+        {
+          "id": "tiktok",
+          "name": "TikTok",
+          "category": "Social media"
+        },
+        {
+          "id": "pinterest",
+          "name": "Pinterest",
+          "category": "Social media"
+        },
+        {
+          "id": "threads",
+          "name": "Threads",
+          "category": "Social media"
+        },
+        {
+          "id": "reddit",
+          "name": "Reddit",
+          "category": "Social media"
+        },
+        {
+          "id": "later",
+          "name": "Later",
+          "category": "Social media"
+        },
+        {
+          "id": "agorapulse",
+          "name": "Agorapulse",
+          "category": "Social media"
+        },
+        {
+          "id": "wix",
+          "name": "Wix",
+          "category": "Content, CMS and design"
+        },
+        {
+          "id": "squarespace",
+          "name": "Squarespace",
+          "category": "Content, CMS and design"
+        },
+        {
+          "id": "framer",
+          "name": "Framer",
+          "category": "Content, CMS and design"
+        },
+        {
+          "id": "storyblok",
+          "name": "Storyblok",
+          "category": "Content, CMS and design"
+        },
+        {
+          "id": "drupal",
+          "name": "Drupal",
+          "category": "Content, CMS and design"
+        },
+        {
+          "id": "adobe-creative-cloud",
+          "name": "Adobe Creative Cloud",
+          "category": "Content, CMS and design"
+        },
+        {
+          "id": "miro",
+          "name": "Miro",
+          "category": "Content, CMS and design"
+        },
+        {
+          "id": "bynder",
+          "name": "Bynder",
+          "category": "Content, CMS and design"
+        },
+        {
+          "id": "qualtrics",
+          "name": "Qualtrics",
+          "category": "Forms and surveys"
+        },
+        {
+          "id": "microsoft-forms",
+          "name": "Microsoft Forms",
+          "category": "Forms and surveys"
+        },
+        {
+          "id": "formstack",
+          "name": "Formstack",
+          "category": "Forms and surveys"
+        },
+        {
+          "id": "alchemer",
+          "name": "Alchemer",
+          "category": "Forms and surveys"
+        },
+        {
+          "id": "fullstory",
+          "name": "Fullstory",
+          "category": "Web and product analytics"
+        },
+        {
+          "id": "adobe-analytics",
+          "name": "Adobe Analytics",
+          "category": "Web and product analytics"
+        },
+        {
+          "id": "microsoft-clarity",
+          "name": "Microsoft Clarity",
+          "category": "Web and product analytics"
+        },
+        {
+          "id": "plausible",
+          "name": "Plausible Analytics",
+          "category": "Web and product analytics"
+        },
+        {
+          "id": "matomo",
+          "name": "Matomo",
+          "category": "Web and product analytics"
+        },
+        {
+          "id": "logrocket",
+          "name": "LogRocket",
+          "category": "Web and product analytics"
+        },
+        {
+          "id": "rudderstack",
+          "name": "RudderStack",
+          "category": "Web and product analytics"
+        },
+        {
+          "id": "appcues",
+          "name": "Appcues",
+          "category": "Web and product analytics"
+        },
+        {
+          "id": "userpilot",
+          "name": "Userpilot",
+          "category": "Web and product analytics"
+        },
+        {
+          "id": "walkme",
+          "name": "WalkMe",
+          "category": "Web and product analytics"
+        },
+        {
+          "id": "clientsuccess",
+          "name": "ClientSuccess",
+          "category": "Customer success"
+        },
+        {
+          "id": "custify",
+          "name": "Custify",
+          "category": "Customer success"
+        },
+        {
+          "id": "zoho-desk",
+          "name": "Zoho Desk",
+          "category": "Customer support"
+        },
+        {
+          "id": "freshchat",
+          "name": "Freshchat",
+          "category": "Customer support"
+        },
+        {
+          "id": "gladly",
+          "name": "Gladly",
+          "category": "Customer support"
+        },
+        {
+          "id": "dixa",
+          "name": "Dixa",
+          "category": "Customer support"
+        },
+        {
+          "id": "livechat",
+          "name": "LiveChat",
+          "category": "Customer support"
+        },
+        {
+          "id": "tidio",
+          "name": "Tidio",
+          "category": "Customer support"
+        },
+        {
+          "id": "google-chat",
+          "name": "Google Chat",
+          "category": "Communication"
+        },
+        {
+          "id": "webex",
+          "name": "Webex",
+          "category": "Communication"
+        },
+        {
+          "id": "ringcentral",
+          "name": "RingCentral",
+          "category": "Communication"
+        },
+        {
+          "id": "aircall",
+          "name": "Aircall",
+          "category": "Communication"
+        },
+        {
+          "id": "dialpad",
+          "name": "Dialpad",
+          "category": "Communication"
+        },
+        {
+          "id": "vonage",
+          "name": "Vonage",
+          "category": "Communication"
+        },
+        {
+          "id": "telegram",
+          "name": "Telegram",
+          "category": "Communication"
+        },
+        {
+          "id": "loom",
+          "name": "Loom",
+          "category": "Communication"
+        },
+        {
+          "id": "exotel",
+          "name": "Exotel",
+          "category": "Communication"
+        },
+        {
+          "id": "gupshup",
+          "name": "Gupshup",
+          "category": "Communication"
+        },
+        {
+          "id": "google-slides",
+          "name": "Google Slides",
+          "category": "Files and knowledge"
+        },
+        {
+          "id": "evernote",
+          "name": "Evernote",
+          "category": "Files and knowledge"
+        },
+        {
+          "id": "slab",
+          "name": "Slab",
+          "category": "Files and knowledge"
+        },
+        {
+          "id": "document360",
+          "name": "Document360",
+          "category": "Files and knowledge"
+        },
+        {
+          "id": "gitbook",
+          "name": "GitBook",
+          "category": "Files and knowledge"
+        },
+        {
+          "id": "icloud-calendar",
+          "name": "iCloud Calendar",
+          "category": "Calendar"
+        },
+        {
+          "id": "zoho-calendar",
+          "name": "Zoho Calendar",
+          "category": "Calendar"
+        },
+        {
+          "id": "microsoft-planner",
+          "name": "Microsoft Planner",
+          "category": "Work management"
+        },
+        {
+          "id": "todoist",
+          "name": "Todoist",
+          "category": "Work management"
+        },
+        {
+          "id": "teamwork",
+          "name": "Teamwork.com",
+          "category": "Work management"
+        },
+        {
+          "id": "zoho-projects",
+          "name": "Zoho Projects",
+          "category": "Work management"
+        },
+        {
+          "id": "clockify",
+          "name": "Clockify",
+          "category": "Work management"
+        },
+        {
+          "id": "float",
+          "name": "Float",
+          "category": "Work management"
+        },
+        {
+          "id": "azure-devops",
+          "name": "Azure DevOps",
+          "category": "Engineering and delivery"
+        },
+        {
+          "id": "new-relic",
+          "name": "New Relic",
+          "category": "Engineering and delivery"
+        },
+        {
+          "id": "grafana",
+          "name": "Grafana",
+          "category": "Engineering and delivery"
+        },
+        {
+          "id": "splunk",
+          "name": "Splunk",
+          "category": "Engineering and delivery"
+        },
+        {
+          "id": "incident-io",
+          "name": "incident.io",
+          "category": "Engineering and delivery"
+        },
+        {
+          "id": "launchdarkly",
+          "name": "LaunchDarkly",
+          "category": "Engineering and delivery"
+        },
+        {
+          "id": "square",
+          "name": "Square",
+          "category": "Finance and billing"
+        },
+        {
+          "id": "adyen",
+          "name": "Adyen",
+          "category": "Finance and billing"
+        },
+        {
+          "id": "braintree",
+          "name": "Braintree",
+          "category": "Finance and billing"
+        },
+        {
+          "id": "gocardless",
+          "name": "GoCardless",
+          "category": "Finance and billing"
+        },
+        {
+          "id": "payu",
+          "name": "PayU",
+          "category": "Finance and billing"
+        },
+        {
+          "id": "wise",
+          "name": "Wise",
+          "category": "Finance and billing"
+        },
+        {
+          "id": "mercury",
+          "name": "Mercury",
+          "category": "Finance and billing"
+        },
+        {
+          "id": "airwallex",
+          "name": "Airwallex",
+          "category": "Finance and billing"
+        },
+        {
+          "id": "payoneer",
+          "name": "Payoneer",
+          "category": "Finance and billing"
+        },
+        {
+          "id": "sage-intacct",
+          "name": "Sage Intacct",
+          "category": "Finance and billing"
+        },
+        {
+          "id": "myob",
+          "name": "MYOB",
+          "category": "Finance and billing"
+        },
+        {
+          "id": "zuora",
+          "name": "Zuora",
+          "category": "Finance and billing"
+        },
+        {
+          "id": "maxio",
+          "name": "Maxio",
+          "category": "Finance and billing"
+        },
+        {
+          "id": "chartmogul",
+          "name": "ChartMogul",
+          "category": "Finance and billing"
+        },
+        {
+          "id": "sap-concur",
+          "name": "SAP Concur",
+          "category": "Finance and billing"
+        },
+        {
+          "id": "navan",
+          "name": "Navan",
+          "category": "Finance and billing"
+        },
+        {
+          "id": "carta",
+          "name": "Carta",
+          "category": "Finance and billing"
+        },
+        {
+          "id": "adp-workforce-now",
+          "name": "ADP Workforce Now",
+          "category": "People and recruiting"
+        },
+        {
+          "id": "paylocity",
+          "name": "Paylocity",
+          "category": "People and recruiting"
+        },
+        {
+          "id": "ukg-pro",
+          "name": "UKG Pro",
+          "category": "People and recruiting"
+        },
+        {
+          "id": "justworks",
+          "name": "Justworks",
+          "category": "People and recruiting"
+        },
+        {
+          "id": "remote-com",
+          "name": "Remote",
+          "category": "People and recruiting"
+        },
+        {
+          "id": "oyster",
+          "name": "Oyster",
+          "category": "People and recruiting"
+        },
+        {
+          "id": "lattice",
+          "name": "Lattice",
+          "category": "People and recruiting"
+        },
+        {
+          "id": "culture-amp",
+          "name": "Culture Amp",
+          "category": "People and recruiting"
+        },
+        {
+          "id": "15five",
+          "name": "15Five",
+          "category": "People and recruiting"
+        },
+        {
+          "id": "smartrecruiters",
+          "name": "SmartRecruiters",
+          "category": "People and recruiting"
+        },
+        {
+          "id": "workable",
+          "name": "Workable",
+          "category": "People and recruiting"
+        },
+        {
+          "id": "teamtailor",
+          "name": "Teamtailor",
+          "category": "People and recruiting"
+        },
+        {
+          "id": "greythr",
+          "name": "greytHR",
+          "category": "People and recruiting"
+        },
+        {
+          "id": "juro",
+          "name": "Juro",
+          "category": "Legal and compliance"
+        },
+        {
+          "id": "spotdraft",
+          "name": "SpotDraft",
+          "category": "Legal and compliance"
+        },
+        {
+          "id": "linksquares",
+          "name": "LinkSquares",
+          "category": "Legal and compliance"
+        },
+        {
+          "id": "clio",
+          "name": "Clio",
+          "category": "Legal and compliance"
+        },
+        {
+          "id": "secureframe",
+          "name": "Secureframe",
+          "category": "Legal and compliance"
+        },
+        {
+          "id": "sprinto",
+          "name": "Sprinto",
+          "category": "Legal and compliance"
+        },
+        {
+          "id": "mongodb",
+          "name": "MongoDB",
+          "category": "Data and BI"
+        },
+        {
+          "id": "microsoft-sql-server",
+          "name": "Microsoft SQL Server",
+          "category": "Data and BI"
+        },
+        {
+          "id": "clickhouse",
+          "name": "ClickHouse",
+          "category": "Data and BI"
+        },
+        {
+          "id": "airbyte",
+          "name": "Airbyte",
+          "category": "Data and BI"
+        },
+        {
+          "id": "dbt",
+          "name": "dbt",
+          "category": "Data and BI"
+        },
+        {
+          "id": "sigma",
+          "name": "Sigma Computing",
+          "category": "Data and BI"
+        },
+        {
+          "id": "thoughtspot",
+          "name": "ThoughtSpot",
+          "category": "Data and BI"
+        },
+        {
+          "id": "domo",
+          "name": "Domo",
+          "category": "Data and BI"
+        },
+        {
+          "id": "qlik-sense",
+          "name": "Qlik Sense",
+          "category": "Data and BI"
+        },
+        {
+          "id": "looker-studio",
+          "name": "Looker Studio",
+          "category": "Data and BI"
+        },
+        {
+          "id": "amazon-seller-central",
+          "name": "Amazon Seller Central",
+          "category": "Commerce and logistics"
+        },
+        {
+          "id": "adobe-commerce",
+          "name": "Adobe Commerce",
+          "category": "Commerce and logistics"
+        },
+        {
+          "id": "etsy",
+          "name": "Etsy",
+          "category": "Commerce and logistics"
+        },
+        {
+          "id": "ebay",
+          "name": "eBay",
+          "category": "Commerce and logistics"
+        },
+        {
+          "id": "shipstation",
+          "name": "ShipStation",
+          "category": "Commerce and logistics"
+        },
+        {
+          "id": "shippo",
+          "name": "Shippo",
+          "category": "Commerce and logistics"
+        },
+        {
+          "id": "delhivery",
+          "name": "Delhivery",
+          "category": "Commerce and logistics"
+        },
+        {
+          "id": "zoho-inventory",
+          "name": "Zoho Inventory",
+          "category": "Commerce and logistics"
         }
       ]
     }
