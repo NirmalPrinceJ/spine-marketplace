@@ -16,7 +16,15 @@
       "market": "external",
       "shelf": "host",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "platform-gateway",
@@ -31,7 +39,15 @@
       "market": "external",
       "shelf": "host",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "platform-gateway",
@@ -46,7 +62,15 @@
       "market": "external",
       "shelf": "host",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "platform-gateway",
@@ -61,7 +85,15 @@
       "market": "external",
       "shelf": "host",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "platform-gateway",
@@ -76,7 +108,15 @@
       "market": "external",
       "shelf": "host",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "platform-gateway",
@@ -91,7 +131,15 @@
       "market": "external",
       "shelf": "host",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "platform-gateway",
@@ -106,7 +154,15 @@
       "market": "external",
       "shelf": "host",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "platform-gateway",
@@ -121,7 +177,15 @@
       "market": "external",
       "shelf": "host",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "platform-gateway",
@@ -136,7 +200,15 @@
       "market": "external",
       "shelf": "host",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     }
   ]
 }

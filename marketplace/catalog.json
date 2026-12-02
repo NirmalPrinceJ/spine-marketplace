@@ -9,6 +9,8 @@
   "distribution": "distribution/index.json",
   "schema": "marketplace/schemas/package.schema.json",
   "domainPacks": "marketplace/internal/domain-packs.json",
+  "profiles": "marketplace/profiles/index.json",
+  "liveStatus": "marketplace/live-status.json",
   "claudeMarketplace": ".claude-plugin/marketplace.json",
   "registries": [
     "marketplace/registries/official-mcp/index.json"
@@ -20,16 +22,23 @@
   },
   "provenance": {
     "algorithm": "sha256",
-    "catalogChecksum": "sha256:7cf00fec25b217f55245ae68076114d13e836de358d57789115cf47744f9b168",
+    "catalogChecksum": "sha256:dba7706d0ec3fb47e59559caad43b1dd9a58a5cc0818b4d3faaacf17137d2fbe",
     "gatewaySource": "https://gateway.spineworkspace.com/api/v1/connectors/catalog",
     "mcpRevision": "f9cd42b622a6b75c3e6a73a72c94dbff0c18e7ce",
     "artifacts": {
-      "external": "sha256:008c8304e0cf791765eec66af7833f5acf29b1a3f8c3bcf7831c70db4b7da668",
-      "internal": "sha256:dbe84f90d463bea0e5ba39a7c053198d359a1bf994aeff9e8751d40ff633447e",
+      "external": "sha256:a0805a4e5c099a70299e65e59b3d0d33e78ea0e2a323f91f4dfafd3a359e6628",
+      "internal": "sha256:c684fb29eeea5a0566804e85d0e945540f6c2912d4e6d2f85dcec62cd2695dbe",
       "distribution": "sha256:8ffc55f919849af5724a492435c482251ec0e202a0fe3e45cd696ea282176aea",
       "domainPacks": "sha256:4e2cada384da1f3f43b1f79b02159dd6b60170d8470154aab201a7cfdccb6a49",
       "claudeMarketplace": "sha256:36121526a780af9e6e11a7051672f23789f0361e3c001db9dc4d9c15a2c13b33",
-      "schema": "sha256:eb7ba647629a00faf58cbedbec2c8f4a7bcbe6eec7d37ccce308774788010536",
+      "profilesIndex": "sha256:1b9310ae259b3a67c909547e7070e6184c413842f42c8244375e712062e1ec5b",
+      "profilesDevelopment": "sha256:d00351e6026d23147a7fe7a913ecc03c34fa20ad812fb04374ac7e0e8877a991",
+      "profilesCustomerZero": "sha256:acf697356f3bbefde401366755bb1eaee1ba73ec47e625aa6ae4b5801acc0e36",
+      "profilesExternal": "sha256:b25f5c36181388b80b415db1f9926d48edad8eef0f3ffff68c72db08cb0e9785",
+      "liveStatus": "sha256:306c5a1060333f6aad4f49b0775a985193754818865051bb28294169b6d903d5",
+      "aiProviders": "sha256:aec66abc57c11de0b91c4bd6f1969639a29bcfab015ce2f7575e2facada81c5a",
+      "aiModels": "sha256:66b639487bd13a5182fa8a77d43b907ccb68f15ec07f0324d00b8e29be600b64",
+      "schema": "sha256:42e50fd22aa8fa761b0a071fb6251feaffa7a7ba93efa1d67905933ad1dc3099",
       "registrySchema": "sha256:55c552b892f61779f22086e2e40be5dba1314c1ae33210d994eaaa80a567bad2",
       "registry.official-mcp": "sha256:9e0bb3ed535d6310ede0119372553e12b07b7687c4fa54fa2fb5b3f0b1471c38"
     }
@@ -48,14 +57,30 @@
     }
   },
   "counts": {
-    "external": 404,
+    "external": 889,
     "internal": 194,
     "distribution": 10,
     "domainPacks": 13,
     "domainSkills": 60,
     "domainWorkflows": 47,
     "claudePlugins": 381,
-    "registryServers": 52761
+    "registryServers": 52761,
+    "profiles": {
+      "development": 1083,
+      "customer_zero": 1082,
+      "external": 1082
+    },
+    "liveStatus": {
+      "live": 0,
+      "catalogOnly": 1083,
+      "proofsPassed": 9,
+      "staleProofs": 0,
+      "byProfile": {
+        "development": 0,
+        "customer_zero": 0,
+        "external": 0
+      }
+    }
   },
   "note": "Public discovery and distribution. Installation, connection, and authorization live in Platform."
 }

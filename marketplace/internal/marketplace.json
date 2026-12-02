@@ -75,6 +75,14 @@
       "published": true,
       "connected": false,
       "source": "spine-catalog",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "hostMarketplaceSubmitted": false,
       "distribution": "distribution/chatgpt/package.json",
       "category": "host"
@@ -86,6 +94,14 @@
       "published": true,
       "connected": false,
       "source": "spine-catalog",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "hostMarketplaceSubmitted": false,
       "distribution": "distribution/claude/package.json",
       "category": "host"
@@ -97,6 +113,14 @@
       "published": true,
       "connected": false,
       "source": "spine-catalog",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "hostMarketplaceSubmitted": false,
       "distribution": "distribution/cursor/package.json",
       "category": "host"
@@ -108,6 +132,14 @@
       "published": true,
       "connected": false,
       "source": "spine-catalog",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "hostMarketplaceSubmitted": false,
       "distribution": "distribution/gemini/package.json",
       "category": "host"
@@ -119,6 +151,14 @@
       "published": true,
       "connected": false,
       "source": "spine-catalog",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "hostMarketplaceSubmitted": false,
       "distribution": "distribution/grok/package.json",
       "category": "host"
@@ -130,6 +170,14 @@
       "published": true,
       "connected": false,
       "source": "spine-catalog",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "hostMarketplaceSubmitted": false,
       "distribution": "distribution/vscode/package.json",
       "category": "host"
@@ -141,6 +189,14 @@
       "published": true,
       "connected": false,
       "source": "spine-catalog",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "hostMarketplaceSubmitted": false,
       "distribution": "distribution/microsoft-365-copilot/package.json",
       "category": "host"
@@ -152,6 +208,14 @@
       "published": true,
       "connected": false,
       "source": "spine-catalog",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "hostMarketplaceSubmitted": false,
       "distribution": "distribution/windsurf/package.json",
       "category": "host"
@@ -163,6 +227,14 @@
       "published": true,
       "connected": false,
       "source": "spine-catalog",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "hostMarketplaceSubmitted": false,
       "distribution": "distribution/perplexity/package.json",
       "category": "host"
@@ -175,6 +247,14 @@
       "connected": false,
       "source": "platform-gateway",
       "platformId": "iw-spine-network",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "hostMarketplaceSubmitted": false,
       "distribution": "distribution/generic-mcp/package.json",
       "category": "host"
@@ -186,6 +266,14 @@
       "published": true,
       "connected": false,
       "source": "spine-catalog",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "core"
     },
     {
@@ -195,6 +283,14 @@
       "published": true,
       "connected": false,
       "source": "spine-catalog",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "core"
     },
     {
@@ -204,6 +300,14 @@
       "published": true,
       "connected": false,
       "source": "spine-catalog",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "core"
     },
     {
@@ -217,6 +321,14 @@
         "continuity-bridge",
         "iw-continuity"
       ],
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "core"
     },
     {
@@ -226,6 +338,12 @@
       "published": true,
       "connected": false,
       "source": "spine-catalog",
+      "profiles": [
+        "development"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "mcp"
     },
     {
@@ -238,6 +356,14 @@
       "aliases": [
         "spine-tools"
       ],
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "mcp"
     },
     {
@@ -247,6 +373,14 @@
       "published": true,
       "connected": false,
       "source": "spine-catalog",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "intelligence"
     },
     {
@@ -259,6 +393,14 @@
       "aliases": [
         "discovery-agent"
       ],
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "agent"
     },
     {
@@ -271,6 +413,14 @@
       "aliases": [
         "schema-agent"
       ],
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "agent"
     },
     {
@@ -283,6 +433,14 @@
       "aliases": [
         "adaptive-autotuner"
       ],
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "agent"
     },
     {
@@ -295,6 +453,14 @@
       "aliases": [
         "triage-agent"
       ],
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "agent"
     },
     {
@@ -307,6 +473,14 @@
       "aliases": [
         "coworker-agent"
       ],
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "agent"
     },
     {
@@ -319,6 +493,14 @@
       "aliases": [
         "hermes"
       ],
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "agent"
     },
     {
@@ -328,6 +510,14 @@
       "published": true,
       "connected": false,
       "source": "spine-catalog",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "skill"
     },
     {
@@ -337,6 +527,14 @@
       "published": true,
       "connected": false,
       "source": "spine-catalog",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "skill"
     },
     {
@@ -346,6 +544,14 @@
       "published": true,
       "connected": false,
       "source": "spine-catalog",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "skill"
     },
     {
@@ -355,6 +561,14 @@
       "published": true,
       "connected": false,
       "source": "spine-catalog",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "skill"
     },
     {
@@ -365,6 +579,14 @@
       "connected": false,
       "source": "spine-catalog",
       "delivery": "catalog-template",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "skill"
     },
     {
@@ -375,6 +597,14 @@
       "connected": false,
       "source": "spine-catalog",
       "delivery": "catalog-template",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "skill"
     },
     {
@@ -386,6 +616,14 @@
       "source": "spine-catalog",
       "domainId": "executive",
       "delivery": "catalog-template",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "skill"
     },
     {
@@ -397,6 +635,14 @@
       "source": "spine-catalog",
       "domainId": "executive",
       "delivery": "catalog-template",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "skill"
     },
     {
@@ -408,6 +654,14 @@
       "source": "spine-catalog",
       "domainId": "executive",
       "delivery": "catalog-template",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "skill"
     },
     {
@@ -419,6 +673,14 @@
       "source": "spine-catalog",
       "domainId": "executive",
       "delivery": "catalog-template",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "skill"
     },
     {
@@ -430,6 +692,14 @@
       "source": "spine-catalog",
       "domainId": "sales",
       "delivery": "catalog-template",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "skill"
     },
     {
@@ -441,6 +711,14 @@
       "source": "spine-catalog",
       "domainId": "sales",
       "delivery": "catalog-template",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "skill"
     },
     {
@@ -452,6 +730,14 @@
       "source": "spine-catalog",
       "domainId": "sales",
       "delivery": "catalog-template",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "skill"
     },
     {
@@ -463,6 +749,14 @@
       "source": "spine-catalog",
       "domainId": "sales",
       "delivery": "catalog-template",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "skill"
     },
     {
@@ -474,6 +768,14 @@
       "source": "spine-catalog",
       "domainId": "sales",
       "delivery": "catalog-template",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "skill"
     },
     {
@@ -485,6 +787,14 @@
       "source": "spine-catalog",
       "domainId": "revenue-operations",
       "delivery": "catalog-template",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "skill"
     },
     {
@@ -496,6 +806,14 @@
       "source": "spine-catalog",
       "domainId": "revenue-operations",
       "delivery": "catalog-template",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "skill"
     },
     {
@@ -507,6 +825,14 @@
       "source": "spine-catalog",
       "domainId": "revenue-operations",
       "delivery": "catalog-template",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "skill"
     },
     {
@@ -518,6 +844,14 @@
       "source": "spine-catalog",
       "domainId": "revenue-operations",
       "delivery": "catalog-template",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "skill"
     },
     {
@@ -529,6 +863,14 @@
       "source": "spine-catalog",
       "domainId": "revenue-operations",
       "delivery": "catalog-template",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "skill"
     },
     {
@@ -540,6 +882,14 @@
       "source": "spine-catalog",
       "domainId": "customer-success",
       "delivery": "catalog-template",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "skill"
     },
     {
@@ -551,6 +901,14 @@
       "source": "spine-catalog",
       "domainId": "customer-success",
       "delivery": "catalog-template",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "skill"
     },
     {
@@ -562,6 +920,14 @@
       "source": "spine-catalog",
       "domainId": "customer-success",
       "delivery": "catalog-template",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "skill"
     },
     {
@@ -574,6 +940,14 @@
       "domainId": "customer-success",
       "surfaceSlug": "technical-account-success",
       "delivery": "catalog-template",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "skill"
     },
     {
@@ -586,6 +960,14 @@
       "domainId": "customer-success",
       "surfaceSlug": "technical-account-success",
       "delivery": "catalog-template",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "skill"
     },
     {
@@ -598,6 +980,14 @@
       "domainId": "customer-success",
       "surfaceSlug": "technical-account-success",
       "delivery": "catalog-template",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "skill"
     },
     {
@@ -609,6 +999,14 @@
       "source": "spine-catalog",
       "domainId": "customer-success",
       "delivery": "catalog-template",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "skill"
     },
     {
@@ -620,6 +1018,14 @@
       "source": "spine-catalog",
       "domainId": "customer-support",
       "delivery": "catalog-template",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "skill"
     },
     {
@@ -631,6 +1037,14 @@
       "source": "spine-catalog",
       "domainId": "customer-support",
       "delivery": "catalog-template",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "skill"
     },
     {
@@ -642,6 +1056,14 @@
       "source": "spine-catalog",
       "domainId": "customer-support",
       "delivery": "catalog-template",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "skill"
     },
     {
@@ -653,6 +1075,14 @@
       "source": "spine-catalog",
       "domainId": "customer-support",
       "delivery": "catalog-template",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "skill"
     },
     {
@@ -664,6 +1094,14 @@
       "source": "spine-catalog",
       "domainId": "marketing",
       "delivery": "catalog-template",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "skill"
     },
     {
@@ -675,6 +1113,14 @@
       "source": "spine-catalog",
       "domainId": "marketing",
       "delivery": "catalog-template",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "skill"
     },
     {
@@ -686,6 +1132,14 @@
       "source": "spine-catalog",
       "domainId": "marketing",
       "delivery": "catalog-template",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "skill"
     },
     {
@@ -697,6 +1151,14 @@
       "source": "spine-catalog",
       "domainId": "marketing",
       "delivery": "catalog-template",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "skill"
     },
     {
@@ -708,6 +1170,14 @@
       "source": "spine-catalog",
       "domainId": "finance",
       "delivery": "catalog-template",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "skill"
     },
     {
@@ -719,6 +1189,14 @@
       "source": "spine-catalog",
       "domainId": "finance",
       "delivery": "catalog-template",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "skill"
     },
     {
@@ -730,6 +1208,14 @@
       "source": "spine-catalog",
       "domainId": "finance",
       "delivery": "catalog-template",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "skill"
     },
     {
@@ -741,6 +1227,14 @@
       "source": "spine-catalog",
       "domainId": "finance",
       "delivery": "catalog-template",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "skill"
     },
     {
@@ -752,6 +1246,14 @@
       "source": "spine-catalog",
       "domainId": "finance",
       "delivery": "catalog-template",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "skill"
     },
     {
@@ -763,6 +1265,14 @@
       "source": "spine-catalog",
       "domainId": "operations",
       "delivery": "catalog-template",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "skill"
     },
     {
@@ -774,6 +1284,14 @@
       "source": "spine-catalog",
       "domainId": "operations",
       "delivery": "catalog-template",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "skill"
     },
     {
@@ -785,6 +1303,14 @@
       "source": "spine-catalog",
       "domainId": "operations",
       "delivery": "catalog-template",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "skill"
     },
     {
@@ -796,6 +1322,14 @@
       "source": "spine-catalog",
       "domainId": "operations",
       "delivery": "catalog-template",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "skill"
     },
     {
@@ -807,6 +1341,14 @@
       "source": "spine-catalog",
       "domainId": "product",
       "delivery": "catalog-template",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "skill"
     },
     {
@@ -818,6 +1360,14 @@
       "source": "spine-catalog",
       "domainId": "product",
       "delivery": "catalog-template",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "skill"
     },
     {
@@ -829,6 +1379,14 @@
       "source": "spine-catalog",
       "domainId": "product",
       "delivery": "catalog-template",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "skill"
     },
     {
@@ -840,6 +1398,14 @@
       "source": "spine-catalog",
       "domainId": "engineering",
       "delivery": "catalog-template",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "skill"
     },
     {
@@ -851,6 +1417,14 @@
       "source": "spine-catalog",
       "domainId": "engineering",
       "delivery": "catalog-template",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "skill"
     },
     {
@@ -862,6 +1436,14 @@
       "source": "spine-catalog",
       "domainId": "engineering",
       "delivery": "catalog-template",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "skill"
     },
     {
@@ -873,6 +1455,14 @@
       "source": "spine-catalog",
       "domainId": "engineering",
       "delivery": "catalog-template",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "skill"
     },
     {
@@ -884,6 +1474,14 @@
       "source": "spine-catalog",
       "domainId": "engineering",
       "delivery": "catalog-template",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "skill"
     },
     {
@@ -895,6 +1493,14 @@
       "source": "spine-catalog",
       "domainId": "people",
       "delivery": "catalog-template",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "skill"
     },
     {
@@ -906,6 +1512,14 @@
       "source": "spine-catalog",
       "domainId": "people",
       "delivery": "catalog-template",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "skill"
     },
     {
@@ -917,6 +1531,14 @@
       "source": "spine-catalog",
       "domainId": "people",
       "delivery": "catalog-template",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "skill"
     },
     {
@@ -928,6 +1550,14 @@
       "source": "spine-catalog",
       "domainId": "people",
       "delivery": "catalog-template",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "skill"
     },
     {
@@ -939,6 +1569,14 @@
       "source": "spine-catalog",
       "domainId": "people",
       "delivery": "catalog-template",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "skill"
     },
     {
@@ -950,6 +1588,14 @@
       "source": "spine-catalog",
       "domainId": "legal",
       "delivery": "catalog-template",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "skill"
     },
     {
@@ -961,6 +1607,14 @@
       "source": "spine-catalog",
       "domainId": "legal",
       "delivery": "catalog-template",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "skill"
     },
     {
@@ -972,6 +1626,14 @@
       "source": "spine-catalog",
       "domainId": "legal",
       "delivery": "catalog-template",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "skill"
     },
     {
@@ -983,6 +1645,14 @@
       "source": "spine-catalog",
       "domainId": "legal",
       "delivery": "catalog-template",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "skill"
     },
     {
@@ -994,6 +1664,14 @@
       "source": "spine-catalog",
       "domainId": "platform-administration",
       "delivery": "catalog-template",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "skill"
     },
     {
@@ -1005,6 +1683,14 @@
       "source": "spine-catalog",
       "domainId": "platform-administration",
       "delivery": "catalog-template",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "skill"
     },
     {
@@ -1016,6 +1702,14 @@
       "source": "spine-catalog",
       "domainId": "platform-administration",
       "delivery": "catalog-template",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "skill"
     },
     {
@@ -1027,6 +1721,14 @@
       "source": "spine-catalog",
       "domainId": "platform-administration",
       "delivery": "catalog-template",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "skill"
     },
     {
@@ -1038,6 +1740,14 @@
       "source": "spine-catalog",
       "domainId": "platform-administration",
       "delivery": "catalog-template",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "skill"
     },
     {
@@ -1047,6 +1757,14 @@
       "published": true,
       "connected": false,
       "source": "spine-catalog",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "workflow"
     },
     {
@@ -1056,6 +1774,14 @@
       "published": true,
       "connected": false,
       "source": "spine-catalog",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "workflow"
     },
     {
@@ -1066,6 +1792,14 @@
       "connected": false,
       "source": "spine-catalog",
       "delivery": "catalog-template",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "workflow"
     },
     {
@@ -1076,6 +1810,14 @@
       "connected": false,
       "source": "spine-catalog",
       "delivery": "catalog-template",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "workflow"
     },
     {
@@ -1087,6 +1829,14 @@
       "source": "spine-catalog",
       "domainId": "executive",
       "delivery": "catalog-template",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "workflow"
     },
     {
@@ -1098,6 +1848,14 @@
       "source": "spine-catalog",
       "domainId": "executive",
       "delivery": "catalog-template",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "workflow"
     },
     {
@@ -1109,6 +1867,14 @@
       "source": "spine-catalog",
       "domainId": "executive",
       "delivery": "catalog-template",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "workflow"
     },
     {
@@ -1120,6 +1886,14 @@
       "source": "spine-catalog",
       "domainId": "sales",
       "delivery": "catalog-template",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "workflow"
     },
     {
@@ -1131,6 +1905,14 @@
       "source": "spine-catalog",
       "domainId": "sales",
       "delivery": "catalog-template",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "workflow"
     },
     {
@@ -1142,6 +1924,14 @@
       "source": "spine-catalog",
       "domainId": "sales",
       "delivery": "catalog-template",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "workflow"
     },
     {
@@ -1153,6 +1943,14 @@
       "source": "spine-catalog",
       "domainId": "sales",
       "delivery": "catalog-template",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "workflow"
     },
     {
@@ -1164,6 +1962,14 @@
       "source": "spine-catalog",
       "domainId": "revenue-operations",
       "delivery": "catalog-template",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "workflow"
     },
     {
@@ -1175,6 +1981,14 @@
       "source": "spine-catalog",
       "domainId": "revenue-operations",
       "delivery": "catalog-template",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "workflow"
     },
     {
@@ -1186,6 +2000,14 @@
       "source": "spine-catalog",
       "domainId": "revenue-operations",
       "delivery": "catalog-template",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "workflow"
     },
     {
@@ -1197,6 +2019,14 @@
       "source": "spine-catalog",
       "domainId": "revenue-operations",
       "delivery": "catalog-template",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "workflow"
     },
     {
@@ -1208,6 +2038,14 @@
       "source": "spine-catalog",
       "domainId": "customer-success",
       "delivery": "catalog-template",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "workflow"
     },
     {
@@ -1219,6 +2057,14 @@
       "source": "spine-catalog",
       "domainId": "customer-success",
       "delivery": "catalog-template",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "workflow"
     },
     {
@@ -1231,6 +2077,14 @@
       "domainId": "customer-success",
       "surfaceSlug": "technical-account-success",
       "delivery": "catalog-template",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "workflow"
     },
     {
@@ -1243,6 +2097,14 @@
       "domainId": "customer-success",
       "surfaceSlug": "technical-account-success",
       "delivery": "catalog-template",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "workflow"
     },
     {
@@ -1254,6 +2116,14 @@
       "source": "spine-catalog",
       "domainId": "customer-success",
       "delivery": "catalog-template",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "workflow"
     },
     {
@@ -1265,6 +2135,14 @@
       "source": "spine-catalog",
       "domainId": "customer-support",
       "delivery": "catalog-template",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "workflow"
     },
     {
@@ -1276,6 +2154,14 @@
       "source": "spine-catalog",
       "domainId": "customer-support",
       "delivery": "catalog-template",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "workflow"
     },
     {
@@ -1287,6 +2173,14 @@
       "source": "spine-catalog",
       "domainId": "customer-support",
       "delivery": "catalog-template",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "workflow"
     },
     {
@@ -1298,6 +2192,14 @@
       "source": "spine-catalog",
       "domainId": "marketing",
       "delivery": "catalog-template",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "workflow"
     },
     {
@@ -1309,6 +2211,14 @@
       "source": "spine-catalog",
       "domainId": "marketing",
       "delivery": "catalog-template",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "workflow"
     },
     {
@@ -1320,6 +2230,14 @@
       "source": "spine-catalog",
       "domainId": "marketing",
       "delivery": "catalog-template",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "workflow"
     },
     {
@@ -1331,6 +2249,14 @@
       "source": "spine-catalog",
       "domainId": "finance",
       "delivery": "catalog-template",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "workflow"
     },
     {
@@ -1342,6 +2268,14 @@
       "source": "spine-catalog",
       "domainId": "finance",
       "delivery": "catalog-template",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "workflow"
     },
     {
@@ -1353,6 +2287,14 @@
       "source": "spine-catalog",
       "domainId": "finance",
       "delivery": "catalog-template",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "workflow"
     },
     {
@@ -1364,6 +2306,14 @@
       "source": "spine-catalog",
       "domainId": "finance",
       "delivery": "catalog-template",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "workflow"
     },
     {
@@ -1375,6 +2325,14 @@
       "source": "spine-catalog",
       "domainId": "operations",
       "delivery": "catalog-template",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "workflow"
     },
     {
@@ -1386,6 +2344,14 @@
       "source": "spine-catalog",
       "domainId": "operations",
       "delivery": "catalog-template",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "workflow"
     },
     {
@@ -1397,6 +2363,14 @@
       "source": "spine-catalog",
       "domainId": "operations",
       "delivery": "catalog-template",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "workflow"
     },
     {
@@ -1408,6 +2382,14 @@
       "source": "spine-catalog",
       "domainId": "product",
       "delivery": "catalog-template",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "workflow"
     },
     {
@@ -1419,6 +2401,14 @@
       "source": "spine-catalog",
       "domainId": "product",
       "delivery": "catalog-template",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "workflow"
     },
     {
@@ -1430,6 +2420,14 @@
       "source": "spine-catalog",
       "domainId": "product",
       "delivery": "catalog-template",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "workflow"
     },
     {
@@ -1441,6 +2439,14 @@
       "source": "spine-catalog",
       "domainId": "engineering",
       "delivery": "catalog-template",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "workflow"
     },
     {
@@ -1452,6 +2458,14 @@
       "source": "spine-catalog",
       "domainId": "engineering",
       "delivery": "catalog-template",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "workflow"
     },
     {
@@ -1463,6 +2477,14 @@
       "source": "spine-catalog",
       "domainId": "engineering",
       "delivery": "catalog-template",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "workflow"
     },
     {
@@ -1474,6 +2496,14 @@
       "source": "spine-catalog",
       "domainId": "engineering",
       "delivery": "catalog-template",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "workflow"
     },
     {
@@ -1485,6 +2515,14 @@
       "source": "spine-catalog",
       "domainId": "people",
       "delivery": "catalog-template",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "workflow"
     },
     {
@@ -1496,6 +2534,14 @@
       "source": "spine-catalog",
       "domainId": "people",
       "delivery": "catalog-template",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "workflow"
     },
     {
@@ -1507,6 +2553,14 @@
       "source": "spine-catalog",
       "domainId": "people",
       "delivery": "catalog-template",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "workflow"
     },
     {
@@ -1518,6 +2572,14 @@
       "source": "spine-catalog",
       "domainId": "people",
       "delivery": "catalog-template",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "workflow"
     },
     {
@@ -1529,6 +2591,14 @@
       "source": "spine-catalog",
       "domainId": "legal",
       "delivery": "catalog-template",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "workflow"
     },
     {
@@ -1540,6 +2610,14 @@
       "source": "spine-catalog",
       "domainId": "legal",
       "delivery": "catalog-template",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "workflow"
     },
     {
@@ -1551,6 +2629,14 @@
       "source": "spine-catalog",
       "domainId": "legal",
       "delivery": "catalog-template",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "workflow"
     },
     {
@@ -1562,6 +2648,14 @@
       "source": "spine-catalog",
       "domainId": "platform-administration",
       "delivery": "catalog-template",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "workflow"
     },
     {
@@ -1573,6 +2667,14 @@
       "source": "spine-catalog",
       "domainId": "platform-administration",
       "delivery": "catalog-template",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "workflow"
     },
     {
@@ -1584,6 +2686,14 @@
       "source": "spine-catalog",
       "domainId": "platform-administration",
       "delivery": "catalog-template",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "workflow"
     },
     {
@@ -1595,6 +2705,14 @@
       "source": "spine-catalog",
       "domainId": "platform-administration",
       "delivery": "catalog-template",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "workflow"
     },
     {
@@ -1604,6 +2722,14 @@
       "published": true,
       "connected": false,
       "source": "spine-catalog",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "knowledge"
     },
     {
@@ -1613,6 +2739,14 @@
       "published": true,
       "connected": false,
       "source": "spine-catalog",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "knowledge"
     },
     {
@@ -1622,6 +2756,14 @@
       "published": true,
       "connected": false,
       "source": "public-mcp-contract",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "capability"
     },
     {
@@ -1631,6 +2773,14 @@
       "published": true,
       "connected": false,
       "source": "public-mcp-contract",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "capability"
     },
     {
@@ -1640,6 +2790,14 @@
       "published": true,
       "connected": false,
       "source": "public-mcp-contract",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "capability"
     },
     {
@@ -1649,6 +2807,14 @@
       "published": true,
       "connected": false,
       "source": "public-mcp-contract",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "capability"
     },
     {
@@ -1658,6 +2824,14 @@
       "published": true,
       "connected": false,
       "source": "public-mcp-contract",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "capability"
     },
     {
@@ -1667,6 +2841,14 @@
       "published": true,
       "connected": false,
       "source": "public-mcp-contract",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "capability"
     },
     {
@@ -1676,6 +2858,14 @@
       "published": true,
       "connected": false,
       "source": "public-mcp-contract",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "capability"
     },
     {
@@ -1685,6 +2875,14 @@
       "published": true,
       "connected": false,
       "source": "public-mcp-contract",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "capability"
     },
     {
@@ -1694,6 +2892,14 @@
       "published": true,
       "connected": false,
       "source": "public-mcp-contract",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "capability"
     },
     {
@@ -1703,6 +2909,14 @@
       "published": true,
       "connected": false,
       "source": "public-mcp-contract",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "capability"
     },
     {
@@ -1712,6 +2926,14 @@
       "published": true,
       "connected": false,
       "source": "public-mcp-contract",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "capability"
     },
     {
@@ -1721,6 +2943,14 @@
       "published": true,
       "connected": false,
       "source": "public-mcp-contract",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "capability"
     },
     {
@@ -1730,6 +2960,14 @@
       "published": true,
       "connected": false,
       "source": "public-mcp-contract",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "capability"
     },
     {
@@ -1739,6 +2977,14 @@
       "published": true,
       "connected": false,
       "source": "public-mcp-contract",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "capability"
     },
     {
@@ -1748,6 +2994,14 @@
       "published": true,
       "connected": false,
       "source": "public-mcp-contract",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "capability"
     },
     {
@@ -1757,6 +3011,14 @@
       "published": true,
       "connected": false,
       "source": "public-mcp-contract",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "capability"
     },
     {
@@ -1766,6 +3028,14 @@
       "published": true,
       "connected": false,
       "source": "public-mcp-contract",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "capability"
     },
     {
@@ -1775,6 +3045,14 @@
       "published": true,
       "connected": false,
       "source": "public-mcp-contract",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "capability"
     },
     {
@@ -1784,6 +3062,14 @@
       "published": true,
       "connected": false,
       "source": "public-mcp-contract",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "capability"
     },
     {
@@ -1793,6 +3079,14 @@
       "published": true,
       "connected": false,
       "source": "public-mcp-contract",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "capability"
     },
     {
@@ -1802,6 +3096,14 @@
       "published": true,
       "connected": false,
       "source": "public-mcp-contract",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "capability"
     },
     {
@@ -1811,6 +3113,14 @@
       "published": true,
       "connected": false,
       "source": "public-mcp-contract",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "capability"
     },
     {
@@ -1820,6 +3130,14 @@
       "published": true,
       "connected": false,
       "source": "public-mcp-contract",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "capability"
     },
     {
@@ -1829,6 +3147,14 @@
       "published": true,
       "connected": false,
       "source": "public-mcp-contract",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "capability"
     },
     {
@@ -1838,6 +3164,14 @@
       "published": true,
       "connected": false,
       "source": "public-mcp-contract",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "capability"
     },
     {
@@ -1847,6 +3181,14 @@
       "published": true,
       "connected": false,
       "source": "public-mcp-contract",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "capability"
     },
     {
@@ -1856,6 +3198,14 @@
       "published": true,
       "connected": false,
       "source": "public-mcp-contract",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "capability"
     },
     {
@@ -1865,6 +3215,14 @@
       "published": true,
       "connected": false,
       "source": "public-mcp-contract",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "capability"
     },
     {
@@ -1874,6 +3232,14 @@
       "published": true,
       "connected": false,
       "source": "public-mcp-contract",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "capability"
     },
     {
@@ -1887,6 +3253,14 @@
         "wb-executive"
       ],
       "domainSlug": "founder",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "workbench"
     },
     {
@@ -1897,6 +3271,14 @@
       "connected": false,
       "source": "spine-catalog",
       "domainSlug": "sales",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "workbench"
     },
     {
@@ -1910,6 +3292,14 @@
         "wb-revenue-operations"
       ],
       "domainSlug": "revops",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "workbench"
     },
     {
@@ -1923,6 +3313,14 @@
         "wb-customer-success"
       ],
       "domainSlug": "account-success",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "workbench"
     },
     {
@@ -1936,6 +3334,14 @@
         "wb-customer-support"
       ],
       "domainSlug": "service",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "workbench"
     },
     {
@@ -1946,6 +3352,14 @@
       "connected": false,
       "source": "spine-catalog",
       "domainSlug": "marketing",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "workbench"
     },
     {
@@ -1956,6 +3370,14 @@
       "connected": false,
       "source": "spine-catalog",
       "domainSlug": "finance",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "workbench"
     },
     {
@@ -1966,6 +3388,14 @@
       "connected": false,
       "source": "spine-catalog",
       "domainSlug": "operations",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "workbench"
     },
     {
@@ -1976,6 +3406,14 @@
       "connected": false,
       "source": "spine-catalog",
       "domainSlug": "product",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "workbench"
     },
     {
@@ -1986,6 +3424,14 @@
       "connected": false,
       "source": "spine-catalog",
       "domainSlug": "engineering",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "workbench"
     },
     {
@@ -1999,6 +3445,14 @@
         "wb-people"
       ],
       "domainSlug": "humanresources",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "workbench"
     },
     {
@@ -2009,6 +3463,14 @@
       "connected": false,
       "source": "spine-catalog",
       "domainSlug": "legal",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "workbench"
     },
     {
@@ -2019,6 +3481,14 @@
       "connected": false,
       "source": "platform-gateway",
       "platformId": "subscription-metrics",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "accelerator"
     },
     {
@@ -2029,6 +3499,14 @@
       "connected": false,
       "source": "platform-gateway",
       "platformId": "finance",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "accelerator"
     },
     {
@@ -2039,6 +3517,14 @@
       "connected": false,
       "source": "platform-gateway",
       "platformId": "support-marketing",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "accelerator"
     },
     {
@@ -2049,6 +3535,14 @@
       "connected": false,
       "source": "platform-gateway",
       "platformId": "engineering",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "accelerator"
     },
     {
@@ -2059,6 +3553,14 @@
       "connected": false,
       "source": "platform-gateway",
       "platformId": "hr",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "accelerator"
     },
     {
@@ -2069,6 +3571,14 @@
       "connected": false,
       "source": "platform-gateway",
       "platformId": "stripe",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "mcp-bundle"
     },
     {
@@ -2079,6 +3589,14 @@
       "connected": false,
       "source": "platform-gateway",
       "platformId": "hubspot",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "mcp-bundle"
     },
     {
@@ -2089,6 +3607,14 @@
       "connected": false,
       "source": "platform-gateway",
       "platformId": "slack",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "mcp-bundle"
     },
     {
@@ -2099,6 +3625,14 @@
       "connected": false,
       "source": "platform-gateway",
       "platformId": "discord",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "mcp-bundle"
     },
     {
@@ -2109,6 +3643,14 @@
       "connected": false,
       "source": "platform-gateway",
       "platformId": "notion",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "mcp-bundle"
     },
     {
@@ -2119,6 +3661,14 @@
       "connected": false,
       "source": "platform-gateway",
       "platformId": "github",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1,
       "category": "mcp-bundle"
     }
   ]

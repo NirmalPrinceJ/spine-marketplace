@@ -26,7 +26,15 @@
       "market": "external",
       "shelf": "discovery",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -51,7 +59,15 @@
       "market": "external",
       "shelf": "discovery",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -76,7 +92,15 @@
       "market": "external",
       "shelf": "discovery",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -101,7 +125,15 @@
       "market": "external",
       "shelf": "discovery",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -126,7 +158,15 @@
       "market": "external",
       "shelf": "discovery",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -151,7 +191,15 @@
       "market": "external",
       "shelf": "discovery",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -172,7 +220,15 @@
       "market": "external",
       "shelf": "discovery",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -193,7 +249,15 @@
       "market": "external",
       "shelf": "discovery",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -214,7 +278,15 @@
       "market": "external",
       "shelf": "discovery",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -235,7 +307,15 @@
       "market": "external",
       "shelf": "discovery",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -256,7 +336,15 @@
       "market": "external",
       "shelf": "discovery",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -277,7 +365,15 @@
       "market": "external",
       "shelf": "discovery",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -300,7 +396,15 @@
       "market": "external",
       "shelf": "discovery",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -323,7 +427,15 @@
       "market": "external",
       "shelf": "discovery",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -346,7 +458,15 @@
       "market": "external",
       "shelf": "discovery",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -369,7 +489,15 @@
       "market": "external",
       "shelf": "discovery",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -393,7 +521,15 @@
       "market": "external",
       "shelf": "discovery",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -417,7 +553,15 @@
       "market": "external",
       "shelf": "discovery",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -441,7 +585,15 @@
       "market": "external",
       "shelf": "discovery",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -465,7 +617,15 @@
       "market": "external",
       "shelf": "discovery",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -488,7 +648,15 @@
       "market": "external",
       "shelf": "discovery",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -511,7 +679,15 @@
       "market": "external",
       "shelf": "discovery",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -534,7 +710,15 @@
       "market": "external",
       "shelf": "discovery",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -557,7 +741,15 @@
       "market": "external",
       "shelf": "discovery",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -578,7 +770,15 @@
       "market": "external",
       "shelf": "discovery",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -599,7 +799,15 @@
       "market": "external",
       "shelf": "discovery",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -620,7 +828,15 @@
       "market": "external",
       "shelf": "discovery",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -641,7 +857,15 @@
       "market": "external",
       "shelf": "discovery",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -662,7 +886,15 @@
       "market": "external",
       "shelf": "discovery",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -683,7 +915,15 @@
       "market": "external",
       "shelf": "discovery",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -704,7 +944,15 @@
       "market": "external",
       "shelf": "discovery",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -725,7 +973,15 @@
       "market": "external",
       "shelf": "discovery",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -746,7 +1002,15 @@
       "market": "external",
       "shelf": "discovery",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -767,7 +1031,15 @@
       "market": "external",
       "shelf": "discovery",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -788,7 +1060,15 @@
       "market": "external",
       "shelf": "discovery",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -809,7 +1089,15 @@
       "market": "external",
       "shelf": "discovery",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -830,7 +1118,15 @@
       "market": "external",
       "shelf": "discovery",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -851,7 +1147,15 @@
       "market": "external",
       "shelf": "discovery",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -872,7 +1176,15 @@
       "market": "external",
       "shelf": "discovery",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -893,7 +1205,15 @@
       "market": "external",
       "shelf": "discovery",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -914,7 +1234,15 @@
       "market": "external",
       "shelf": "discovery",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -935,7 +1263,15 @@
       "market": "external",
       "shelf": "discovery",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -956,7 +1292,15 @@
       "market": "external",
       "shelf": "discovery",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -978,7 +1322,15 @@
       "market": "external",
       "shelf": "discovery",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -1000,7 +1352,15 @@
       "market": "external",
       "shelf": "discovery",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -1022,7 +1382,15 @@
       "market": "external",
       "shelf": "discovery",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -1044,7 +1412,15 @@
       "market": "external",
       "shelf": "discovery",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -1066,7 +1442,15 @@
       "market": "external",
       "shelf": "discovery",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -1088,7 +1472,15 @@
       "market": "external",
       "shelf": "discovery",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -1110,7 +1502,15 @@
       "market": "external",
       "shelf": "discovery",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -1132,7 +1532,15 @@
       "market": "external",
       "shelf": "discovery",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -1154,7 +1562,15 @@
       "market": "external",
       "shelf": "discovery",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -1176,7 +1592,15 @@
       "market": "external",
       "shelf": "discovery",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -1198,7 +1622,15 @@
       "market": "external",
       "shelf": "discovery",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -1220,7 +1652,15 @@
       "market": "external",
       "shelf": "discovery",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -1242,7 +1682,15 @@
       "market": "external",
       "shelf": "discovery",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -1264,7 +1712,15 @@
       "market": "external",
       "shelf": "discovery",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -1286,7 +1742,15 @@
       "market": "external",
       "shelf": "discovery",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -1308,7 +1772,15 @@
       "market": "external",
       "shelf": "discovery",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -1330,7 +1802,15 @@
       "market": "external",
       "shelf": "discovery",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -1352,7 +1832,15 @@
       "market": "external",
       "shelf": "discovery",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -1374,7 +1862,15 @@
       "market": "external",
       "shelf": "discovery",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -1397,7 +1893,15 @@
       "market": "external",
       "shelf": "discovery",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -1420,7 +1924,15 @@
       "market": "external",
       "shelf": "discovery",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -1443,7 +1955,15 @@
       "market": "external",
       "shelf": "discovery",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -1466,7 +1986,15 @@
       "market": "external",
       "shelf": "discovery",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -1489,7 +2017,15 @@
       "market": "external",
       "shelf": "discovery",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -1512,7 +2048,15 @@
       "market": "external",
       "shelf": "discovery",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -1535,7 +2079,15 @@
       "market": "external",
       "shelf": "discovery",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -1558,7 +2110,15 @@
       "market": "external",
       "shelf": "discovery",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -1581,7 +2141,15 @@
       "market": "external",
       "shelf": "discovery",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -1604,7 +2172,15 @@
       "market": "external",
       "shelf": "discovery",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -1627,7 +2203,15 @@
       "market": "external",
       "shelf": "discovery",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -1650,7 +2234,15 @@
       "market": "external",
       "shelf": "discovery",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -1673,7 +2265,15 @@
       "market": "external",
       "shelf": "discovery",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -1696,7 +2296,15 @@
       "market": "external",
       "shelf": "discovery",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -1718,7 +2326,15 @@
       "market": "external",
       "shelf": "discovery",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -1740,7 +2356,15 @@
       "market": "external",
       "shelf": "discovery",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -1762,7 +2386,15 @@
       "market": "external",
       "shelf": "discovery",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -1784,7 +2416,15 @@
       "market": "external",
       "shelf": "discovery",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -1806,7 +2446,15 @@
       "market": "external",
       "shelf": "discovery",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -1828,7 +2476,15 @@
       "market": "external",
       "shelf": "discovery",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -1850,7 +2506,15 @@
       "market": "external",
       "shelf": "discovery",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -1872,7 +2536,15 @@
       "market": "external",
       "shelf": "discovery",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -1896,7 +2568,15 @@
       "market": "external",
       "shelf": "discovery",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -1920,7 +2600,15 @@
       "market": "external",
       "shelf": "discovery",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -1944,7 +2632,15 @@
       "market": "external",
       "shelf": "discovery",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -1968,7 +2664,15 @@
       "market": "external",
       "shelf": "discovery",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -1992,7 +2696,15 @@
       "market": "external",
       "shelf": "discovery",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -2016,7 +2728,15 @@
       "market": "external",
       "shelf": "discovery",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -2040,7 +2760,15 @@
       "market": "external",
       "shelf": "discovery",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -2064,7 +2792,15 @@
       "market": "external",
       "shelf": "discovery",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -2088,7 +2824,15 @@
       "market": "external",
       "shelf": "discovery",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -2112,7 +2856,15 @@
       "market": "external",
       "shelf": "discovery",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -2135,7 +2887,15 @@
       "market": "external",
       "shelf": "discovery",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -2158,7 +2918,15 @@
       "market": "external",
       "shelf": "discovery",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -2181,7 +2949,15 @@
       "market": "external",
       "shelf": "discovery",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -2204,7 +2980,15 @@
       "market": "external",
       "shelf": "discovery",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -2227,7 +3011,15 @@
       "market": "external",
       "shelf": "discovery",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -2249,7 +3041,15 @@
       "market": "external",
       "shelf": "discovery",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -2271,7 +3071,15 @@
       "market": "external",
       "shelf": "discovery",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -2295,7 +3103,15 @@
       "market": "external",
       "shelf": "discovery",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -2319,7 +3135,15 @@
       "market": "external",
       "shelf": "discovery",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -2343,7 +3167,15 @@
       "market": "external",
       "shelf": "discovery",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -2367,7 +3199,15 @@
       "market": "external",
       "shelf": "discovery",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -2391,7 +3231,15 @@
       "market": "external",
       "shelf": "discovery",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -2415,7 +3263,15 @@
       "market": "external",
       "shelf": "discovery",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -2437,7 +3293,15 @@
       "market": "external",
       "shelf": "discovery",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -2459,7 +3323,15 @@
       "market": "external",
       "shelf": "discovery",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -2481,7 +3353,15 @@
       "market": "external",
       "shelf": "discovery",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -2503,7 +3383,15 @@
       "market": "external",
       "shelf": "discovery",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -2525,7 +3413,15 @@
       "market": "external",
       "shelf": "discovery",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -2547,7 +3443,15 @@
       "market": "external",
       "shelf": "discovery",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -2568,7 +3472,15 @@
       "market": "external",
       "shelf": "discovery",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -2589,7 +3501,15 @@
       "market": "external",
       "shelf": "discovery",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -2610,7 +3530,15 @@
       "market": "external",
       "shelf": "discovery",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -2631,7 +3559,15 @@
       "market": "external",
       "shelf": "discovery",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -2652,7 +3588,15 @@
       "market": "external",
       "shelf": "discovery",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -2673,7 +3617,15 @@
       "market": "external",
       "shelf": "discovery",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -2694,7 +3646,15 @@
       "market": "external",
       "shelf": "discovery",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -2715,7 +3675,15 @@
       "market": "external",
       "shelf": "discovery",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -2736,7 +3704,15 @@
       "market": "external",
       "shelf": "discovery",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -2757,7 +3733,15 @@
       "market": "external",
       "shelf": "discovery",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -2778,7 +3762,15 @@
       "market": "external",
       "shelf": "discovery",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -2799,7 +3791,15 @@
       "market": "external",
       "shelf": "discovery",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -2820,7 +3820,15 @@
       "market": "external",
       "shelf": "discovery",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -2841,7 +3849,15 @@
       "market": "external",
       "shelf": "discovery",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -2862,7 +3878,15 @@
       "market": "external",
       "shelf": "discovery",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -2883,7 +3907,15 @@
       "market": "external",
       "shelf": "discovery",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -2904,7 +3936,15 @@
       "market": "external",
       "shelf": "discovery",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -2925,7 +3965,15 @@
       "market": "external",
       "shelf": "discovery",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -2946,7 +3994,15 @@
       "market": "external",
       "shelf": "discovery",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -2967,7 +4023,15 @@
       "market": "external",
       "shelf": "discovery",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -2988,7 +4052,15 @@
       "market": "external",
       "shelf": "discovery",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -3009,7 +4081,15 @@
       "market": "external",
       "shelf": "discovery",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -3030,7 +4110,15 @@
       "market": "external",
       "shelf": "discovery",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -3051,7 +4139,15 @@
       "market": "external",
       "shelf": "discovery",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -3072,7 +4168,15 @@
       "market": "external",
       "shelf": "discovery",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -3093,7 +4197,15 @@
       "market": "external",
       "shelf": "discovery",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -3114,7 +4226,15 @@
       "market": "external",
       "shelf": "discovery",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -3135,7 +4255,15 @@
       "market": "external",
       "shelf": "discovery",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -3156,7 +4284,15 @@
       "market": "external",
       "shelf": "discovery",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -3177,7 +4313,15 @@
       "market": "external",
       "shelf": "discovery",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -3198,7 +4342,15 @@
       "market": "external",
       "shelf": "discovery",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -3219,7 +4371,15 @@
       "market": "external",
       "shelf": "discovery",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -3240,7 +4400,15 @@
       "market": "external",
       "shelf": "discovery",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -3261,7 +4429,15 @@
       "market": "external",
       "shelf": "discovery",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -3282,7 +4458,15 @@
       "market": "external",
       "shelf": "discovery",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -3303,7 +4487,15 @@
       "market": "external",
       "shelf": "discovery",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -3327,7 +4519,15 @@
       "market": "external",
       "shelf": "discovery",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -3351,7 +4551,15 @@
       "market": "external",
       "shelf": "discovery",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -3375,7 +4583,15 @@
       "market": "external",
       "shelf": "discovery",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -3399,7 +4615,15 @@
       "market": "external",
       "shelf": "discovery",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -3423,7 +4647,15 @@
       "market": "external",
       "shelf": "discovery",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -3447,7 +4679,15 @@
       "market": "external",
       "shelf": "discovery",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -3471,7 +4711,15 @@
       "market": "external",
       "shelf": "discovery",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -3495,7 +4743,15 @@
       "market": "external",
       "shelf": "discovery",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -3519,7 +4775,15 @@
       "market": "external",
       "shelf": "discovery",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -3543,7 +4807,15 @@
       "market": "external",
       "shelf": "discovery",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -3564,7 +4836,15 @@
       "market": "external",
       "shelf": "discovery",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -3585,7 +4865,15 @@
       "market": "external",
       "shelf": "discovery",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -3606,7 +4894,15 @@
       "market": "external",
       "shelf": "discovery",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -3627,7 +4923,15 @@
       "market": "external",
       "shelf": "discovery",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -3648,7 +4952,15 @@
       "market": "external",
       "shelf": "discovery",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -3669,7 +4981,15 @@
       "market": "external",
       "shelf": "discovery",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -3690,7 +5010,15 @@
       "market": "external",
       "shelf": "discovery",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -3711,7 +5039,15 @@
       "market": "external",
       "shelf": "discovery",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     }
   ]
 }

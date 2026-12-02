@@ -1,0 +1,75 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Marketplace consumption profiles",
+  "description": "Declares the audiences that consume one catalog, their infrastructure scope, and the listings restricted to fewer profiles than the default.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["version", "note", "profiles", "defaults", "overrides"],
+  "properties": {
+    "version": {"const": "spine-marketplace-profiles.v1"},
+    "note": {"type": "string", "minLength": 1},
+    "canonical": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["contract", "identifiers", "notModelled", "drift"],
+      "properties": {
+        "contract": {"type": "string", "minLength": 1},
+        "identifiers": {"$ref": "#/$defs/profileIds"},
+        "notModelled": {"type": "array", "minItems": 1, "items": {"type": "string", "minLength": 1}},
+        "drift": {"type": "string", "minLength": 1}
+      }
+    },
+    "profiles": {
+      "type": "array",
+      "minItems": 3,
+      "maxItems": 3,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "name", "audience", "environment", "credentialScope", "releaseChannels"],
+        "properties": {
+          "id": {"enum": ["development", "customer_zero", "external"]},
+          "name": {"type": "string", "minLength": 1},
+          "audience": {"type": "string", "minLength": 1},
+          "environment": {"enum": ["dev", "production"]},
+          "credentialScope": {"enum": ["engineering", "internal-business", "customer"]},
+          "releaseChannels": {
+            "type": "array",
+            "minItems": 1,
+            "uniqueItems": true,
+            "items": {"enum": ["experimental", "preview", "stable"]}
+          }
+        }
+      }
+    },
+    "defaults": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["profiles", "reason"],
+      "properties": {
+        "profiles": {"$ref": "#/$defs/profileIds"},
+        "reason": {"type": "string", "minLength": 1}
+      }
+    },
+    "overrides": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["profiles", "reason"],
+        "properties": {
+          "profiles": {"$ref": "#/$defs/profileIds"},
+          "reason": {"type": "string", "minLength": 1}
+        }
+      }
+    }
+  },
+  "$defs": {
+    "profileIds": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {"enum": ["development", "customer_zero", "external"]}
+    }
+  }
+}
