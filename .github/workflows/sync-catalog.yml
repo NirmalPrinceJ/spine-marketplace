@@ -39,9 +39,24 @@ jobs:
       # Pull requests opened with GITHUB_TOKEN need the "Allow GitHub Actions to create and
       # approve pull requests" setting, and their CI waits for a manual approval. An App
       # token needs neither, so CI runs on the sync pull request like any other.
+      - name: Check sync GitHub App configuration
+        id: app
+        if: steps.changes.outputs.changed == 'true'
+        env:
+          HAS_CLIENT_ID: ${{ vars.SYNC_APP_CLIENT_ID != '' }}
+          HAS_PRIVATE_KEY: ${{ secrets.SYNC_APP_PRIVATE_KEY != '' }}
+        run: |
+          if [ "$HAS_CLIENT_ID" = true ] && [ "$HAS_PRIVATE_KEY" = true ]; then
+            echo "configured=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "configured=false" >> "$GITHUB_OUTPUT"
+            if [ "$HAS_CLIENT_ID" = true ] || [ "$HAS_PRIVATE_KEY" = true ]; then
+              echo "::warning::Only one of SYNC_APP_CLIENT_ID and SYNC_APP_PRIVATE_KEY is set, so this run uses GITHUB_TOKEN. Set both to use the sync GitHub App."
+            fi
+          fi
       - name: Create sync GitHub App token
         id: app-token
-        if: steps.changes.outputs.changed == 'true' && vars.SYNC_APP_CLIENT_ID != ''
+        if: steps.app.outputs.configured == 'true'
         uses: actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc # v3.4.0
         with:
           client-id: ${{ vars.SYNC_APP_CLIENT_ID }}

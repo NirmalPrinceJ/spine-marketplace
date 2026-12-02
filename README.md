@@ -91,7 +91,7 @@ Give the workflow a GitHub App so that CI runs on that pull request without manu
 1. Create a GitHub App with no webhook and two repository permissions: **Contents: Read and write** and **Pull requests: Read and write**. Install it on this repository only.
 2. Add a repository variable `SYNC_APP_CLIENT_ID` containing the App's client ID, and a repository secret `SYNC_APP_PRIVATE_KEY` containing a private key generated for the App.
 
-Without the App, the workflow uses `GITHUB_TOKEN`. Opening the pull request then requires **Settings > Actions > General > Allow GitHub Actions to create and approve pull requests**, and the pull request's CI waits until someone with write access selects **Approve workflows to run**.
+Until both values are set, the workflow uses `GITHUB_TOKEN`, and it logs a warning when only one of them is set. Opening the pull request then requires **Settings > Actions > General > Allow GitHub Actions to create and approve pull requests**, and the pull request's CI waits until someone with write access selects **Approve workflows to run**.
 
 ## Consume the catalog in product surfaces
 
