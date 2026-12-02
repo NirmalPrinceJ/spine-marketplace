@@ -1,0 +1,19 @@
+{
+  "name": "spine-onedrive",
+  "displayName": "Spine · OneDrive",
+  "version": "0.1.0",
+  "description": "Work with OneDrive (Files and knowledge) through Spine Workspace connectors and Spine Network MCP.",
+  "author": {
+    "name": "Spine Workspace",
+    "url": "https://spineworkspace.com"
+  },
+  "homepage": "https://spineworkspace.com",
+  "repository": "https://github.com/NirmalPrinceJ/spine-marketplace",
+  "keywords": [
+    "spine",
+    "onedrive",
+    "files and knowledge",
+    "service operations",
+    "product"
+  ]
+}

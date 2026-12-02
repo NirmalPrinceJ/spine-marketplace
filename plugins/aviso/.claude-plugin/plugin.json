@@ -1,0 +1,18 @@
+{
+  "name": "spine-aviso",
+  "displayName": "Spine · Aviso",
+  "version": "0.1.0",
+  "description": "Aviso (Revenue intelligence) Spine Workspace listing. The connection route is not available yet.",
+  "author": {
+    "name": "Spine Workspace",
+    "url": "https://spineworkspace.com"
+  },
+  "homepage": "https://spineworkspace.com",
+  "repository": "https://github.com/NirmalPrinceJ/spine-marketplace",
+  "keywords": [
+    "spine",
+    "aviso",
+    "revenue intelligence",
+    "revops"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "name": "spine-google-meet",
+  "displayName": "Spine · Google Meet",
+  "version": "0.1.0",
+  "description": "Work with Google Meet (Communication) through Spine Workspace connectors and Spine Network MCP.",
+  "author": {
+    "name": "Spine Workspace",
+    "url": "https://spineworkspace.com"
+  },
+  "homepage": "https://spineworkspace.com",
+  "repository": "https://github.com/NirmalPrinceJ/spine-marketplace",
+  "keywords": [
+    "spine",
+    "google-meet",
+    "communication",
+    "sales",
+    "marketing",
+    "customer success",
+    "support"
+  ]
+}

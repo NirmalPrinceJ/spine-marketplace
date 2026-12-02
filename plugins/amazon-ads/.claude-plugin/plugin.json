@@ -1,0 +1,18 @@
+{
+  "name": "spine-amazon-ads",
+  "displayName": "Spine · Amazon Ads",
+  "version": "0.1.0",
+  "description": "Amazon Ads (Advertising) Spine Workspace listing. The connection route is not available yet.",
+  "author": {
+    "name": "Spine Workspace",
+    "url": "https://spineworkspace.com"
+  },
+  "homepage": "https://spineworkspace.com",
+  "repository": "https://github.com/NirmalPrinceJ/spine-marketplace",
+  "keywords": [
+    "spine",
+    "amazon-ads",
+    "advertising",
+    "marketing"
+  ]
+}

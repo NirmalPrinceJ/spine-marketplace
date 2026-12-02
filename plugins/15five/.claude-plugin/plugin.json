@@ -1,0 +1,18 @@
+{
+  "name": "spine-15five",
+  "displayName": "Spine · 15Five",
+  "version": "0.1.0",
+  "description": "15Five (People and recruiting) Spine Workspace listing. The connection route is not available yet.",
+  "author": {
+    "name": "Spine Workspace",
+    "url": "https://spineworkspace.com"
+  },
+  "homepage": "https://spineworkspace.com",
+  "repository": "https://github.com/NirmalPrinceJ/spine-marketplace",
+  "keywords": [
+    "spine",
+    "15five",
+    "people and recruiting",
+    "hr"
+  ]
+}

@@ -36,7 +36,7 @@ jobs:
           git config user.name "spine-marketplace-bot"
           git config user.email "bot@spineworkspace.com"
           git checkout -B "$BRANCH"
-          git add marketplace distribution
+          git add marketplace distribution plugins .claude-plugin
           git commit -m "chore(catalog): sync live Gateway marketplace catalog and SHA-256 provenance"
           git push --force origin "$BRANCH"
           gh pr create \
