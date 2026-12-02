@@ -1,0 +1,19 @@
+{
+  "name": "spine-dropbox-sign",
+  "displayName": "Spine · Dropbox Sign",
+  "version": "0.1.0",
+  "description": "Work with Dropbox Sign (Proposals and e-signature) through Spine Workspace connectors and Spine Network MCP.",
+  "author": {
+    "name": "Spine Workspace",
+    "url": "https://spineworkspace.com"
+  },
+  "homepage": "https://spineworkspace.com",
+  "repository": "https://github.com/NirmalPrinceJ/spine-marketplace",
+  "keywords": [
+    "spine",
+    "dropbox-sign",
+    "proposals and e-signature",
+    "sales",
+    "legal"
+  ]
+}

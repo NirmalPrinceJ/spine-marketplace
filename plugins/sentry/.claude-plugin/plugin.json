@@ -1,0 +1,19 @@
+{
+  "name": "spine-sentry",
+  "displayName": "Spine · Sentry",
+  "version": "0.1.0",
+  "description": "Work with Sentry (Engineering and delivery) through Spine Workspace connectors and Spine Network MCP.",
+  "author": {
+    "name": "Spine Workspace",
+    "url": "https://spineworkspace.com"
+  },
+  "homepage": "https://spineworkspace.com",
+  "repository": "https://github.com/NirmalPrinceJ/spine-marketplace",
+  "keywords": [
+    "spine",
+    "sentry",
+    "engineering and delivery",
+    "engineering",
+    "product"
+  ]
+}

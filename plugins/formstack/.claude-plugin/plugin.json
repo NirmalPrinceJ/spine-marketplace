@@ -1,0 +1,19 @@
+{
+  "name": "spine-formstack",
+  "displayName": "Spine · Formstack",
+  "version": "0.1.0",
+  "description": "Formstack (Forms and surveys) Spine Workspace listing. The connection route is not available yet.",
+  "author": {
+    "name": "Spine Workspace",
+    "url": "https://spineworkspace.com"
+  },
+  "homepage": "https://spineworkspace.com",
+  "repository": "https://github.com/NirmalPrinceJ/spine-marketplace",
+  "keywords": [
+    "spine",
+    "formstack",
+    "forms and surveys",
+    "marketing",
+    "customer success"
+  ]
+}

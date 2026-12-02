@@ -1,0 +1,21 @@
+{
+  "name": "spine-ringcentral",
+  "displayName": "Spine · RingCentral",
+  "version": "0.1.0",
+  "description": "RingCentral (Communication) Spine Workspace listing. The connection route is not available yet.",
+  "author": {
+    "name": "Spine Workspace",
+    "url": "https://spineworkspace.com"
+  },
+  "homepage": "https://spineworkspace.com",
+  "repository": "https://github.com/NirmalPrinceJ/spine-marketplace",
+  "keywords": [
+    "spine",
+    "ringcentral",
+    "communication",
+    "sales",
+    "marketing",
+    "customer success",
+    "support"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "name": "spine-gmail",
+  "displayName": "Spine · Gmail",
+  "version": "0.1.0",
+  "description": "Work with Gmail (Communication) through Spine Workspace connectors and Spine Network MCP.",
+  "author": {
+    "name": "Spine Workspace",
+    "url": "https://spineworkspace.com"
+  },
+  "homepage": "https://spineworkspace.com",
+  "repository": "https://github.com/NirmalPrinceJ/spine-marketplace",
+  "keywords": [
+    "spine",
+    "gmail",
+    "communication",
+    "sales",
+    "marketing",
+    "customer success",
+    "support"
+  ]
+}

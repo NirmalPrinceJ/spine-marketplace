@@ -1,0 +1,18 @@
+{
+  "name": "spine-paypal",
+  "displayName": "Spine · PayPal",
+  "version": "0.1.0",
+  "description": "PayPal (Finance and billing) Spine Workspace listing. The connection route is not available yet.",
+  "author": {
+    "name": "Spine Workspace",
+    "url": "https://spineworkspace.com"
+  },
+  "homepage": "https://spineworkspace.com",
+  "repository": "https://github.com/NirmalPrinceJ/spine-marketplace",
+  "keywords": [
+    "spine",
+    "paypal",
+    "finance and billing",
+    "finance"
+  ]
+}

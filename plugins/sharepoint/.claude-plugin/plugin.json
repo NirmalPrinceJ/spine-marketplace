@@ -1,0 +1,19 @@
+{
+  "name": "spine-sharepoint",
+  "displayName": "Spine · SharePoint",
+  "version": "0.1.0",
+  "description": "Work with SharePoint (Files and knowledge) through Spine Workspace connectors and Spine Network MCP.",
+  "author": {
+    "name": "Spine Workspace",
+    "url": "https://spineworkspace.com"
+  },
+  "homepage": "https://spineworkspace.com",
+  "repository": "https://github.com/NirmalPrinceJ/spine-marketplace",
+  "keywords": [
+    "spine",
+    "sharepoint",
+    "files and knowledge",
+    "service operations",
+    "product"
+  ]
+}

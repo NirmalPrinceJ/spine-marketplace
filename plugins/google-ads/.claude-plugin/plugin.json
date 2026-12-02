@@ -1,0 +1,18 @@
+{
+  "name": "spine-google-ads",
+  "displayName": "Spine · Google Ads",
+  "version": "0.1.0",
+  "description": "Work with Google Ads (Advertising) through Spine Workspace connectors and Spine Network MCP.",
+  "author": {
+    "name": "Spine Workspace",
+    "url": "https://spineworkspace.com"
+  },
+  "homepage": "https://spineworkspace.com",
+  "repository": "https://github.com/NirmalPrinceJ/spine-marketplace",
+  "keywords": [
+    "spine",
+    "google-ads",
+    "advertising",
+    "marketing"
+  ]
+}
