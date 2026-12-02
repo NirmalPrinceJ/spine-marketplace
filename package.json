@@ -12,6 +12,7 @@
     "test": "node --test && npm run check",
     "sync:gateway": "node scripts/sync-gateway.mjs",
     "sync:mcp": "node scripts/sync-mcp.mjs",
+    "sync:registry": "node scripts/sync-registry.mjs",
     "probe:live": "node scripts/probe-live.mjs",
     "probe:live:check": "node scripts/probe-live.mjs --check",
     "token:mcp": "node scripts/get-mcp-token.mjs",

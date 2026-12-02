@@ -12,17 +12,21 @@
   "profiles": "marketplace/profiles/index.json",
   "liveStatus": "marketplace/live-status.json",
   "claudeMarketplace": ".claude-plugin/marketplace.json",
+  "registries": [
+    "marketplace/registries/official-mcp/index.json"
+  ],
+  "registrySchema": "marketplace/schemas/registry-server.schema.json",
   "compatibility": {
     "runtimeContract": "2026-11-28.platform-runtime.v1",
     "gatewayContract": "spine-marketplace.v1"
   },
   "provenance": {
     "algorithm": "sha256",
-    "catalogChecksum": "sha256:8f8a0f7b5df3aba664b6b790e5e0da913e6af520e31d5b1d95813490b2428813",
+    "catalogChecksum": "sha256:dba7706d0ec3fb47e59559caad43b1dd9a58a5cc0818b4d3faaacf17137d2fbe",
     "gatewaySource": "https://gateway.spineworkspace.com/api/v1/connectors/catalog",
     "mcpRevision": "f9cd42b622a6b75c3e6a73a72c94dbff0c18e7ce",
     "artifacts": {
-      "external": "sha256:144b53c4021f78dace9c44c79d607e5d194360d4bd574cb09c31a267e2a9a3e9",
+      "external": "sha256:a0805a4e5c099a70299e65e59b3d0d33e78ea0e2a323f91f4dfafd3a359e6628",
       "internal": "sha256:c684fb29eeea5a0566804e85d0e945540f6c2912d4e6d2f85dcec62cd2695dbe",
       "distribution": "sha256:8ffc55f919849af5724a492435c482251ec0e202a0fe3e45cd696ea282176aea",
       "domainPacks": "sha256:4e2cada384da1f3f43b1f79b02159dd6b60170d8470154aab201a7cfdccb6a49",
@@ -34,7 +38,9 @@
       "liveStatus": "sha256:306c5a1060333f6aad4f49b0775a985193754818865051bb28294169b6d903d5",
       "aiProviders": "sha256:aec66abc57c11de0b91c4bd6f1969639a29bcfab015ce2f7575e2facada81c5a",
       "aiModels": "sha256:66b639487bd13a5182fa8a77d43b907ccb68f15ec07f0324d00b8e29be600b64",
-      "schema": "sha256:42e50fd22aa8fa761b0a071fb6251feaffa7a7ba93efa1d67905933ad1dc3099"
+      "schema": "sha256:42e50fd22aa8fa761b0a071fb6251feaffa7a7ba93efa1d67905933ad1dc3099",
+      "registrySchema": "sha256:55c552b892f61779f22086e2e40be5dba1314c1ae33210d994eaaa80a567bad2",
+      "registry.official-mcp": "sha256:9e0bb3ed535d6310ede0119372553e12b07b7687c4fa54fa2fb5b3f0b1471c38"
     }
   },
   "gateway": {
@@ -58,6 +64,7 @@
     "domainSkills": 60,
     "domainWorkflows": 47,
     "claudePlugins": 381,
+    "registryServers": 52761,
     "profiles": {
       "development": 1083,
       "customer_zero": 1082,

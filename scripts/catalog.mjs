@@ -7,6 +7,7 @@ import { buildAppShelves } from "./app-shelves.mjs";
 import { buildModels, buildProviders, modelShelf, providerShelf } from "./ai-catalog.mjs";
 import { buildClaudeMarketplace, claudeMarketplacePath } from "./claude-marketplace.mjs";
 import { buildDistribution } from "./distribution.mjs";
+import { verifyRegistries } from "./registries.mjs";
 import { buildDomainPacks, domainPackPath } from "./domain-packs.mjs";
 import { buildLiveStatus, liveStatusPath } from "./live-status.mjs";
 import { buildProfiles, profileIndexPath, profileOrder, profilePath } from "./profiles.mjs";
@@ -171,10 +172,17 @@ for (const entry of internal.flatMap((group) => group.packages)) {
 }
 files.set(domainPackPath, json(domainPacks.index));
 
+const registrySchemaPath = "marketplace/schemas/registry-server.schema.json";
+const registries = verifyRegistries(root, new Ajv({ allErrors: true }).compile(load("schemas/registry-server.schema.json")));
+const registryServers = registries.reduce((total, entry) => total + entry.servers, 0);
 files.set("marketplace/external/marketplace.json", json({
   marketplace: "external", published: true, publishedAt, connected: false,
   note: "Discovery catalog. One Auth and the Platform connection registry manage account state.",
   shelves: externalShelves,
+  registries: registries.map(({ id, name, index, servers, fetchedAt, trust }) => ({
+    id, name, index, servers, fetchedAt, trust,
+    note: "Federated registry listings for discovery. They are not Gateway connectors and are not trusted or executable until the Platform activates them for an organization.",
+  })),
 }));
 files.set("marketplace/internal/marketplace.json", json({
   marketplace: "internal", published: true, publishedAt, connected: false,
@@ -210,6 +218,8 @@ const artifactChecksums = {
   aiProviders: sha256(aiProviderSource),
   aiModels: sha256(aiModelSource),
   schema: sha256(schemaContent),
+  registrySchema: sha256(readFileSync(join(root, registrySchemaPath), "utf8")),
+  ...Object.fromEntries(registries.map(({ id, checksum }) => [`registry.${id}`, checksum])),
 };
 const catalogChecksum = sha256(
   Object.entries(artifactChecksums)
@@ -229,6 +239,8 @@ files.set("marketplace/catalog.json", json({
   profiles: profileIndexPath,
   liveStatus: liveStatusPath,
   claudeMarketplace: claudeMarketplacePath,
+  registries: registries.map(({ index }) => index),
+  registrySchema: registrySchemaPath,
   compatibility: {
     runtimeContract: "2026-11-28.platform-runtime.v1",
     gatewayContract: gateway.version,
@@ -249,6 +261,7 @@ files.set("marketplace/catalog.json", json({
     domainSkills: domainPacks.skills.length,
     domainWorkflows: domainPacks.workflows.length,
     claudePlugins: claudeMarketplace.plugins.length,
+    registryServers,
     profiles: consumption.counts,
     liveStatus: {
       live: liveness.counts.live,
@@ -281,7 +294,7 @@ for (const dir of ["marketplace/external", "marketplace/internal", "marketplace/
   }
 }
 assert.equal(stale.length, 0, `Missing, stale or unexpected catalog files:\n${stale.join("\n")}`);
-console.log(`${mode === "--check" ? "Verified" : "Generated"} ${externalCount} external listings, ${internalPackages.length} internal listings, ${distribution.length} distribution packages and ${claudeMarketplace.plugins.length} Claude plugins.`);
+console.log(`${mode === "--check" ? "Verified" : "Generated"} ${externalCount} external listings, ${internalPackages.length} internal listings, ${distribution.length} distribution packages, ${claudeMarketplace.plugins.length} Claude plugins and ${registryServers} federated registry servers.`);
 
 function gatewayGroup(id, name, file, kind, rows, note) {
   return {

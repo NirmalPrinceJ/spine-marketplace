@@ -1,0 +1,116 @@
+{
+  "registry": "official-mcp",
+  "name": "Official MCP Registry",
+  "source": {
+    "site": "https://registry.modelcontextprotocol.io",
+    "api": "https://registry.modelcontextprotocol.io/v0.1/servers",
+    "apiVersion": "v0.1",
+    "terms": "https://github.com/modelcontextprotocol/registry/blob/main/docs/modelcontextprotocol-io/registry-aggregators.mdx"
+  },
+  "fetchedAt": "2026-12-02T09:30:38.850Z",
+  "lifecycle": {
+    "stage": "cataloged",
+    "trust": "unverified",
+    "note": "Listed for discovery only. A cataloged server is not trusted or executable in Spine until it is compatibility-verified, selected by an organization, registered in its tenant MCP Pool, authorized and activated in the Platform."
+  },
+  "policy": {
+    "status": "active",
+    "requireSourceOrWebsite": true,
+    "requireRemoteOrPackage": true,
+    "maxServersPerPublisher": 10
+  },
+  "counts": {
+    "fetched": 80039,
+    "admitted": 52761,
+    "rejected": {
+      "invalid": 0,
+      "duplicate": 0,
+      "inactive": 1197,
+      "noSource": 3327,
+      "notInstallable": 674,
+      "bulkPublisher": 22080
+    }
+  },
+  "shards": [
+    {
+      "file": "servers-0.json",
+      "servers": 3318,
+      "sha256": "sha256:3dc33b5d65123c857df9ad27af87bcc01a6a34fd10d92714553241b34a54182a"
+    },
+    {
+      "file": "servers-1.json",
+      "servers": 3268,
+      "sha256": "sha256:22061ca1d65d65d6c50083cf755229c5ef5c29f6e52bf315288b623db5570a04"
+    },
+    {
+      "file": "servers-2.json",
+      "servers": 3281,
+      "sha256": "sha256:ce559b51fe3e1644965e81a9bd92f035a66b3a6544c4b3061a9cefa36655c0e9"
+    },
+    {
+      "file": "servers-3.json",
+      "servers": 3266,
+      "sha256": "sha256:1947759325e7c07da345748de80fdfee0d3e1468be75505802d27ab1ec1ab765"
+    },
+    {
+      "file": "servers-4.json",
+      "servers": 3344,
+      "sha256": "sha256:1ba0263eb7ba7634dbb1b030d78d19207ed12107cf225749d23b107f929e3bc3"
+    },
+    {
+      "file": "servers-5.json",
+      "servers": 3263,
+      "sha256": "sha256:7ad4d22c54263545275e31014317fa455bef0e344e8c0ace688da32f8af982bf"
+    },
+    {
+      "file": "servers-6.json",
+      "servers": 3285,
+      "sha256": "sha256:300126d9f69ed5e70830cddf93cd7de10f57044a673cc27f17c7627aaf48af0e"
+    },
+    {
+      "file": "servers-7.json",
+      "servers": 3281,
+      "sha256": "sha256:4c94b4d473736eea507d8e568fd33f5b1e6d8580e507474b5a8c8dca3f725ca3"
+    },
+    {
+      "file": "servers-8.json",
+      "servers": 3371,
+      "sha256": "sha256:420dc0802abc810d1d60481c63aed5428f8dea61367cbabe51fd01ebe065de82"
+    },
+    {
+      "file": "servers-9.json",
+      "servers": 3248,
+      "sha256": "sha256:3e0ec1fb024efd2a3df670f17bb4557368f15fe385b9c55d7947daa78d596d53"
+    },
+    {
+      "file": "servers-a.json",
+      "servers": 3335,
+      "sha256": "sha256:249203b282d4f2f5c9bc0922e9786f894b53c41acdfcefca7bec8743a30f507f"
+    },
+    {
+      "file": "servers-b.json",
+      "servers": 3260,
+      "sha256": "sha256:d60a058359582357b607bcc4706135440159399bc034de7e188b4d3469a893bf"
+    },
+    {
+      "file": "servers-c.json",
+      "servers": 3336,
+      "sha256": "sha256:ad0b610f40b44e3f1399a3b6726c29c566f99ec51fa43b4c5da5f4546e547fc7"
+    },
+    {
+      "file": "servers-d.json",
+      "servers": 3269,
+      "sha256": "sha256:1f1ea20e704e9d7ff121723ead096f222080fd242305a4de44b34789b59dcf46"
+    },
+    {
+      "file": "servers-e.json",
+      "servers": 3371,
+      "sha256": "sha256:493551e0d7a28cffd6ac8ab29ff61c5131b6d216b6591b71b741734f9e70dbf7"
+    },
+    {
+      "file": "servers-f.json",
+      "servers": 3265,
+      "sha256": "sha256:1831257b5f4ef8134b299bc5ff77d93e78e99d4dfaac0be0985fa42d1a414e53"
+    }
+  ]
+}

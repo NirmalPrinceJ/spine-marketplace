@@ -47643,5 +47643,16 @@
         }
       ]
     }
+  ],
+  "registries": [
+    {
+      "id": "official-mcp",
+      "name": "Official MCP Registry",
+      "index": "marketplace/registries/official-mcp/index.json",
+      "servers": 52761,
+      "fetchedAt": "2026-12-02T09:30:38.850Z",
+      "trust": "unverified",
+      "note": "Federated registry listings for discovery. They are not Gateway connectors and are not trusted or executable until the Platform activates them for an organization."
+    }
   ]
 }
