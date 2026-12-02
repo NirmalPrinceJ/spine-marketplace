@@ -119,7 +119,9 @@ This plugin depends on the \`${networkPluginName}\` plugin, which provides the S
 3. To change anything in ${connector.name}, call ${use("get_available_actions")}, then ${use("prepare_action")}, and leave the decision to the user through ${use("approve_action")}. Never approve on the user's behalf.
 4. Record outcomes and evidence with ${use("store_in_spine", "get_evidence")} so the Work can be resumed.
 
-If a tool reports that ${connector.name} is not connected, tell the user to connect it in Spine Workspace (Connections, signed in through One Auth). Connection state, permissions and approvals belong to the Platform; this catalog entry does not mean the workspace has ${connector.name} connected.
+${connector.availability === "available"
+    ? `If a tool reports that ${connector.name} is not connected, tell the user to connect it in Spine Workspace (Connections, signed in through One Auth).`
+    : `${connector.name} cannot be connected yet because the Platform has no connection route for it. If a tool reports that it is not connected, tell the user it is listed but not available yet, and do not send them to Connections to set it up.`} Connection state, permissions and approvals belong to the Platform; this catalog entry does not mean the workspace has ${connector.name} connected.
 `;
 }
 

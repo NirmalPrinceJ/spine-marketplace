@@ -28,4 +28,4 @@ This plugin depends on the `spine-network` plugin, which provides the Spine Netw
 3. To change anything in Storyblok, call `get_available_actions`, then `prepare_action`, and leave the decision to the user through `approve_action`. Never approve on the user's behalf.
 4. Record outcomes and evidence with `store_in_spine`, `get_evidence` so the Work can be resumed.
 
-If a tool reports that Storyblok is not connected, tell the user to connect it in Spine Workspace (Connections, signed in through One Auth). Connection state, permissions and approvals belong to the Platform; this catalog entry does not mean the workspace has Storyblok connected.
+Storyblok cannot be connected yet because the Platform has no connection route for it. If a tool reports that it is not connected, tell the user it is listed but not available yet, and do not send them to Connections to set it up. Connection state, permissions and approvals belong to the Platform; this catalog entry does not mean the workspace has Storyblok connected.

@@ -135,5 +135,6 @@ test("Claude marketplace lists every connector as a plugin that depends on Spine
     assert(!existsSync(join(root, `plugins/${id}/.mcp.json`)), `${id} must reuse the shared MCP server`);
     const skill = readFileSync(join(root, `plugins/${id}/skills/${id}/SKILL.md`), "utf8");
     assert.match(skill, new RegExp(`^---\\nname: ${id}\\ndescription: "`, "u"));
+    assert.equal(skill.includes("connect it in Spine Workspace"), plugin.metadata.availability === "available", id);
   }
 });
