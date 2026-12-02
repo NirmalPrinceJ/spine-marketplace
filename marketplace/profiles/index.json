@@ -3,14 +3,14 @@
   "version": "spine-marketplace-profiles.v1",
   "published": true,
   "delivery": "catalog-projection",
-  "note": "Discovery availability by consumption profile. A profile decides which catalog listings an audience can discover. It never grants installation, authorization, activation or execution; One Auth and Platform own those decisions.",
+  "note": "Discovery availability by consumption profile, using the canonical runtime profile identifiers development, customer_zero and external. A profile decides which catalog listings an audience can discover. It never grants installation, authorization, activation or execution; One Auth and Platform own those decisions.",
   "source": [
     "marketplace/internal/marketplace.json",
     "marketplace/external/marketplace.json"
   ],
   "profiles": [
     {
-      "id": "developer",
+      "id": "development",
       "name": "Developer",
       "audience": "Builds, maintains, deploys and operates the Spine ecosystem.",
       "environment": "dev",
@@ -81,7 +81,7 @@
       }
     },
     {
-      "id": "customer-zero",
+      "id": "customer_zero",
       "name": "Customer Zero",
       "audience": "Spine InnovTech operating its own business on Spine Workspace to validate the customer experience.",
       "environment": "production",
@@ -151,7 +151,7 @@
       }
     },
     {
-      "id": "external-customer",
+      "id": "external",
       "name": "External Customer",
       "audience": "An independently onboarded organization consuming published Platform capabilities and its own integrations.",
       "environment": "production",
@@ -221,8 +221,8 @@
     }
   ],
   "counts": {
-    "developer": 598,
-    "customer-zero": 597,
-    "external-customer": 597
+    "development": 598,
+    "customer_zero": 597,
+    "external": 597
   }
 }

@@ -18,7 +18,7 @@
       "published": true,
       "connected": false,
       "profiles": [
-        "developer"
+        "development"
       ]
     },
     {
@@ -41,9 +41,9 @@
       "published": true,
       "connected": false,
       "profiles": [
-        "developer",
-        "customer-zero",
-        "external-customer"
+        "development",
+        "customer_zero",
+        "external"
       ]
     }
   ]

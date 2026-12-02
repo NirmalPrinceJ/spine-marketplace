@@ -17,19 +17,19 @@
   },
   "provenance": {
     "algorithm": "sha256",
-    "catalogChecksum": "sha256:4278e4124c346d440fb3c5aa8dfe7e4b3983b64f4edd9a04f666c19cd87e7152",
+    "catalogChecksum": "sha256:b0a968e8dbbc432ab797d1308aa3424e39b328c73a5c78b25ec850f28ead5bc5",
     "gatewaySource": "https://gateway.spineworkspace.com/api/v1/connectors/catalog",
     "mcpRevision": "f9cd42b622a6b75c3e6a73a72c94dbff0c18e7ce",
     "artifacts": {
-      "external": "sha256:3ce08984fafc9c962520568ead113818413d7ca121ab3575e62378f5e90fa981",
-      "internal": "sha256:2d5c869d81a2d6c562a0d6ae1b2e220cbde4b0a0b07a037b33a51a27eb7a9e9a",
+      "external": "sha256:279143ded094a25d883c3917d255794cf32660f624f5cdd72ee0b9e047790817",
+      "internal": "sha256:f88cbee7c19dbcf2a9147e07f8a577c312ae8c64080351caa5e1bc00066b7440",
       "distribution": "sha256:8ffc55f919849af5724a492435c482251ec0e202a0fe3e45cd696ea282176aea",
       "domainPacks": "sha256:4e2cada384da1f3f43b1f79b02159dd6b60170d8470154aab201a7cfdccb6a49",
       "claudeMarketplace": "sha256:36121526a780af9e6e11a7051672f23789f0361e3c001db9dc4d9c15a2c13b33",
-      "profilesIndex": "sha256:62f064752f0d4f3ee6224fd56e5015543ed54b6ef7223a8c114d2636b1c51cb0",
-      "profilesDeveloper": "sha256:f5778f123cc20154545b63431a998f8bda0fa04cee3f69ab42b6fb3ad5e983b5",
-      "profilesCustomerZero": "sha256:be6c8ba99c08bec40329f34b40f2604a085542ae0947e96f7a8c154de35a2f9e",
-      "profilesExternalCustomer": "sha256:24ed31606466cd905d0ec2d1a6578feb5414b7f3de01596da5a28136a68c8282",
+      "profilesIndex": "sha256:01f4df7d25877abef51d34be87158efefd7f666076ad91c59e75a59e5ebd95fe",
+      "profilesDevelopment": "sha256:d5f677448e999c8f83a4b0a578520ad92e3c731411b0a933eefd3c23d1cf6fdc",
+      "profilesCustomerZero": "sha256:6ddbc0c2a3bf29b93cfce0b35d6b456a987995b780256538375c49ec19600624",
+      "profilesExternal": "sha256:4738de852f6c43658820b5f565eafe94c6a9aea3011dcdc5eb25f287c69a86e6",
       "schema": "sha256:39cdc8fd898bddae3b3d822bd5d4ce691d3ceee87b6d769c05cb478995680da2"
     }
   },
@@ -55,9 +55,9 @@
     "domainWorkflows": 47,
     "claudePlugins": 381,
     "profiles": {
-      "developer": 598,
-      "customer-zero": 597,
-      "external-customer": 597
+      "development": 598,
+      "customer_zero": 597,
+      "external": 597
     }
   },
   "note": "Public discovery and distribution. Installation, connection, and authorization live in Platform."

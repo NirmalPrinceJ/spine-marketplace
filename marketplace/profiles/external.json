@@ -1,5 +1,5 @@
 {
-  "profile": "external-customer",
+  "profile": "external",
   "name": "External Customer",
   "published": true,
   "delivery": "catalog-projection",

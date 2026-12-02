@@ -22,9 +22,9 @@
       "published": true,
       "connected": false,
       "profiles": [
-        "developer",
-        "customer-zero",
-        "external-customer"
+        "development",
+        "customer_zero",
+        "external"
       ]
     },
     {
@@ -45,9 +45,9 @@
       "published": true,
       "connected": false,
       "profiles": [
-        "developer",
-        "customer-zero",
-        "external-customer"
+        "development",
+        "customer_zero",
+        "external"
       ]
     },
     {
@@ -68,9 +68,9 @@
       "published": true,
       "connected": false,
       "profiles": [
-        "developer",
-        "customer-zero",
-        "external-customer"
+        "development",
+        "customer_zero",
+        "external"
       ]
     },
     {
@@ -91,9 +91,9 @@
       "published": true,
       "connected": false,
       "profiles": [
-        "developer",
-        "customer-zero",
-        "external-customer"
+        "development",
+        "customer_zero",
+        "external"
       ]
     },
     {
@@ -113,9 +113,9 @@
       "published": true,
       "connected": false,
       "profiles": [
-        "developer",
-        "customer-zero",
-        "external-customer"
+        "development",
+        "customer_zero",
+        "external"
       ]
     },
     {
@@ -136,9 +136,9 @@
       "published": true,
       "connected": false,
       "profiles": [
-        "developer",
-        "customer-zero",
-        "external-customer"
+        "development",
+        "customer_zero",
+        "external"
       ]
     }
   ]

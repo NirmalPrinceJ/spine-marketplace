@@ -1,5 +1,5 @@
 {
-  "profile": "customer-zero",
+  "profile": "customer_zero",
   "name": "Customer Zero",
   "published": true,
   "delivery": "catalog-projection",

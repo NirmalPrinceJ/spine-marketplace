@@ -172,9 +172,9 @@ const artifactChecksums = {
   domainPacks: sha256(files.get(domainPackPath)),
   claudeMarketplace: sha256(files.get(claudeMarketplacePath)),
   profilesIndex: sha256(files.get(profileIndexPath)),
-  profilesDeveloper: sha256(files.get(profilePath("developer"))),
-  profilesCustomerZero: sha256(files.get(profilePath("customer-zero"))),
-  profilesExternalCustomer: sha256(files.get(profilePath("external-customer"))),
+  profilesDevelopment: sha256(files.get(profilePath("development"))),
+  profilesCustomerZero: sha256(files.get(profilePath("customer_zero"))),
+  profilesExternal: sha256(files.get(profilePath("external"))),
   schema: sha256(schemaContent),
 };
 const catalogChecksum = sha256(

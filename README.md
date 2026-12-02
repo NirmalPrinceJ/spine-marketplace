@@ -26,10 +26,12 @@ The Platform Gateway supplies the public app, AI host, third-party MCP, accelera
 
 Three audiences consume the same catalog: **Developer** (builds and operates Spine), **Customer Zero** (Spine InnovTech running its own business on Spine Workspace) and **External Customer** (an independently onboarded organization). A profile is consumption scope — not access control, and not the Personal/Team/Organization scopes.
 
-- [Profile index](marketplace/profiles/index.json) declares each profile's environment, credential scope, release channels and listing counts.
-- Every listing carries `profiles`; projections land in [developer](marketplace/profiles/developer.json), [customer-zero](marketplace/profiles/customer-zero.json) and [external-customer](marketplace/profiles/external-customer.json) as sorted catalog IDs.
-- A published listing is discoverable by every profile by default. Narrow one only in [the profile source](marketplace/sources/profiles.json), where each override must record a reason; `npm test` fails on an unknown package, a missing reason, or a customer-facing listing that omits Developer.
-- Developer is always a superset of the other two, so nothing customer-facing can exist without the team that builds it.
+- [Profile index](marketplace/profiles/index.json) declares each profile's environment, credential scope, release channels and listing counts, using the canonical runtime profile ids `development`, `customer_zero` and `external`.
+- Every listing carries `profiles`; projections land in [development](marketplace/profiles/development.json), [customer_zero](marketplace/profiles/customer_zero.json) and [external](marketplace/profiles/external.json) as sorted catalog IDs.
+- A published listing is discoverable by every profile by default. Narrow one only in [the profile source](marketplace/sources/profiles.json), where each override must record a reason; `npm test` fails on an unknown package, a missing reason, or a customer-facing listing that omits `development`.
+- `development` is always a superset of the other two, so nothing customer-facing can exist without the team that builds it.
+
+The ids follow the Platform runtime profile contract, not a marketplace-local naming scheme. Entry channel and deployment surface are separate axes and are deliberately not encoded as catalog membership; the profile source records both omissions.
 
 Profiles decide what is discoverable. One Auth and Platform still decide installation, authorization, activation, effective capability and execution; a projection is not an entitlement.
 

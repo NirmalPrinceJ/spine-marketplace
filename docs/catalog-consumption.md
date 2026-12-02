@@ -7,25 +7,27 @@ import { createCatalogConsumer } from "./lib/catalog-consumer.mjs";
 // Load these JSON documents from the same pinned marketplace commit:
 // external/marketplace.json, internal/marketplace.json,
 // internal/domain-packs.json, internal/skills.json, internal/workflows.json,
-// profiles/developer.json, profiles/customer-zero.json, profiles/external-customer.json
+// profiles/development.json, profiles/customer_zero.json, profiles/external.json
 const catalog = createCatalogConsumer({ external, internal, domainPacks, skills, workflows, profiles });
 const connectors = catalog.search({ market: "external", kind: "connector", availableOnly: true });
 const work = catalog.domain("customer-success", { surfaceSlug: "technical-account-success" });
 const packageDetail = catalog.resolve("wb-customer-success");
-const customerView = catalog.profile("external-customer", { market: "internal", kind: "mcp" });
-const discoverable = catalog.search({ kind: "connector", profile: "customer-zero" });
+const customerView = catalog.profile("external", { market: "internal", kind: "mcp" });
+const discoverable = catalog.search({ kind: "connector", profile: "customer_zero" });
 ```
 
-`profiles` is the array of projection documents from `profiles/`: `developer.json`, `customer-zero.json`, `external-customer.json`. Paths above are relative to marketplace/. The module does not fetch or authenticate. Pin all inputs to one revision; the catalog manifest includes checksums for its principal artifacts, not a signature. Do not mix snapshots.
+`profiles` is the array of projection documents from `profiles/`: `development.json`, `customer_zero.json`, `external.json`. Paths above are relative to marketplace/. The module does not fetch or authenticate. Pin all inputs to one revision; the catalog manifest includes checksums for its principal artifacts, not a signature. Do not mix snapshots.
 
 ## Consumption profiles
 
 Each projection lists the sorted catalog IDs an audience can discover, plus its counts. `profile(id, filter)` resolves those IDs to full rows and returns `null` for an unknown profile; `search({ profile })` filters any existing query. Pass the projection documents, not the index: the index carries declarations and counts, the per-profile documents carry the membership.
 
 ```js
-const developer = catalog.profile("developer");        // 598 listings, includes Platform infrastructure
-const customer = catalog.profile("external-customer"); // 597 listings, infrastructure excluded
+const developer = catalog.profile("development");  // 598 listings, includes Platform infrastructure
+const customer = catalog.profile("external");      // 597 listings, infrastructure excluded
 ```
+
+The ids `development`, `customer_zero` and `external` come from the Platform runtime profile contract. Entry channel and deployment surface are separate axes and are not catalog membership, so do not encode them as profile ids here.
 
 A projection is discovery scope only. It does not grant installation, authorization, activation or execution, and it is not the Personal/Team/Organization scope. Enforce the audience server-side from the signed-in identity; never accept a client-supplied profile as proof of entitlement.
 

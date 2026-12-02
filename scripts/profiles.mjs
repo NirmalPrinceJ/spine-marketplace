@@ -2,7 +2,7 @@ import assert from "node:assert/strict";
 
 // Consumption profiles are discovery scope, not authorization. Order is the
 // reportable order: broadest audience last.
-export const profileOrder = ["developer", "customer-zero", "external-customer"];
+export const profileOrder = ["development", "customer_zero", "external"];
 export const profileIndexPath = "marketplace/profiles/index.json";
 export const profilePath = (id) => `marketplace/profiles/${id}.json`;
 const rank = (id) => profileOrder.indexOf(id);
@@ -16,7 +16,7 @@ export function buildProfiles({ definitions, packages }) {
   assert.equal(definitions.version, "spine-marketplace-profiles.v1", "Unrecognized consumption profile contract");
   const declared = definitions.profiles.map((profile) => profile.id);
   assert.deepEqual([...declared].sort(), [...profileOrder].sort(),
-    "Consumption profiles must declare developer, customer-zero and external-customer");
+    "Consumption profiles must declare development, customer_zero and external");
   const defaults = definitions.defaults?.profiles;
   const overrides = definitions.overrides ?? {};
   assert(Array.isArray(defaults) && defaults.length > 0, "Consumption profiles need a non-empty default");
@@ -38,8 +38,8 @@ export function buildProfiles({ definitions, packages }) {
     profiles.sort((a, b) => rank(a) - rank(b));
     assert.equal(pkg.market === "internal" || pkg.market === "external", true, `Unknown market on ${pkg.id}`);
     // A listing visible to customers is visible to the team that builds it.
-    if (profiles.includes("customer-zero") || profiles.includes("external-customer")) {
-      assert(profiles.includes("developer"), `Developer must superset every other profile: ${pkg.id}`);
+    if (profiles.includes("customer_zero") || profiles.includes("external")) {
+      assert(profiles.includes("development"), `Developer must superset every other profile: ${pkg.id}`);
     }
     assign.set(pkg.id, profiles);
   }
