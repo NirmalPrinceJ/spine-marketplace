@@ -64,3 +64,14 @@ npm test
 - `sync:mcp` reads tool names from `services/mcp-connector/server.json` at a specified Platform commit and records the revision in [the tool snapshot](marketplace/sources/public-tools.json).
 - Edit the public descriptions, shelf assignments, Workbench mappings, and discovery listings in [the editorial source](marketplace/sources/editorial.json). Give a discovery listing the ID the Gateway would use, so the Gateway entry replaces it when published. `npm test` rejects a listing whose name repeats another connector. Workbench route IDs follow [the Platform domain catalog](https://github.com/SpineInnovTech/spineworkspace-live/blob/f9cd42b622a6b75c3e6a73a72c94dbff0c18e7ce/packages/workbench-config/src/domain-catalog.ts).
 - `npm test` verifies the source projections, domain coverage, skill and workflow references, routing, host artifacts, and generated files offline. Package details use [the JSON Schema](marketplace/schemas/package.schema.json).
+
+## Automated Gateway sync
+
+[The sync workflow](.github/workflows/sync-catalog.yml) runs every six hours. When the live Gateway differs from the committed snapshot, it regenerates the catalog, runs the tests, and opens or updates a pull request from `automation/sync-gateway-catalog`.
+
+Give the workflow a GitHub App so that CI runs on that pull request without manual approval:
+
+1. Create a GitHub App with no webhook and two repository permissions: **Contents: Read and write** and **Pull requests: Read and write**. Install it on this repository only.
+2. Add a repository variable `SYNC_APP_CLIENT_ID` containing the App's client ID, and a repository secret `SYNC_APP_PRIVATE_KEY` containing a private key generated for the App.
+
+Without the App, the workflow uses `GITHUB_TOKEN`. Opening the pull request then requires **Settings > Actions > General > Allow GitHub Actions to create and approve pull requests**, and the pull request's CI waits until someone with write access selects **Approve workflows to run**.
