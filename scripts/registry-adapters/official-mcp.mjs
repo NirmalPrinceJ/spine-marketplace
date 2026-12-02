@@ -105,22 +105,22 @@ export function normalizeServer(entry) {
 
 // Normalizes every entry, counting the ones that lack required metadata instead of
 // failing the whole sync on them.
-// When a schema validator is passed, records it rejects are also counted as invalid, so
-// a sync never writes a snapshot that catalog generation would refuse.
-export function normalizeEntries(entries, validate = () => true) {
+// Normalizes every entry, counting the ones that lack required metadata instead of
+// failing the whole sync on them. Up to five reasons are kept for the sync log.
+export function normalizeEntries(entries) {
   const records = [];
+  const examples = [];
   let invalid = 0;
   for (const entry of entries) {
     try {
-      const record = normalizeServer(entry);
-      if (validate(record)) records.push(record);
-      else invalid += 1;
+      records.push(normalizeServer(entry));
     } catch (error) {
       if (!(error instanceof assert.AssertionError)) throw error;
       invalid += 1;
+      if (examples.length < 5) examples.push(error.message);
     }
   }
-  return { records, invalid };
+  return { records, invalid, examples };
 }
 
 // Looks for isSecret on every input the upstream model allows: remote and package

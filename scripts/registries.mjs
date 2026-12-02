@@ -22,10 +22,12 @@ export const sha256 = (text) => `sha256:${createHash("sha256").update(text).dige
 export const shardOf = (name) => createHash("sha256").update(name).digest("hex")[0];
 export const indexPath = (id) => `${registriesDir}/${id}/index.json`;
 
-export function buildSnapshot(adapter, records, { fetchedAt, invalid = 0 }) {
+// When a schema validator is passed, admitted records it rejects are counted as invalid,
+// so a sync never writes a snapshot that catalog generation would refuse.
+export function buildSnapshot(adapter, records, { fetchedAt, invalid = 0, validate = () => true }) {
   const admission = adapter.admit(records);
-  const { admitted } = admission;
-  const rejected = { invalid, ...admission.rejected };
+  const admitted = admission.admitted.filter((record) => validate(record));
+  const rejected = { invalid: invalid + admission.admitted.length - admitted.length, ...admission.rejected };
   const dir = `${registriesDir}/${adapter.registry.id}`;
   const files = new Map();
   const shards = shardKeys.map((key) => {

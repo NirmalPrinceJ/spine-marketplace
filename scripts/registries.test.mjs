@@ -71,13 +71,23 @@ test("counts malformed entries as invalid instead of failing the sync", () => {
     entry("no-slash-name"),
     { ...entry("com.example/bad-time"), _meta: { "io.modelcontextprotocol.registry/official": { status: "active", updatedAt: 123 } } },
     entry("com.example/null-remote", { remotes: [null, { type: "streamable-http", url: "https://ok.example.com" }] }),
-    entry("com.example/rejected-by-schema"),
     null,
   ];
-  const { records, invalid } = officialMcp.normalizeEntries(entries, (record) => record.name !== "com.example/rejected-by-schema");
+  const { records, invalid, examples } = officialMcp.normalizeEntries(entries);
   assert.deepEqual(records.map(({ name }) => name), ["com.example/good", "com.example/null-remote"]);
   assert.deepEqual(records[1].remotes, [{ type: "streamable-http", url: "https://ok.example.com" }]);
-  assert.equal(invalid, 6);
+  assert.equal(invalid, 5);
+  assert.match(examples.join("\n"), /Invalid remotes in com.example\/remotes-object/);
+
+  // Schema validation applies to admitted records only, after the admission policy, so
+  // deprecated or uninstallable servers keep their own rejection reasons.
+  const candidates = [entry("com.example/keep"), entry("com.example/schema-reject"), entry("com.example/old", {}, "deprecated")]
+    .map((item) => officialMcp.normalizeServer(item));
+  const { index } = buildSnapshot(officialMcp, candidates, {
+    fetchedAt: "2026-12-02T00:00:00Z", invalid, validate: (record) => record.name !== "com.example/schema-reject",
+  });
+  assert.equal(index.counts.admitted, 1);
+  assert.deepEqual([index.counts.rejected.invalid, index.counts.rejected.inactive], [invalid + 1, 1]);
 });
 
 test("detects secrets in nested input variables and package transport inputs", () => {
