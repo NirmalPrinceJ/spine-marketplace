@@ -25,6 +25,8 @@ export const policy = {
 
 const officialMeta = "io.modelcontextprotocol.registry/official";
 const transports = new Set(["stdio", "streamable-http", "sse"]);
+const namePattern = /^[A-Za-z0-9][A-Za-z0-9._-]*\/[A-Za-z0-9._/-]+$/u;
+const timestampPattern = /^\d{4}-\d{2}-\d{2}T/u;
 
 export async function fetchServers({ fetchImpl = fetch, pageSize = 100, log = () => {} } = {}) {
   const entries = [];
@@ -67,15 +69,17 @@ export function normalizeServer(entry) {
   const server = entry?.server;
   assert(server && typeof server === "object", "Registry entry has no server object");
   const name = requiredText(server.name, "name");
+  assert.match(name, namePattern, `Invalid server name ${name}`);
   const meta = entry._meta?.[officialMeta] ?? {};
+  const updatedAt = meta.updatedAt === undefined ? undefined : timestamp(meta.updatedAt, name);
   // Remotes must be HTTPS with a known transport; anything else is dropped rather than
   // listed, so a server left with no usable remote or package is rejected as not installable.
-  const remotes = (server.remotes ?? []).flatMap((remote) => {
+  const remotes = collection(server.remotes, `remotes in ${name}`).flatMap((remote) => {
     const url = link(remote?.url);
     return transports.has(remote?.type) && remote.type !== "stdio" && url?.startsWith("https://")
       ? [{ type: remote.type, url }] : [];
   });
-  const packages = (server.packages ?? []).flatMap((pkg) => {
+  const packages = collection(server.packages, `packages in ${name}`).flatMap((pkg) => {
     const registryType = optionalText(pkg?.registryType);
     const identifier = optionalText(pkg?.identifier);
     const transport = pkg?.transport?.type;
@@ -95,18 +99,22 @@ export function normalizeServer(entry) {
     ...(remotes.length && { remotes }),
     ...(packages.length && { packages }),
     declaresSecrets: declaresSecrets(server),
-    ...(meta.updatedAt && { updatedAt: meta.updatedAt }),
+    ...(updatedAt && { updatedAt }),
   };
 }
 
 // Normalizes every entry, counting the ones that lack required metadata instead of
 // failing the whole sync on them.
-export function normalizeEntries(entries) {
+// When a schema validator is passed, records it rejects are also counted as invalid, so
+// a sync never writes a snapshot that catalog generation would refuse.
+export function normalizeEntries(entries, validate = () => true) {
   const records = [];
   let invalid = 0;
   for (const entry of entries) {
     try {
-      records.push(normalizeServer(entry));
+      const record = normalizeServer(entry);
+      if (validate(record)) records.push(record);
+      else invalid += 1;
     } catch (error) {
       if (!(error instanceof assert.AssertionError)) throw error;
       invalid += 1;
@@ -115,16 +123,39 @@ export function normalizeEntries(entries) {
   return { records, invalid };
 }
 
+// Looks for isSecret on every input the upstream model allows: remote and package
+// transport headers and URL variables, environment variables, package and runtime
+// arguments, and the variables nested inside each of those inputs.
 function declaresSecrets(server) {
+  const transportInputs = (transport) => [...list(transport?.headers), ...values(transport?.variables)];
   const inputs = [
-    ...(server.remotes ?? []).flatMap((remote) => [
-      ...(remote.headers ?? []), ...Object.values(remote.variables ?? {}),
-    ]),
-    ...(server.packages ?? []).flatMap((pkg) => [
-      ...(pkg.environmentVariables ?? []), ...(pkg.packageArguments ?? []), ...(pkg.runtimeArguments ?? []),
+    ...list(server.remotes).flatMap(transportInputs),
+    ...list(server.packages).flatMap((pkg) => [
+      ...transportInputs(pkg?.transport),
+      ...list(pkg?.environmentVariables), ...list(pkg?.packageArguments), ...list(pkg?.runtimeArguments),
     ]),
   ];
-  return inputs.some((input) => input?.isSecret === true);
+  return inputs.some((input) => input?.isSecret === true || values(input?.variables).some((variable) => variable?.isSecret === true));
+}
+
+function list(value) {
+  return Array.isArray(value) ? value : [];
+}
+
+function values(value) {
+  return value && typeof value === "object" && !Array.isArray(value) ? Object.values(value) : [];
+}
+
+function collection(value, field) {
+  if (value === undefined || value === null) return [];
+  assert(Array.isArray(value), `Invalid ${field}`);
+  return value;
+}
+
+function timestamp(value, name) {
+  assert(typeof value === "string" && timestampPattern.test(value) && Number.isFinite(Date.parse(value)),
+    `Invalid updatedAt in ${name}`);
+  return value;
 }
 
 export function publisherOf(name) {
@@ -132,12 +163,13 @@ export function publisherOf(name) {
 }
 
 // Deduplicates by server name, keeping the most recently updated record (the later one
-// on a tie), then applies the admission policy.
+// on a tie or when timestamps are missing), then applies the admission policy.
 export function admit(records) {
+  const instant = (record) => (record.updatedAt ? Date.parse(record.updatedAt) : -Infinity);
   const byName = new Map();
   for (const record of records) {
     const current = byName.get(record.name);
-    if (!current || (record.updatedAt ?? "") >= (current.updatedAt ?? "")) byName.set(record.name, record);
+    if (!current || instant(record) >= instant(current)) byName.set(record.name, record);
   }
   const unique = [...byName.values()];
   const perPublisher = new Map();

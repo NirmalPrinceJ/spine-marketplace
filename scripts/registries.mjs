@@ -73,6 +73,8 @@ export function verifyRegistries(root, validate) {
     assert.equal(index.registry, id);
     assert.deepEqual(index.policy, adapter.policy, `${id} snapshot was built with a different admission policy`);
     assert.deepEqual(index.lifecycle, lifecycle);
+    assert.deepEqual(index.shards.map((shard) => shard.file), shardKeys.map((key) => `servers-${key}.json`),
+      `${id} index must list all ${shardKeys.length} shards`);
     assert.deepEqual(readdirSync(dir).sort(), ["index.json", ...index.shards.map((shard) => shard.file)].sort(),
       `Unexpected files in ${registriesDir}/${id}`);
     const names = new Set();
