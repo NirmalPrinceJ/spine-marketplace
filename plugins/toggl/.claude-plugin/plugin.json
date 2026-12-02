@@ -1,0 +1,19 @@
+{
+  "name": "spine-toggl",
+  "displayName": "Spine · Toggl Track",
+  "version": "0.1.0",
+  "description": "Work with Toggl Track (Work management) through Spine Workspace connectors and Spine Network MCP.",
+  "author": {
+    "name": "Spine Workspace",
+    "url": "https://spineworkspace.com"
+  },
+  "homepage": "https://spineworkspace.com",
+  "repository": "https://github.com/NirmalPrinceJ/spine-marketplace",
+  "keywords": [
+    "spine",
+    "toggl",
+    "work management",
+    "service operations",
+    "product"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "spine-dropbox",
+  "displayName": "Spine · Dropbox",
+  "version": "0.1.0",
+  "description": "Work with Dropbox (Files and knowledge) through Spine Workspace connectors and Spine Network MCP.",
+  "author": {
+    "name": "Spine Workspace",
+    "url": "https://spineworkspace.com"
+  },
+  "homepage": "https://spineworkspace.com",
+  "repository": "https://github.com/NirmalPrinceJ/spine-marketplace",
+  "keywords": [
+    "spine",
+    "dropbox",
+    "files and knowledge",
+    "service operations",
+    "product"
+  ]
+}

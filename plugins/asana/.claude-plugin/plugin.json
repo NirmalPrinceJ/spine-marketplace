@@ -1,0 +1,19 @@
+{
+  "name": "spine-asana",
+  "displayName": "Spine · Asana",
+  "version": "0.1.0",
+  "description": "Work with Asana (Work management) through Spine Workspace connectors and Spine Network MCP.",
+  "author": {
+    "name": "Spine Workspace",
+    "url": "https://spineworkspace.com"
+  },
+  "homepage": "https://spineworkspace.com",
+  "repository": "https://github.com/NirmalPrinceJ/spine-marketplace",
+  "keywords": [
+    "spine",
+    "asana",
+    "work management",
+    "service operations",
+    "product"
+  ]
+}

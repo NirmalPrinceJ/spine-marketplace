@@ -1,0 +1,19 @@
+{
+  "name": "spine-datadog",
+  "displayName": "Spine · Datadog",
+  "version": "0.1.0",
+  "description": "Work with Datadog (Engineering and delivery) through Spine Workspace connectors and Spine Network MCP.",
+  "author": {
+    "name": "Spine Workspace",
+    "url": "https://spineworkspace.com"
+  },
+  "homepage": "https://spineworkspace.com",
+  "repository": "https://github.com/NirmalPrinceJ/spine-marketplace",
+  "keywords": [
+    "spine",
+    "datadog",
+    "engineering and delivery",
+    "engineering",
+    "product"
+  ]
+}

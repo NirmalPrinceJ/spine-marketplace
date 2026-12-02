@@ -1,0 +1,19 @@
+{
+  "name": "spine-box",
+  "displayName": "Spine · Box",
+  "version": "0.1.0",
+  "description": "Work with Box (Files and knowledge) through Spine Workspace connectors and Spine Network MCP.",
+  "author": {
+    "name": "Spine Workspace",
+    "url": "https://spineworkspace.com"
+  },
+  "homepage": "https://spineworkspace.com",
+  "repository": "https://github.com/NirmalPrinceJ/spine-marketplace",
+  "keywords": [
+    "spine",
+    "box",
+    "files and knowledge",
+    "service operations",
+    "product"
+  ]
+}

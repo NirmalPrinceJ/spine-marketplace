@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import { createHash } from "node:crypto";
-import { readFileSync } from "node:fs";
+import { existsSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import test from "node:test";
 import {
@@ -112,4 +112,28 @@ test("catalog.json carries verified SHA-256 provenance checksums and runtime com
   assert.equal(catalog.provenance.artifacts.distribution, digest(catalog.distribution));
   assert.equal(catalog.provenance.artifacts.domainPacks, digest(catalog.domainPacks));
   assert.equal(catalog.provenance.artifacts.schema, digest(catalog.schema));
+  assert.equal(catalog.provenance.artifacts.claudeMarketplace, digest(catalog.claudeMarketplace));
+});
+
+test("Claude marketplace lists every connector as a plugin that depends on Spine Network", () => {
+  const market = read(".claude-plugin/marketplace.json");
+  assert.equal(market.name, "spineworkspace");
+  const [network, ...connectors] = market.plugins;
+  assert.equal(network.name, "spine-network");
+  assert.equal(read(`${network.source}/.claude-plugin/plugin.json`).name, network.name);
+  assert.deepEqual(read(`${network.source}/.mcp.json`).mcpServers.spine, { type: "http", url: mcpEndpoint });
+  const { shelves } = read("marketplace/external/marketplace.json");
+  const expected = shelves.flatMap((shelf) => shelf.packages)
+    .filter((pkg) => pkg.kind === "connector").map(({ id }) => id).sort();
+  assert.deepEqual(connectors.map((plugin) => plugin.metadata.catalogId).sort(), expected);
+  for (const plugin of connectors) {
+    const id = plugin.metadata.catalogId;
+    assert.equal(plugin.name, `spine-${id}`);
+    assert.equal(plugin.source, `./plugins/${id}`);
+    assert.deepEqual(plugin.dependencies, ["spine-network"]);
+    assert.equal(read(`plugins/${id}/.claude-plugin/plugin.json`).name, plugin.name);
+    assert(!existsSync(join(root, `plugins/${id}/.mcp.json`)), `${id} must reuse the shared MCP server`);
+    const skill = readFileSync(join(root, `plugins/${id}/skills/${id}/SKILL.md`), "utf8");
+    assert.match(skill, new RegExp(`^---\\nname: ${id}\\ndescription: "`, "u"));
+  }
 });
