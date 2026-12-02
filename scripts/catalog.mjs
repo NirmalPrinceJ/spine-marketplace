@@ -4,6 +4,7 @@ import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 
 import { dirname, join } from "node:path";
 import Ajv from "ajv/dist/2020.js";
 import { buildAppShelves } from "./app-shelves.mjs";
+import { buildClaudeMarketplace, claudeMarketplacePath } from "./claude-marketplace.mjs";
 import { buildDistribution } from "./distribution.mjs";
 import { buildDomainPacks, domainPackPath } from "./domain-packs.mjs";
 import {
@@ -66,7 +67,7 @@ const external = [
 
 const network = gateway.internal.spineNetwork;
 const workbench = editorial.internalGroups.find((group) => group.id === "workbench");
-const domainPacks = buildDomainPacks(load("sources/domain-packs.json"), workbench.packages, contract.tools);
+const domainPacks = buildDomainPacks(load("sources/domain-packs.json"), workbench.packages, contract.tools, connectorIds);
 const domainEntries = new Map([["skill", domainPacks.skills], ["workflow", domainPacks.workflows]]);
 const internal = [
   {
@@ -137,6 +138,15 @@ files.set("marketplace/internal/marketplace.json", json({
   groups: internalGroups.map(({ id, name, detail }) => ({ id, name, detail })),
   packages: internalPackages,
 }));
+const claudeConnectors = externalShelves.flatMap((group) =>
+  JSON.parse(files.get(group.detail)).packages.filter((pkg) => pkg.kind === "connector"));
+const claudeNetwork = distribution.find((pkg) => pkg.hostId === "claude");
+const claudeMarketplace = buildClaudeMarketplace({
+  connectors: claudeConnectors,
+  networkSource: `./${dirname(claudeNetwork.manifest)}`,
+  tools: contract.tools,
+});
+for (const [path, content] of claudeMarketplace.files) files.set(path, content);
 const sha256 = (text) => `sha256:${createHash("sha256").update(text).digest("hex")}`;
 const schemaContent = readFileSync(join(root, "marketplace/schemas/package.schema.json"), "utf8");
 const artifactChecksums = {
@@ -144,6 +154,7 @@ const artifactChecksums = {
   internal: sha256(files.get("marketplace/internal/marketplace.json")),
   distribution: sha256(files.get("distribution/index.json")),
   domainPacks: sha256(files.get(domainPackPath)),
+  claudeMarketplace: sha256(files.get(claudeMarketplacePath)),
   schema: sha256(schemaContent),
 };
 const catalogChecksum = sha256(
@@ -161,6 +172,7 @@ files.set("marketplace/catalog.json", json({
   distribution: "distribution/index.json",
   schema: "marketplace/schemas/package.schema.json",
   domainPacks: domainPackPath,
+  claudeMarketplace: claudeMarketplacePath,
   compatibility: {
     runtimeContract: "2026-11-28.platform-runtime.v1",
     gatewayContract: gateway.version,
@@ -180,6 +192,7 @@ files.set("marketplace/catalog.json", json({
     domainPacks: domainPacks.index.packs.length,
     domainSkills: domainPacks.skills.length,
     domainWorkflows: domainPacks.workflows.length,
+    claudePlugins: claudeMarketplace.plugins.length,
   },
   note: "Public discovery and distribution. Installation, connection, and authorization live in Platform.",
 }));
@@ -194,7 +207,8 @@ for (const [path, content] of files) {
     writeFileSync(target, content);
   }
 }
-for (const dir of ["marketplace/external", "marketplace/internal", "distribution"]) {
+for (const dir of ["marketplace/external", "marketplace/internal", "distribution", "plugins", ".claude-plugin"]) {
+  if (!existsSync(join(root, dir))) continue;
   for (const entry of readdirSync(join(root, dir), { recursive: true, withFileTypes: true })) {
     if (entry.isFile()) {
       const path = join(entry.parentPath, entry.name).slice(root.length).replaceAll("\\", "/");
@@ -203,7 +217,7 @@ for (const dir of ["marketplace/external", "marketplace/internal", "distribution
   }
 }
 assert.equal(stale.length, 0, `Missing, stale or unexpected catalog files:\n${stale.join("\n")}`);
-console.log(`${mode === "--check" ? "Verified" : "Generated"} ${externalCount} external listings, ${internalPackages.length} internal listings and ${distribution.length} distribution packages.`);
+console.log(`${mode === "--check" ? "Verified" : "Generated"} ${externalCount} external listings, ${internalPackages.length} internal listings, ${distribution.length} distribution packages and ${claudeMarketplace.plugins.length} Claude plugins.`);
 
 function gatewayGroup(id, name, file, kind, rows, note) {
   return {
@@ -231,7 +245,7 @@ function generateGroup(market, group) {
     }
     if (entry.domainSlug) assert.equal(entry.id, `wb-${entry.domainSlug}`);
     if (entry.distribution) assert(files.has(entry.distribution), `Missing distribution: ${entry.distribution}`);
-    for (const id of [entry.linkedConnector, ...(entry.requiredConnectorIds ?? [])].filter(Boolean)) {
+    for (const id of [entry.linkedConnector, ...(entry.requiredConnectorIds ?? []), ...(entry.supportedConnectorIds ?? [])].filter(Boolean)) {
       assert(connectorIds.has(id), `Unknown Gateway connector ${id} in ${entry.id}`);
     }
     return entry;

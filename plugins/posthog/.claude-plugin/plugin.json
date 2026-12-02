@@ -1,0 +1,19 @@
+{
+  "name": "spine-posthog",
+  "displayName": "Spine · PostHog",
+  "version": "0.1.0",
+  "description": "Work with PostHog (Web and product analytics) through Spine Workspace connectors and Spine Network MCP.",
+  "author": {
+    "name": "Spine Workspace",
+    "url": "https://spineworkspace.com"
+  },
+  "homepage": "https://spineworkspace.com",
+  "repository": "https://github.com/NirmalPrinceJ/spine-marketplace",
+  "keywords": [
+    "spine",
+    "posthog",
+    "web and product analytics",
+    "marketing",
+    "product"
+  ]
+}

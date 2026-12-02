@@ -7,6 +7,7 @@ import { readJson, root } from "./sources.mjs";
 const read = (path) => readJson(join(root, "marketplace", path));
 const source = read("sources/domain-packs.json");
 const toolNames = read("sources/public-tools.json").tools;
+const connectorIds = new Set(read("sources/gateway.json").external.apps.map(({ id }) => id));
 const workbenches = read("internal/workbench.json").packages;
 const catalog = read("catalog.json");
 const domainIndex = read("internal/domain-packs.json");
@@ -29,6 +30,10 @@ test("covers all thirteen Platform domain apps with discoverable skills and work
       assert.equal(skill.domainId, pack.id);
       assert.equal(skill.delivery, "catalog-template");
       assert(skill.capabilityIds.every((ref) => internal.get(ref)?.kind === "capability"));
+      if (pack.id !== "platform-administration") {
+        assert(skill.supportedConnectorIds?.length, `${id} declares no supported connectors`);
+        assert(skill.supportedConnectorIds.every((ref) => connectorIds.has(ref)), id);
+      }
     }
     for (const id of pack.workflowIds) {
       const workflow = workflows.get(id);
@@ -63,17 +68,25 @@ test("shared Spine Network MCP and IW-Continuity entries resolve to reusable ski
   }
 });
 
-test("rejects missing domain coverage, unknown MCP tools and cross-projection skill links", () => {
+test("rejects missing domain coverage, unknown MCP tools or connectors and cross-projection skill links", () => {
   const incomplete = structuredClone(source);
   incomplete.domains.shift();
-  assert.throws(() => buildDomainPacks(incomplete, workbenches, toolNames), /cover every Workbench package/);
+  assert.throws(() => buildDomainPacks(incomplete, workbenches, toolNames, connectorIds), /cover every Workbench package/);
 
   const unknown = structuredClone(source);
   unknown.domains[0].skills[0].tools.push("unpublished_tool");
-  assert.throws(() => buildDomainPacks(unknown, workbenches, toolNames), /Unknown public MCP tool/);
+  assert.throws(() => buildDomainPacks(unknown, workbenches, toolNames, connectorIds), /Unknown public MCP tool/);
 
   const wrongProjection = structuredClone(source);
   const customerSuccess = wrongProjection.domains.find((domain) => domain.id === "customer-success");
   customerSuccess.workflows.find(({ id }) => id === "renewal-review").skills.push("integration-diagnostics");
-  assert.throws(() => buildDomainPacks(wrongProjection, workbenches, toolNames), /scoped to a different projection/);
+  assert.throws(() => buildDomainPacks(wrongProjection, workbenches, toolNames, connectorIds), /scoped to a different projection/);
+
+  const unknownConnector = structuredClone(source);
+  unknownConnector.domains[0].skills[0].connectors.push("not-a-gateway-app");
+  assert.throws(() => buildDomainPacks(unknownConnector, workbenches, toolNames, connectorIds), /Unknown Gateway connector/);
+
+  const noConnectors = structuredClone(source);
+  delete noConnectors.domains[1].skills[0].connectors;
+  assert.throws(() => buildDomainPacks(noConnectors, workbenches, toolNames, connectorIds), /Missing supported connectors/);
 });

@@ -30,7 +30,7 @@ jobs:
       - name: Detect catalog changes
         id: changes
         run: |
-          if [ -z "$(git status --porcelain -- marketplace distribution)" ]; then
+          if [ -z "$(git status --porcelain -- marketplace distribution plugins .claude-plugin)" ]; then
             echo "Catalog is already synchronized with live Gateway."
             echo "changed=false" >> "$GITHUB_OUTPUT"
           else
@@ -59,7 +59,7 @@ jobs:
           git config user.name "spine-marketplace-bot"
           git config user.email "bot@spineworkspace.com"
           git checkout -B "$BRANCH"
-          git add marketplace distribution
+          git add marketplace distribution plugins .claude-plugin
           git commit -m "chore(catalog): sync live Gateway marketplace catalog and SHA-256 provenance"
           git push --force origin "$BRANCH"
 

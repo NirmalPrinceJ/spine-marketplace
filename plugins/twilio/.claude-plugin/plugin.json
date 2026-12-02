@@ -1,0 +1,21 @@
+{
+  "name": "spine-twilio",
+  "displayName": "Spine · Twilio",
+  "version": "0.1.0",
+  "description": "Work with Twilio (Communication) through Spine Workspace connectors and Spine Network MCP.",
+  "author": {
+    "name": "Spine Workspace",
+    "url": "https://spineworkspace.com"
+  },
+  "homepage": "https://spineworkspace.com",
+  "repository": "https://github.com/NirmalPrinceJ/spine-marketplace",
+  "keywords": [
+    "spine",
+    "twilio",
+    "communication",
+    "sales",
+    "marketing",
+    "customer success",
+    "support"
+  ]
+}

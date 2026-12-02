@@ -1,0 +1,18 @@
+{
+  "name": "spine-greenhouse",
+  "displayName": "Spine · Greenhouse",
+  "version": "0.1.0",
+  "description": "Work with Greenhouse (People and recruiting) through Spine Workspace connectors and Spine Network MCP.",
+  "author": {
+    "name": "Spine Workspace",
+    "url": "https://spineworkspace.com"
+  },
+  "homepage": "https://spineworkspace.com",
+  "repository": "https://github.com/NirmalPrinceJ/spine-marketplace",
+  "keywords": [
+    "spine",
+    "greenhouse",
+    "people and recruiting",
+    "hr"
+  ]
+}
