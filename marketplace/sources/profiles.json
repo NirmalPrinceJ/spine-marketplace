@@ -1,0 +1,40 @@
+{
+  "version": "spine-marketplace-profiles.v1",
+  "note": "Discovery availability by consumption profile. A profile decides which catalog listings an audience can discover. It never grants installation, authorization, activation or execution; One Auth and Platform own those decisions.",
+  "profiles": [
+    {
+      "id": "developer",
+      "name": "Developer",
+      "audience": "Builds, maintains, deploys and operates the Spine ecosystem.",
+      "environment": "dev",
+      "credentialScope": "engineering",
+      "releaseChannels": ["experimental", "preview", "stable"]
+    },
+    {
+      "id": "customer-zero",
+      "name": "Customer Zero",
+      "audience": "Spine InnovTech operating its own business on Spine Workspace to validate the customer experience.",
+      "environment": "production",
+      "credentialScope": "internal-business",
+      "releaseChannels": ["preview", "stable"]
+    },
+    {
+      "id": "external-customer",
+      "name": "External Customer",
+      "audience": "An independently onboarded organization consuming published Platform capabilities and its own integrations.",
+      "environment": "production",
+      "credentialScope": "customer",
+      "releaseChannels": ["stable"]
+    }
+  ],
+  "defaults": {
+    "profiles": ["developer", "customer-zero", "external-customer"],
+    "reason": "A published listing is discoverable by every profile until a listing is explicitly restricted to fewer."
+  },
+  "overrides": {
+    "tenant-mcp-pool": {
+      "profiles": ["developer"],
+      "reason": "Shared Platform infrastructure for tenant-scoped MCP registration and access, not a customer-installable capability. Organizations reach their own pool through Platform, never by installing this listing."
+    }
+  }
+}

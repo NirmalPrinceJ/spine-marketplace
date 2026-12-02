@@ -7,6 +7,7 @@ Public discovery catalog and distribution packages for Spine Workspace. Start wi
 | External | Platform apps, AI hosts, third-party MCP servers, and discovery listings for widely used apps the Gateway does not publish yet | [External marketplace](marketplace/external/marketplace.json) · [Discovery connectors](marketplace/external/discovery-connectors.json) |
 | Internal | Spine services, Twin, agents, skills, workflows, knowledge packs, MCP tool listings, Workbench packs, accelerators, MCP bundles, and distribution packages | [Internal marketplace](marketplace/internal/marketplace.json) |
 | Distribution | AI host setup and a generic MCP Registry descriptor for the shared Spine Network MCP endpoint | [Distribution index](distribution/index.json) |
+| Consumption profiles | Which listings the Developer, Customer Zero and External Customer audiences can discover | [Profile index](marketplace/profiles/index.json) |
 | Claude Code marketplace | The Spine Network plugin and one plugin for each Spine Workspace connector | [Claude marketplace](.claude-plugin/marketplace.json) |
 
 The Platform Gateway supplies the public app, AI host, third-party MCP, accelerator, and bundle inventories. The repository maintains editorial shelves and adds discovery entries for Spine packages. One Auth and the Platform connection registry own identity, installation, authorization, and account state. [Public Gateway catalog](https://gateway.spineworkspace.com/api/v1/connectors/catalog)
@@ -16,9 +17,21 @@ The Platform Gateway supplies the public app, AI host, third-party MCP, accelera
 - `id` is the public catalog ID. When present, `platformId` identifies the corresponding Gateway entry. `aliases` records previous catalog IDs. A Workbench package uses `wb-<domainSlug>` and carries its canonical routing slug.
 - `routes` lists the Gateway's connection options. `liveRead` mirrors the Gateway's read-path flag.
 - `published: true` denotes discovery in the Spine catalog. The legacy `connected: false` field is constant export metadata. Signed-in Platform responses supply actual connection state.
+- `profiles` lists the consumption profiles that can discover the listing. See [consumption profiles](#consumption-profiles).
 - A connector with `source: "spine-catalog"` is a discovery listing. It has no `routes` and its `availability` is `not_available_yet`. On the Discovery connectors shelf, each listing uses a Gateway category and carries the departments and domains the Gateway assigns to that category. When the Gateway publishes an app with the same ID, the next sync replaces the listing with the Gateway entry.
 - `hostMarketplaceSubmitted: false` and `hostVerification: "unverified"` describe the distribution records in this repository. Host approval, installation, and OAuth consent have separate lifecycles.
 - Capability listings mirror public MCP tool names. Effective tool access depends on the signed-in user, workspace, and Platform policy.
+
+## Consumption profiles
+
+Three audiences consume the same catalog: **Developer** (builds and operates Spine), **Customer Zero** (Spine InnovTech running its own business on Spine Workspace) and **External Customer** (an independently onboarded organization). A profile is consumption scope — not access control, and not the Personal/Team/Organization scopes.
+
+- [Profile index](marketplace/profiles/index.json) declares each profile's environment, credential scope, release channels and listing counts.
+- Every listing carries `profiles`; projections land in [developer](marketplace/profiles/developer.json), [customer-zero](marketplace/profiles/customer-zero.json) and [external-customer](marketplace/profiles/external-customer.json) as sorted catalog IDs.
+- A published listing is discoverable by every profile by default. Narrow one only in [the profile source](marketplace/sources/profiles.json), where each override must record a reason; `npm test` fails on an unknown package, a missing reason, or a customer-facing listing that omits Developer.
+- Developer is always a superset of the other two, so nothing customer-facing can exist without the team that builds it.
+
+Profiles decide what is discoverable. One Auth and Platform still decide installation, authorization, activation, effective capability and execution; a projection is not an entitlement.
 
 ## Domain skills and workflows
 
@@ -80,7 +93,7 @@ npm test
 - `sync:gateway` reads the signed-out public Gateway response and keeps the discovery fields in [the Gateway snapshot](marketplace/sources/gateway.json). Run `npm run sync:gateway -- --check` to compare the live response with the committed snapshot. Use `--from <gateway-response.json>` to refresh from a captured response.
 - `sync:mcp` reads tool names from `services/mcp-connector/server.json` at a specified Platform commit and records the revision in [the tool snapshot](marketplace/sources/public-tools.json).
 - Edit the public descriptions, shelf assignments, Workbench mappings, and discovery listings in [the editorial source](marketplace/sources/editorial.json). Give a discovery listing the ID the Gateway would use, so the Gateway entry replaces it when published. `npm test` rejects a listing whose name repeats another connector. Workbench route IDs follow [the Platform domain catalog](https://github.com/SpineInnovTech/spineworkspace-live/blob/f9cd42b622a6b75c3e6a73a72c94dbff0c18e7ce/packages/workbench-config/src/domain-catalog.ts).
-- `npm test` verifies the source projections, domain coverage, skill and workflow references, routing, host artifacts, the Claude Code marketplace, and generated files offline. Package details use [the JSON Schema](marketplace/schemas/package.schema.json).
+- `npm test` verifies the source projections, consumption profiles, domain coverage, skill and workflow references, routing, host artifacts, the Claude Code marketplace, and generated files offline. Package details use [the JSON Schema](marketplace/schemas/package.schema.json).
 
 ## Automated Gateway sync
 

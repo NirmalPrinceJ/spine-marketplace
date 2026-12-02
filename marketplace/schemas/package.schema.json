@@ -30,6 +30,12 @@
     "domainId": {"$ref": "#/$defs/id"},
     "surfaceSlug": {"$ref": "#/$defs/id"},
     "delivery": {"const": "catalog-template"},
+    "profiles": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {"enum": ["developer", "customer-zero", "external-customer"]}
+    },
     "capabilityIds": {"$ref": "#/$defs/references"},
     "skillIds": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/id"}},
     "trigger": {"$ref": "#/$defs/text"},

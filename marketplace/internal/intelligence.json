@@ -16,7 +16,12 @@
       "note": "The role-aware AI counterpart for authorized context, work preparation, and governed proposals.",
       "market": "internal",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     }
   ]
 }

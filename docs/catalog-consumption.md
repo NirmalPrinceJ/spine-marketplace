@@ -6,20 +6,35 @@ The dependency-free ES module at `lib/catalog-consumer.mjs` can be used with the
 import { createCatalogConsumer } from "./lib/catalog-consumer.mjs";
 // Load these JSON documents from the same pinned marketplace commit:
 // external/marketplace.json, internal/marketplace.json,
-// internal/domain-packs.json, internal/skills.json, internal/workflows.json
-const catalog = createCatalogConsumer({ external, internal, domainPacks, skills, workflows });
+// internal/domain-packs.json, internal/skills.json, internal/workflows.json,
+// profiles/developer.json, profiles/customer-zero.json, profiles/external-customer.json
+const catalog = createCatalogConsumer({ external, internal, domainPacks, skills, workflows, profiles });
 const connectors = catalog.search({ market: "external", kind: "connector", availableOnly: true });
 const work = catalog.domain("customer-success", { surfaceSlug: "technical-account-success" });
 const packageDetail = catalog.resolve("wb-customer-success");
+const customerView = catalog.profile("external-customer", { market: "internal", kind: "mcp" });
+const discoverable = catalog.search({ kind: "connector", profile: "customer-zero" });
 ```
 
-Paths above are relative to marketplace/. The module does not fetch or authenticate. Pin all inputs to one revision; the catalog manifest includes checksums for its principal artifacts, not a signature. Do not mix snapshots.
+`profiles` is the array of projection documents from `profiles/`: `developer.json`, `customer-zero.json`, `external-customer.json`. Paths above are relative to marketplace/. The module does not fetch or authenticate. Pin all inputs to one revision; the catalog manifest includes checksums for its principal artifacts, not a signature. Do not mix snapshots.
+
+## Consumption profiles
+
+Each projection lists the sorted catalog IDs an audience can discover, plus its counts. `profile(id, filter)` resolves those IDs to full rows and returns `null` for an unknown profile; `search({ profile })` filters any existing query. Pass the projection documents, not the index: the index carries declarations and counts, the per-profile documents carry the membership.
+
+```js
+const developer = catalog.profile("developer");        // 598 listings, includes Platform infrastructure
+const customer = catalog.profile("external-customer"); // 597 listings, infrastructure excluded
+```
+
+A projection is discovery scope only. It does not grant installation, authorization, activation or execution, and it is not the Personal/Team/Organization scope. Enforce the audience server-side from the signed-in identity; never accept a client-supplied profile as proof of entitlement.
 
 ## Integration boundaries
 
 - Marketing and docs: public discovery, host setup instructions, and domain templates.
 - Human Workbench and AI Workbench: use discovery metadata to render relevant skills and workflows; obtain effective authorization and live state from Platform.
 - Platform Console: use catalog IDs for lookup and installation requests; resolve provider routes and tenant MCP Pool bindings server-side.
+- Consumption profiles: pick the projection from the authenticated audience, then filter catalog queries by it. Customer Zero and External Customer share the same contracts; only the projection and Platform entitlements differ.
 - Spine Network MCP and IW-Continuity Bridge: shared dependencies in the domain index; do not provision duplicate runtimes per domain.
 - One Auth and Platform govern tenant membership, connector consent, action approval, execution and verification. A public listing or available route is not evidence of installation, authorization or successful execution.
 

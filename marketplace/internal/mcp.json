@@ -16,7 +16,10 @@
       "note": "Shared Platform infrastructure for tenant-scoped MCP registration and access.",
       "market": "internal",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer"
+      ]
     },
     {
       "source": "spine-catalog",
@@ -36,7 +39,12 @@
       "note": "Public semantic tool catalog for the single Spine Network MCP endpoint.",
       "market": "internal",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     }
   ]
 }

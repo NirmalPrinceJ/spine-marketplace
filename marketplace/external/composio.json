@@ -16,7 +16,12 @@
       "market": "external",
       "shelf": "composio",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "platform-gateway",
@@ -45,7 +50,12 @@
       "market": "external",
       "shelf": "composio",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "platform-gateway",
@@ -72,7 +82,12 @@
       "market": "external",
       "shelf": "composio",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "platform-gateway",
@@ -97,7 +112,12 @@
       "market": "external",
       "shelf": "composio",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "platform-gateway",
@@ -123,7 +143,12 @@
       "market": "external",
       "shelf": "composio",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "platform-gateway",
@@ -148,7 +173,12 @@
       "market": "external",
       "shelf": "composio",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "platform-gateway",
@@ -176,7 +206,12 @@
       "market": "external",
       "shelf": "composio",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "platform-gateway",
@@ -205,7 +240,12 @@
       "market": "external",
       "shelf": "composio",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "platform-gateway",
@@ -234,7 +274,12 @@
       "market": "external",
       "shelf": "composio",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "platform-gateway",
@@ -260,7 +305,12 @@
       "market": "external",
       "shelf": "composio",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "platform-gateway",
@@ -289,7 +339,12 @@
       "market": "external",
       "shelf": "composio",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "platform-gateway",
@@ -316,7 +371,12 @@
       "market": "external",
       "shelf": "composio",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "platform-gateway",
@@ -345,7 +405,12 @@
       "market": "external",
       "shelf": "composio",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "platform-gateway",
@@ -374,7 +439,12 @@
       "market": "external",
       "shelf": "composio",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "platform-gateway",
@@ -401,7 +471,12 @@
       "market": "external",
       "shelf": "composio",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     }
   ]
 }

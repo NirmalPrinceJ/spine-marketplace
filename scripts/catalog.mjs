@@ -7,6 +7,7 @@ import { buildAppShelves } from "./app-shelves.mjs";
 import { buildClaudeMarketplace, claudeMarketplacePath } from "./claude-marketplace.mjs";
 import { buildDistribution } from "./distribution.mjs";
 import { buildDomainPacks, domainPackPath } from "./domain-packs.mjs";
+import { buildProfiles, profileIndexPath, profilePath } from "./profiles.mjs";
 import {
   catalogUrl, gatewayUrl, json, projectGateway, readJson, root, uniqueBy,
 } from "./sources.mjs";
@@ -101,10 +102,25 @@ const internal = [
 ];
 
 const validate = new Ajv({ allErrors: true }).compile(load("schemas/package.schema.json"));
+const validateProfiles = new Ajv({ allErrors: true }).compile(load("schemas/profile.schema.json"));
+const profileDefinitions = load("sources/profiles.json");
+assert(validateProfiles(profileDefinitions), `Invalid consumption profiles: ${JSON.stringify(validateProfiles.errors)}`);
 const ids = new Set();
 const publishedAt = "2026-11-26";
 const externalShelves = external.map((group) => generateGroup("external", group));
 const internalGroups = internal.map((group) => generateGroup("internal", group));
+const consumption = buildProfiles({
+  definitions: profileDefinitions,
+  packages: [...externalShelves, ...internalGroups].flatMap((group) => group.entries),
+});
+for (const group of [...externalShelves, ...internalGroups]) {
+  for (const pkg of group.entries) pkg.profiles = consumption.assign.get(pkg.id);
+  group.packages = group.entries.map(compact);
+  files.set(group.detail, json({
+    marketplace: group.market, category: group.category, published: true, packages: group.entries,
+  }));
+}
+for (const [path, document] of consumption.files) files.set(path, json(document));
 const externalCount = externalShelves.reduce((total, group) => total + group.packages.length, 0);
 const internalPackages = internalGroups.flatMap((group) =>
   group.packages.map((pkg) => ({ ...pkg, category: group.id })));
@@ -155,6 +171,10 @@ const artifactChecksums = {
   distribution: sha256(files.get("distribution/index.json")),
   domainPacks: sha256(files.get(domainPackPath)),
   claudeMarketplace: sha256(files.get(claudeMarketplacePath)),
+  profilesIndex: sha256(files.get(profileIndexPath)),
+  profilesDeveloper: sha256(files.get(profilePath("developer"))),
+  profilesCustomerZero: sha256(files.get(profilePath("customer-zero"))),
+  profilesExternalCustomer: sha256(files.get(profilePath("external-customer"))),
   schema: sha256(schemaContent),
 };
 const catalogChecksum = sha256(
@@ -172,6 +192,7 @@ files.set("marketplace/catalog.json", json({
   distribution: "distribution/index.json",
   schema: "marketplace/schemas/package.schema.json",
   domainPacks: domainPackPath,
+  profiles: profileIndexPath,
   claudeMarketplace: claudeMarketplacePath,
   compatibility: {
     runtimeContract: "2026-11-28.platform-runtime.v1",
@@ -193,6 +214,7 @@ files.set("marketplace/catalog.json", json({
     domainSkills: domainPacks.skills.length,
     domainWorkflows: domainPacks.workflows.length,
     claudePlugins: claudeMarketplace.plugins.length,
+    profiles: consumption.counts,
   },
   note: "Public discovery and distribution. Installation, connection, and authorization live in Platform.",
 }));
@@ -207,7 +229,7 @@ for (const [path, content] of files) {
     writeFileSync(target, content);
   }
 }
-for (const dir of ["marketplace/external", "marketplace/internal", "distribution", "plugins", ".claude-plugin"]) {
+for (const dir of ["marketplace/external", "marketplace/internal", "marketplace/profiles", "distribution", "plugins", ".claude-plugin"]) {
   if (!existsSync(join(root, dir))) continue;
   for (const entry of readdirSync(join(root, dir), { recursive: true, withFileTypes: true })) {
     if (entry.isFile()) {
@@ -250,14 +272,13 @@ function generateGroup(market, group) {
     }
     return entry;
   });
-  files.set(detail, json({ marketplace: market, category, published: true, packages }));
-  return { id: group.id, name: group.name, detail, packages: packages.map(compact) };
+  return { id: group.id, name: group.name, detail, market, category, entries: packages };
 }
 
 function compact(pkg) {
   const keys = [
     "id", "name", "kind", "published", "connected", "source", "platformId", "aliases", "domainSlug",
-    "domainId", "surfaceSlug", "delivery",
+    "domainId", "surfaceSlug", "delivery", "profiles",
     "routes", "availability", "liveRead", "hostMarketplaceSubmitted", "distribution",
   ];
   return Object.fromEntries(keys.filter((key) => key in pkg).map((key) => [key, pkg[key]]));

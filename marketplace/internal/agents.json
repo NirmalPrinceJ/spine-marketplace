@@ -20,7 +20,12 @@
       "note": "Discovers connectors, tools, schemas, and capabilities.",
       "market": "internal",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "spine-catalog",
@@ -38,7 +43,12 @@
       "note": "Analyzes and maps incoming data structures.",
       "market": "internal",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "spine-catalog",
@@ -56,7 +66,12 @@
       "note": "Evaluates signals and proposes platform improvements.",
       "market": "internal",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "spine-catalog",
@@ -74,7 +89,12 @@
       "note": "Classifies incoming signals and prioritizes work.",
       "market": "internal",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "spine-catalog",
@@ -91,7 +111,12 @@
       "note": "Prepares delegated business work under Twin.",
       "market": "internal",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "spine-catalog",
@@ -109,7 +134,12 @@
       "note": "Coordinates governed execution and verifies outcomes.",
       "market": "internal",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     }
   ]
 }

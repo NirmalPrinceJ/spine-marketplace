@@ -32,7 +32,12 @@
       "market": "external",
       "shelf": "project",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "spine-catalog",
@@ -51,7 +56,12 @@
       "market": "external",
       "shelf": "project",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "spine-catalog",
@@ -70,7 +80,12 @@
       "market": "external",
       "shelf": "project",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "spine-catalog",
@@ -89,7 +104,12 @@
       "market": "external",
       "shelf": "project",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "spine-catalog",
@@ -108,7 +128,12 @@
       "market": "external",
       "shelf": "project",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "spine-catalog",
@@ -127,7 +152,12 @@
       "market": "external",
       "shelf": "project",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "spine-catalog",
@@ -146,7 +176,12 @@
       "market": "external",
       "shelf": "project",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "spine-catalog",
@@ -165,7 +200,12 @@
       "market": "external",
       "shelf": "project",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "spine-catalog",
@@ -184,7 +224,12 @@
       "market": "external",
       "shelf": "project",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "platform-gateway",
@@ -214,7 +259,12 @@
       "market": "external",
       "shelf": "project",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "platform-gateway",
@@ -244,7 +294,12 @@
       "market": "external",
       "shelf": "project",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "spine-catalog",
@@ -263,7 +318,12 @@
       "market": "external",
       "shelf": "project",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "spine-catalog",
@@ -282,7 +342,12 @@
       "market": "external",
       "shelf": "project",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "spine-catalog",
@@ -301,7 +366,12 @@
       "market": "external",
       "shelf": "project",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "spine-catalog",
@@ -320,7 +390,12 @@
       "market": "external",
       "shelf": "project",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "spine-catalog",
@@ -339,7 +414,12 @@
       "market": "external",
       "shelf": "project",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "spine-catalog",
@@ -358,7 +438,12 @@
       "market": "external",
       "shelf": "project",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "spine-catalog",
@@ -377,7 +462,12 @@
       "market": "external",
       "shelf": "project",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "spine-catalog",
@@ -396,7 +486,12 @@
       "market": "external",
       "shelf": "project",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "spine-catalog",
@@ -415,7 +510,12 @@
       "market": "external",
       "shelf": "project",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "spine-catalog",
@@ -434,7 +534,12 @@
       "market": "external",
       "shelf": "project",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "spine-catalog",
@@ -453,7 +558,12 @@
       "market": "external",
       "shelf": "project",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "spine-catalog",
@@ -472,7 +582,12 @@
       "market": "external",
       "shelf": "project",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "spine-catalog",
@@ -491,7 +606,12 @@
       "market": "external",
       "shelf": "project",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     }
   ]
 }

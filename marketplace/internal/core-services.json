@@ -17,7 +17,12 @@
       "note": "Shared business context for entities, relationships, and events.",
       "market": "internal",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "spine-catalog",
@@ -32,7 +37,12 @@
       "note": "Permission-scoped continuity across people and workspaces.",
       "market": "internal",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "spine-catalog",
@@ -47,7 +57,12 @@
       "note": "Governed retrieval over documents and their citations.",
       "market": "internal",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "spine-catalog",
@@ -67,7 +82,12 @@
       "note": "Relays permitted Work context, decisions and commitments between authorized hosts through Spine Network MCP.",
       "market": "internal",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     }
   ]
 }

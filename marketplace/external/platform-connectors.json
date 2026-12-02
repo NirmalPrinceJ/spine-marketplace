@@ -30,7 +30,12 @@
       "market": "external",
       "shelf": "apps",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "platform-gateway",
@@ -60,7 +65,12 @@
       "market": "external",
       "shelf": "apps",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "platform-gateway",
@@ -90,7 +100,12 @@
       "market": "external",
       "shelf": "apps",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "platform-gateway",
@@ -119,7 +134,12 @@
       "market": "external",
       "shelf": "apps",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "platform-gateway",
@@ -148,7 +168,12 @@
       "market": "external",
       "shelf": "apps",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "platform-gateway",
@@ -177,7 +202,12 @@
       "market": "external",
       "shelf": "apps",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "platform-gateway",
@@ -204,7 +234,12 @@
       "market": "external",
       "shelf": "apps",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "platform-gateway",
@@ -229,7 +264,12 @@
       "market": "external",
       "shelf": "apps",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "platform-gateway",
@@ -252,7 +292,12 @@
       "market": "external",
       "shelf": "apps",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "platform-gateway",
@@ -275,7 +320,12 @@
       "market": "external",
       "shelf": "apps",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "platform-gateway",
@@ -298,7 +348,12 @@
       "market": "external",
       "shelf": "apps",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "platform-gateway",
@@ -323,7 +378,12 @@
       "market": "external",
       "shelf": "apps",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "platform-gateway",
@@ -348,7 +408,12 @@
       "market": "external",
       "shelf": "apps",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "platform-gateway",
@@ -373,7 +438,12 @@
       "market": "external",
       "shelf": "apps",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "platform-gateway",
@@ -396,7 +466,12 @@
       "market": "external",
       "shelf": "apps",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "platform-gateway",
@@ -419,7 +494,12 @@
       "market": "external",
       "shelf": "apps",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "platform-gateway",
@@ -444,7 +524,12 @@
       "market": "external",
       "shelf": "apps",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "platform-gateway",
@@ -471,7 +556,12 @@
       "market": "external",
       "shelf": "apps",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "platform-gateway",
@@ -496,7 +586,12 @@
       "market": "external",
       "shelf": "apps",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "platform-gateway",
@@ -523,7 +618,12 @@
       "market": "external",
       "shelf": "apps",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "platform-gateway",
@@ -549,7 +649,12 @@
       "market": "external",
       "shelf": "apps",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "platform-gateway",
@@ -575,7 +680,12 @@
       "market": "external",
       "shelf": "apps",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "platform-gateway",
@@ -602,7 +712,12 @@
       "market": "external",
       "shelf": "apps",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "platform-gateway",
@@ -629,7 +744,12 @@
       "market": "external",
       "shelf": "apps",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "platform-gateway",
@@ -654,7 +774,12 @@
       "market": "external",
       "shelf": "apps",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "platform-gateway",
@@ -677,7 +802,12 @@
       "market": "external",
       "shelf": "apps",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "platform-gateway",
@@ -702,7 +832,12 @@
       "market": "external",
       "shelf": "apps",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "platform-gateway",
@@ -727,7 +862,12 @@
       "market": "external",
       "shelf": "apps",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "platform-gateway",
@@ -752,7 +892,12 @@
       "market": "external",
       "shelf": "apps",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "platform-gateway",
@@ -777,7 +922,12 @@
       "market": "external",
       "shelf": "apps",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "platform-gateway",
@@ -802,7 +952,12 @@
       "market": "external",
       "shelf": "apps",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "platform-gateway",
@@ -828,7 +983,12 @@
       "market": "external",
       "shelf": "apps",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "platform-gateway",
@@ -854,7 +1014,12 @@
       "market": "external",
       "shelf": "apps",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "platform-gateway",
@@ -880,7 +1045,12 @@
       "market": "external",
       "shelf": "apps",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "platform-gateway",
@@ -905,7 +1075,12 @@
       "market": "external",
       "shelf": "apps",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "platform-gateway",
@@ -928,7 +1103,12 @@
       "market": "external",
       "shelf": "apps",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "platform-gateway",
@@ -951,7 +1131,12 @@
       "market": "external",
       "shelf": "apps",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "platform-gateway",
@@ -976,7 +1161,12 @@
       "market": "external",
       "shelf": "apps",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "platform-gateway",
@@ -1001,7 +1191,12 @@
       "market": "external",
       "shelf": "apps",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "platform-gateway",
@@ -1024,7 +1219,12 @@
       "market": "external",
       "shelf": "apps",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "platform-gateway",
@@ -1047,7 +1247,12 @@
       "market": "external",
       "shelf": "apps",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "platform-gateway",
@@ -1072,7 +1277,12 @@
       "market": "external",
       "shelf": "apps",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "platform-gateway",
@@ -1098,7 +1308,12 @@
       "market": "external",
       "shelf": "apps",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "platform-gateway",
@@ -1124,7 +1339,12 @@
       "market": "external",
       "shelf": "apps",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "platform-gateway",
@@ -1150,7 +1370,12 @@
       "market": "external",
       "shelf": "apps",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "platform-gateway",
@@ -1174,7 +1399,12 @@
       "market": "external",
       "shelf": "apps",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "platform-gateway",
@@ -1198,7 +1428,12 @@
       "market": "external",
       "shelf": "apps",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "platform-gateway",
@@ -1222,7 +1457,12 @@
       "market": "external",
       "shelf": "apps",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "platform-gateway",
@@ -1246,7 +1486,12 @@
       "market": "external",
       "shelf": "apps",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "platform-gateway",
@@ -1270,7 +1515,12 @@
       "market": "external",
       "shelf": "apps",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "platform-gateway",
@@ -1294,7 +1544,12 @@
       "market": "external",
       "shelf": "apps",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "platform-gateway",
@@ -1320,7 +1575,12 @@
       "market": "external",
       "shelf": "apps",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "platform-gateway",
@@ -1346,7 +1606,12 @@
       "market": "external",
       "shelf": "apps",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "platform-gateway",
@@ -1370,7 +1635,12 @@
       "market": "external",
       "shelf": "apps",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "platform-gateway",
@@ -1394,7 +1664,12 @@
       "market": "external",
       "shelf": "apps",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "platform-gateway",
@@ -1420,7 +1695,12 @@
       "market": "external",
       "shelf": "apps",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "platform-gateway",
@@ -1446,7 +1726,12 @@
       "market": "external",
       "shelf": "apps",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "platform-gateway",
@@ -1472,7 +1757,12 @@
       "market": "external",
       "shelf": "apps",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "platform-gateway",
@@ -1496,7 +1786,12 @@
       "market": "external",
       "shelf": "apps",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "platform-gateway",
@@ -1520,7 +1815,12 @@
       "market": "external",
       "shelf": "apps",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "platform-gateway",
@@ -1546,7 +1846,12 @@
       "market": "external",
       "shelf": "apps",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "platform-gateway",
@@ -1573,7 +1878,12 @@
       "market": "external",
       "shelf": "apps",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "platform-gateway",
@@ -1598,7 +1908,12 @@
       "market": "external",
       "shelf": "apps",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "platform-gateway",
@@ -1625,7 +1940,12 @@
       "market": "external",
       "shelf": "apps",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "platform-gateway",
@@ -1652,7 +1972,12 @@
       "market": "external",
       "shelf": "apps",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "platform-gateway",
@@ -1680,7 +2005,12 @@
       "market": "external",
       "shelf": "apps",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "platform-gateway",
@@ -1708,7 +2038,12 @@
       "market": "external",
       "shelf": "apps",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "platform-gateway",
@@ -1735,7 +2070,12 @@
       "market": "external",
       "shelf": "apps",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "platform-gateway",
@@ -1762,7 +2102,12 @@
       "market": "external",
       "shelf": "apps",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "platform-gateway",
@@ -1787,7 +2132,12 @@
       "market": "external",
       "shelf": "apps",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "platform-gateway",
@@ -1812,7 +2162,12 @@
       "market": "external",
       "shelf": "apps",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "platform-gateway",
@@ -1840,7 +2195,12 @@
       "market": "external",
       "shelf": "apps",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "platform-gateway",
@@ -1864,7 +2224,12 @@
       "market": "external",
       "shelf": "apps",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "platform-gateway",
@@ -1888,7 +2253,12 @@
       "market": "external",
       "shelf": "apps",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "platform-gateway",
@@ -1912,7 +2282,12 @@
       "market": "external",
       "shelf": "apps",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "platform-gateway",
@@ -1936,7 +2311,12 @@
       "market": "external",
       "shelf": "apps",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "platform-gateway",
@@ -1960,7 +2340,12 @@
       "market": "external",
       "shelf": "apps",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "platform-gateway",
@@ -1986,7 +2371,12 @@
       "market": "external",
       "shelf": "apps",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "platform-gateway",
@@ -2013,7 +2403,12 @@
       "market": "external",
       "shelf": "apps",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "platform-gateway",
@@ -2039,7 +2434,12 @@
       "market": "external",
       "shelf": "apps",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "platform-gateway",
@@ -2063,7 +2463,12 @@
       "market": "external",
       "shelf": "apps",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "platform-gateway",
@@ -2089,7 +2494,12 @@
       "market": "external",
       "shelf": "apps",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "platform-gateway",
@@ -2115,7 +2525,12 @@
       "market": "external",
       "shelf": "apps",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "platform-gateway",
@@ -2141,7 +2556,12 @@
       "market": "external",
       "shelf": "apps",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "platform-gateway",
@@ -2169,7 +2589,12 @@
       "market": "external",
       "shelf": "apps",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "platform-gateway",
@@ -2197,7 +2622,12 @@
       "market": "external",
       "shelf": "apps",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "platform-gateway",
@@ -2225,7 +2655,12 @@
       "market": "external",
       "shelf": "apps",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "platform-gateway",
@@ -2252,7 +2687,12 @@
       "market": "external",
       "shelf": "apps",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "platform-gateway",
@@ -2280,7 +2720,12 @@
       "market": "external",
       "shelf": "apps",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "platform-gateway",
@@ -2307,7 +2752,12 @@
       "market": "external",
       "shelf": "apps",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "platform-gateway",
@@ -2332,7 +2782,12 @@
       "market": "external",
       "shelf": "apps",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "platform-gateway",
@@ -2359,7 +2814,12 @@
       "market": "external",
       "shelf": "apps",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "platform-gateway",
@@ -2384,7 +2844,12 @@
       "market": "external",
       "shelf": "apps",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "platform-gateway",
@@ -2412,7 +2877,12 @@
       "market": "external",
       "shelf": "apps",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "platform-gateway",
@@ -2440,7 +2910,12 @@
       "market": "external",
       "shelf": "apps",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "platform-gateway",
@@ -2468,7 +2943,12 @@
       "market": "external",
       "shelf": "apps",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "platform-gateway",
@@ -2496,7 +2976,12 @@
       "market": "external",
       "shelf": "apps",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "platform-gateway",
@@ -2524,7 +3009,12 @@
       "market": "external",
       "shelf": "apps",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "platform-gateway",
@@ -2552,7 +3042,12 @@
       "market": "external",
       "shelf": "apps",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "platform-gateway",
@@ -2579,7 +3074,12 @@
       "market": "external",
       "shelf": "apps",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "platform-gateway",
@@ -2605,7 +3105,12 @@
       "market": "external",
       "shelf": "apps",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "platform-gateway",
@@ -2628,7 +3133,12 @@
       "market": "external",
       "shelf": "apps",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "platform-gateway",
@@ -2651,7 +3161,12 @@
       "market": "external",
       "shelf": "apps",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "platform-gateway",
@@ -2674,7 +3189,12 @@
       "market": "external",
       "shelf": "apps",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "platform-gateway",
@@ -2699,7 +3219,12 @@
       "market": "external",
       "shelf": "apps",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "platform-gateway",
@@ -2725,7 +3250,12 @@
       "market": "external",
       "shelf": "apps",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "platform-gateway",
@@ -2750,7 +3280,12 @@
       "market": "external",
       "shelf": "apps",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "platform-gateway",
@@ -2775,7 +3310,12 @@
       "market": "external",
       "shelf": "apps",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "platform-gateway",
@@ -2800,7 +3340,12 @@
       "market": "external",
       "shelf": "apps",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "platform-gateway",
@@ -2825,7 +3370,12 @@
       "market": "external",
       "shelf": "apps",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "platform-gateway",
@@ -2848,7 +3398,12 @@
       "market": "external",
       "shelf": "apps",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "platform-gateway",
@@ -2871,7 +3426,12 @@
       "market": "external",
       "shelf": "apps",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "platform-gateway",
@@ -2894,7 +3454,12 @@
       "market": "external",
       "shelf": "apps",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "platform-gateway",
@@ -2919,7 +3484,12 @@
       "market": "external",
       "shelf": "apps",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "platform-gateway",
@@ -2944,7 +3514,12 @@
       "market": "external",
       "shelf": "apps",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "platform-gateway",
@@ -2967,7 +3542,12 @@
       "market": "external",
       "shelf": "apps",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "platform-gateway",
@@ -2992,7 +3572,12 @@
       "market": "external",
       "shelf": "apps",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "platform-gateway",
@@ -3015,7 +3600,12 @@
       "market": "external",
       "shelf": "apps",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "platform-gateway",
@@ -3038,7 +3628,12 @@
       "market": "external",
       "shelf": "apps",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "platform-gateway",
@@ -3061,7 +3656,12 @@
       "market": "external",
       "shelf": "apps",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "platform-gateway",
@@ -3084,7 +3684,12 @@
       "market": "external",
       "shelf": "apps",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "platform-gateway",
@@ -3107,7 +3712,12 @@
       "market": "external",
       "shelf": "apps",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "platform-gateway",
@@ -3132,7 +3742,12 @@
       "market": "external",
       "shelf": "apps",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "platform-gateway",
@@ -3157,7 +3772,12 @@
       "market": "external",
       "shelf": "apps",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "platform-gateway",
@@ -3182,7 +3802,12 @@
       "market": "external",
       "shelf": "apps",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "platform-gateway",
@@ -3207,7 +3832,12 @@
       "market": "external",
       "shelf": "apps",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "platform-gateway",
@@ -3230,7 +3860,12 @@
       "market": "external",
       "shelf": "apps",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "platform-gateway",
@@ -3253,7 +3888,12 @@
       "market": "external",
       "shelf": "apps",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "platform-gateway",
@@ -3276,7 +3916,12 @@
       "market": "external",
       "shelf": "apps",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "platform-gateway",
@@ -3299,7 +3944,12 @@
       "market": "external",
       "shelf": "apps",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "platform-gateway",
@@ -3325,7 +3975,12 @@
       "market": "external",
       "shelf": "apps",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "platform-gateway",
@@ -3351,7 +4006,12 @@
       "market": "external",
       "shelf": "apps",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "platform-gateway",
@@ -3379,7 +4039,12 @@
       "market": "external",
       "shelf": "apps",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "platform-gateway",
@@ -3405,7 +4070,12 @@
       "market": "external",
       "shelf": "apps",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "platform-gateway",
@@ -3434,7 +4104,12 @@
       "market": "external",
       "shelf": "apps",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "platform-gateway",
@@ -3460,7 +4135,12 @@
       "market": "external",
       "shelf": "apps",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "platform-gateway",
@@ -3486,7 +4166,12 @@
       "market": "external",
       "shelf": "apps",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "platform-gateway",
@@ -3515,7 +4200,12 @@
       "market": "external",
       "shelf": "apps",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "platform-gateway",
@@ -3543,7 +4233,12 @@
       "market": "external",
       "shelf": "apps",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "platform-gateway",
@@ -3569,7 +4264,12 @@
       "market": "external",
       "shelf": "apps",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "platform-gateway",
@@ -3595,7 +4295,12 @@
       "market": "external",
       "shelf": "apps",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "platform-gateway",
@@ -3621,7 +4326,12 @@
       "market": "external",
       "shelf": "apps",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "platform-gateway",
@@ -3646,7 +4356,12 @@
       "market": "external",
       "shelf": "apps",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "platform-gateway",
@@ -3671,7 +4386,12 @@
       "market": "external",
       "shelf": "apps",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "platform-gateway",
@@ -3696,7 +4416,12 @@
       "market": "external",
       "shelf": "apps",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     }
   ]
 }

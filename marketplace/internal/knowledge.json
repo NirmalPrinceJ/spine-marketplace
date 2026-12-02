@@ -16,7 +16,12 @@
       "note": "Knowledge package name. Not published as a schema release.",
       "market": "internal",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "spine-catalog",
@@ -30,7 +35,12 @@
       "note": "Knowledge package name. Not published.",
       "market": "internal",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     }
   ]
 }

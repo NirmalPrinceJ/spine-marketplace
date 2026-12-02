@@ -16,7 +16,12 @@
       "note": "Platform accelerator listing. Readiness follows its connector requirements.",
       "market": "internal",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "platform-gateway",
@@ -32,7 +37,12 @@
       "note": "Platform accelerator listing. Readiness follows its connector requirements.",
       "market": "internal",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "platform-gateway",
@@ -48,7 +58,12 @@
       "note": "Platform accelerator listing. Readiness follows its connector requirements.",
       "market": "internal",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "platform-gateway",
@@ -64,7 +79,12 @@
       "note": "Platform accelerator listing. Readiness follows its connector requirements.",
       "market": "internal",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "platform-gateway",
@@ -77,7 +97,12 @@
       "note": "Platform accelerator listing. Readiness follows its connector requirements.",
       "market": "internal",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     }
   ]
 }

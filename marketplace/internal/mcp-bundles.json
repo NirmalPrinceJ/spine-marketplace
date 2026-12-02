@@ -17,7 +17,12 @@
       "note": "Gateway MCP bundle for connector-backed events.",
       "market": "internal",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "platform-gateway",
@@ -33,7 +38,12 @@
       "note": "Gateway MCP bundle for connector-backed events.",
       "market": "internal",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "platform-gateway",
@@ -49,7 +59,12 @@
       "note": "Gateway MCP bundle for connector-backed events.",
       "market": "internal",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "platform-gateway",
@@ -65,7 +80,12 @@
       "note": "Gateway MCP bundle for connector-backed events.",
       "market": "internal",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "platform-gateway",
@@ -81,7 +101,12 @@
       "note": "Gateway MCP bundle for connector-backed events.",
       "market": "internal",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "platform-gateway",
@@ -97,7 +122,12 @@
       "note": "Gateway MCP bundle for connector-backed events.",
       "market": "internal",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     }
   ]
 }

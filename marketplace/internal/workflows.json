@@ -17,7 +17,12 @@
       "note": "Native workflow name. Not an installed orchestration package.",
       "market": "internal",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "spine-catalog",
@@ -32,7 +37,12 @@
       "note": "Native workflow name. Not an installed orchestration package.",
       "market": "internal",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "spine-catalog",
@@ -60,7 +70,12 @@
       "note": "Use IW-Continuity Bridge to resume shared Work with the authorized context and the latest verified outcomes.",
       "market": "internal",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "spine-catalog",
@@ -82,7 +97,12 @@
       "note": "Resolve permitted context through the shared Spine Network MCP entry.",
       "market": "internal",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "spine-catalog",
@@ -106,7 +126,12 @@
       "verification": "Match scorecard figures to their source versions and confirm accepted follow-ups have owners and dates.",
       "market": "internal",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "spine-catalog",
@@ -130,7 +155,12 @@
       "verification": "Read back the decision version and confirm affected Work links and owner acknowledgments.",
       "market": "internal",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "spine-catalog",
@@ -155,7 +185,12 @@
       "verification": "Read back each adopted objective version and confirm it has an owner, a KPI and a target date.",
       "market": "internal",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "spine-catalog",
@@ -179,7 +214,12 @@
       "verification": "Compare adopted totals to the CRM snapshot and read back approved deal updates.",
       "market": "internal",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "spine-catalog",
@@ -203,7 +243,12 @@
       "verification": "Verify Account ID, originating Work ID and the receiving owner's acknowledgment.",
       "market": "internal",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "spine-catalog",
@@ -227,7 +272,12 @@
       "verification": "Confirm approved field changes are reflected on the CRM record with their evidence links.",
       "market": "internal",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "spine-catalog",
@@ -251,7 +301,12 @@
       "verification": "Confirm every next step has an owner and date and is visible on the linked opportunity.",
       "market": "internal",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "spine-catalog",
@@ -275,7 +330,12 @@
       "verification": "Recalculate reconciled totals from the authoritative source and confirm receipts for approved corrections.",
       "market": "internal",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "spine-catalog",
@@ -299,7 +359,12 @@
       "verification": "Read back the activated rule version and compare approved sample assignments to expected ownership.",
       "market": "internal",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "spine-catalog",
@@ -323,7 +388,12 @@
       "verification": "Re-run the reconciliation after corrections and confirm remaining differences are explained.",
       "market": "internal",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "spine-catalog",
@@ -347,7 +417,12 @@
       "verification": "Confirm each recovery action is reflected in billing and the register item is closed with evidence.",
       "market": "internal",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "spine-catalog",
@@ -371,7 +446,12 @@
       "verification": "Confirm the risk and approved actions on the same Account ID and read back the updated plan.",
       "market": "internal",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "spine-catalog",
@@ -395,7 +475,12 @@
       "verification": "Confirm dates, renewal terms and accepted next steps against the authorized account sources.",
       "market": "internal",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "spine-catalog",
@@ -420,7 +505,12 @@
       "verification": "Match the engineering receipt, Account ID and Work ID. Confirm the impact and any recovery claim against current telemetry.",
       "market": "internal",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "spine-catalog",
@@ -445,7 +535,12 @@
       "verification": "Confirm test results, approved exceptions and customer acceptance against the exact milestone version.",
       "market": "internal",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "spine-catalog",
@@ -469,7 +564,12 @@
       "verification": "Match every QBR metric to its source and confirm agreed goals are recorded in the success plan.",
       "market": "internal",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "spine-catalog",
@@ -493,7 +593,12 @@
       "verification": "Confirm the case receipt, queue assignment, active clock and accepted next action.",
       "market": "internal",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "spine-catalog",
@@ -517,7 +622,12 @@
       "verification": "Read back the source case status and verify the resolution evidence and any communication receipt.",
       "market": "internal",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "spine-catalog",
@@ -541,7 +651,12 @@
       "verification": "Confirm reassigned cases have new owners and check breach status at the SLA deadline.",
       "market": "internal",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "spine-catalog",
@@ -565,7 +680,12 @@
       "verification": "Match the provider's observed campaign, audience and published asset versions to the approved plan.",
       "market": "internal",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "spine-catalog",
@@ -589,7 +709,12 @@
       "verification": "Compare reported metrics to the approved attribution window and record any adopted change and its owner.",
       "market": "internal",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "spine-catalog",
@@ -613,7 +738,12 @@
       "verification": "Confirm routed leads appear in the CRM with owner, status and qualification evidence.",
       "market": "internal",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "spine-catalog",
@@ -637,7 +767,12 @@
       "verification": "Compare approved figures to source balances and confirm receipts for any posted adjustments.",
       "market": "internal",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "spine-catalog",
@@ -661,7 +796,12 @@
       "verification": "Verify the expected amount, currency and invoice status against the billing provider receipt and readback.",
       "market": "internal",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "spine-catalog",
@@ -685,7 +825,12 @@
       "verification": "Compare the forecast with actual balances at the next review and record the variance.",
       "market": "internal",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "spine-catalog",
@@ -709,7 +854,12 @@
       "verification": "Confirm each reminder was sent and track promised payments against receipts.",
       "market": "internal",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "spine-catalog",
@@ -733,7 +883,12 @@
       "verification": "Confirm the receiving owner, updated deadline and next checkpoint on the same Work ID.",
       "market": "internal",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "spine-catalog",
@@ -757,7 +912,12 @@
       "verification": "Read back the published version and check a representative case against the approved handoff and controls.",
       "market": "internal",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "spine-catalog",
@@ -781,7 +941,12 @@
       "verification": "Measure cycle time after the change against the recorded baseline.",
       "market": "internal",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "spine-catalog",
@@ -805,7 +970,12 @@
       "verification": "Confirm the roadmap decision version, affected Work IDs and any communicated commitments.",
       "market": "internal",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "spine-catalog",
@@ -829,7 +999,12 @@
       "verification": "Compare reported adoption to the approved measurement window and confirm owned follow-up Work.",
       "market": "internal",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "spine-catalog",
@@ -854,7 +1029,12 @@
       "verification": "Confirm every committed item links to adoption or feedback evidence and has an owner.",
       "market": "internal",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "spine-catalog",
@@ -878,7 +1058,12 @@
       "verification": "Match mitigation receipts to the incident and confirm sustained recovery from observed service telemetry.",
       "market": "internal",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "spine-catalog",
@@ -902,7 +1087,12 @@
       "verification": "Confirm deployed version, health indicators and acceptance results against the approved release plan.",
       "market": "internal",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "spine-catalog",
@@ -926,7 +1116,12 @@
       "verification": "Confirm changed dates and scope are reflected on the milestone and communicated to dependents.",
       "market": "internal",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "spine-catalog",
@@ -950,7 +1145,12 @@
       "verification": "Confirm each corrective action has an owner and due date and track it to closure.",
       "market": "internal",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "spine-catalog",
@@ -974,7 +1174,12 @@
       "verification": "Confirm the approved schedule and recruiting system receipts using permitted references.",
       "market": "internal",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "spine-catalog",
@@ -998,7 +1203,12 @@
       "verification": "Read back approved access and task statuses from the responsible source systems.",
       "market": "internal",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "spine-catalog",
@@ -1022,7 +1232,12 @@
       "verification": "Confirm opened roles match the approved plan and budget.",
       "market": "internal",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "spine-catalog",
@@ -1046,7 +1261,12 @@
       "verification": "Confirm every participant has a completed review by the deadline and outcomes were approved by People.",
       "market": "internal",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "spine-catalog",
@@ -1070,7 +1290,12 @@
       "verification": "Compare the approved and signed document versions and confirm the accepted obligations.",
       "market": "internal",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "spine-catalog",
@@ -1094,7 +1319,12 @@
       "verification": "Confirm evidence freshness and match the reviewed decision to the correct obligation or control version.",
       "market": "internal",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "spine-catalog",
@@ -1118,7 +1348,12 @@
       "verification": "Confirm each due obligation has a recorded decision and evidence before its deadline.",
       "market": "internal",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "spine-catalog",
@@ -1142,7 +1377,12 @@
       "verification": "Confirm the signed-in binding, granted scope and authorized readback for the selected account.",
       "market": "internal",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "spine-catalog",
@@ -1166,7 +1406,12 @@
       "verification": "Read back the same Work on the destination through Spine Network MCP and compare the scoped IW-Continuity references with Platform.",
       "market": "internal",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "spine-catalog",
@@ -1190,7 +1435,12 @@
       "verification": "Re-run the audit after changes and confirm the reported gaps are closed.",
       "market": "internal",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     },
     {
       "source": "spine-catalog",
@@ -1214,7 +1464,12 @@
       "verification": "Read back tenant settings after the change and confirm they match the approved request.",
       "market": "internal",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "developer",
+        "customer-zero",
+        "external-customer"
+      ]
     }
   ]
 }
