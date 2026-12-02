@@ -3,7 +3,7 @@ import { createHash } from "node:crypto";
 import { readFileSync } from "node:fs";
 import { join } from "node:path";
 import test from "node:test";
-import { buildLiveStatus, liveStatusPath } from "./live-status.mjs";
+import { buildLiveStatus, EVIDENCE_LEVELS, liveStatusPath, REQUIRED_LEVEL_BY_KIND } from "./live-status.mjs";
 import { readJson, root } from "./sources.mjs";
 
 const read = (path) => readJson(join(root, path));
@@ -17,89 +17,146 @@ const listings = [
   ...external.shelves.flatMap((shelf) => shelf.packages.map((pkg) => ({ ...pkg, market: "external" }))),
 ];
 
-test("every probe records an observed status and an expectation", () => {
+const proof = (overrides = {}) => ({
+  id: "p",
+  kind: "platform-endpoint",
+  url: "https://example.test",
+  expect: [200],
+  status: 200,
+  ok: true,
+  latencyMs: 1,
+  proves: "something observed",
+  covers: [],
+  level: 2,
+  ttlHours: 24,
+  expiresAt: new Date(Date.parse(proofs.checkedAt) + 24 * 3600_000).toISOString(),
+  ...overrides,
+});
+const doc = (probes, checkedAt = proofs.checkedAt) => ({
+  version: "spine-marketplace-live-proofs.v1",
+  checkedAt,
+  proofs: probes,
+  counts: {},
+});
+const pkg = (overrides = {}) => ({ id: "a", market: "internal", kind: "mcp", category: "MCP", ...overrides });
+
+test("every committed probe states its level, window and validated outcome", () => {
   assert.equal(proofs.version, "spine-marketplace-live-proofs.v1");
   assert.match(proofs.checkedAt, /^\d{4}-\d{2}-\d{2}T/u);
-  for (const proof of proofs.proofs) {
-    assert.match(proof.url, /^https:\/\//u, proof.id);
-    assert(Array.isArray(proof.expect) && proof.expect.length > 0, proof.id);
-    assert.equal(proof.ok, proof.expect.includes(proof.status), `${proof.id} ok flag disagrees with its status`);
-    assert.match(proof.proves, /^.{10,}$/u, `${proof.id} must state what it proves`);
-    if (proof.status === null) assert(proof.error, `${proof.id} has no status and no error`);
+  for (const probe of proofs.proofs) {
+    assert(EVIDENCE_LEVELS[probe.level], `${probe.id} has no evidence level`);
+    assert.equal(probe.ok, probe.expect.includes(probe.status), `${probe.id} ok flag disagrees with its status`);
+    assert(probe.ttlHours > 0, `${probe.id} has no expiry window`);
+    const expiry = Date.parse(probe.expiresAt) - Date.parse(proofs.checkedAt);
+    assert.equal(expiry, probe.ttlHours * 3600_000, `${probe.id} expiry does not match its window`);
+    assert.match(probe.proves, /^.{10,}$/u, `${probe.id} must state what it proves`);
   }
-  assert.equal(proofs.counts.passed, proofs.proofs.filter((p) => p.ok).length);
-  assert.equal(proofs.counts.failed, proofs.proofs.filter((p) => !p.ok).length);
 });
 
-test("a listing is installable only when a passing probe covers it", () => {
-  const covered = new Set(proofs.proofs.filter((p) => p.ok).flatMap((p) => p.covers));
+test("an mcp listing cannot be installed from tools/list alone", () => {
+  const discovery = buildLiveStatus({ proofs: doc([proof({ level: 3, covers: ["a"] })]), packages: [pkg()] });
+  assert.equal(discovery.assign.get("a").evidenceLevel, 3);
+  assert.deepEqual(discovery.assign.get("a").installableFor, []);
+  assert.equal(discovery.live.length, 0, "authentication is not execution");
+
+  const invoked = buildLiveStatus({ proofs: doc([proof({ level: 5, covers: ["a"] })]), packages: [pkg()] });
+  assert.deepEqual(invoked.assign.get("a").installableFor, ["development", "customer_zero", "external"]);
+  assert.equal(invoked.live.length, 1);
+});
+
+test("profile requirements gate below the kind requirement", () => {
+  const service = pkg({ id: "svc", kind: "service" });
+  const bound = buildLiveStatus({ proofs: doc([proof({ level: 4, covers: ["svc"] })]), packages: [service] });
+  assert.deepEqual(bound.assign.get("svc").installableFor, ["development", "customer_zero"], "external needs execution");
+  assert.equal(bound.counts.byProfile.external, 0);
+  assert.equal(bound.counts.byProfile.development, 1);
+
+  const authenticated = buildLiveStatus({ proofs: doc([proof({ level: 3, covers: ["svc"] })]), packages: [service] });
+  assert.deepEqual(authenticated.assign.get("svc").installableFor, [], "a service requires a bound tenant");
+});
+
+test("a drifted contract installs nothing and trust is never taken from the ok flag", () => {
+  const drifted = buildLiveStatus({
+    proofs: doc([proof({ level: 5, contractDrift: "contract lists 29, server listed 2", covers: ["a"] })]),
+    packages: [pkg()],
+  });
+  assert.equal(drifted.assign.get("a").evidenceLevel, 2, "drift caps evidence at deployed");
+  assert.deepEqual(drifted.assign.get("a").installableFor, []);
+  assert.deepEqual(drifted.live, []);
+
+  assert.throws(
+    () => buildLiveStatus({ proofs: doc([proof({ expect: [200], status: 503, ok: true })]), packages: [pkg()] }),
+    /disagrees with its own observation/,
+  );
+  assert.throws(
+    () => buildLiveStatus({ proofs: doc([proof({ ttlHours: undefined, expiresAt: undefined })]), packages: [pkg()] }),
+    /expiry window/,
+  );
+  assert.throws(
+    () => buildLiveStatus({ proofs: doc([proof({ level: 9 })]), packages: [pkg()] }),
+    /no valid level/,
+  );
+});
+
+test("expired evidence stops counting and is reported", () => {
+  const checkedAt = "2026-12-05T00:00:00.000Z";
+  const expired = proof({
+    level: 5,
+    covers: ["a"],
+    expiresAt: "2026-12-03T00:00:00.000Z",
+  });
+  const result = buildLiveStatus({ proofs: doc([expired], checkedAt), packages: [pkg()] });
+  assert.deepEqual(result.live, []);
+  assert.deepEqual(result.file.staleProofs, ["p"]);
+  assert.equal(result.counts.proofsStale, 1);
+});
+
+test("the gate refuses claims its evidence cannot support", () => {
+  assert.throws(
+    () => buildLiveStatus({ proofs: doc([proof({ covers: ["missing"] })]), packages: [pkg()] }),
+    /unknown listing/,
+  );
+  assert.throws(
+    () => buildLiveStatus({ proofs: doc([]), packages: [pkg()] }),
+    /at least one probe/,
+  );
+  assert.throws(
+    () => buildLiveStatus({ proofs: doc([proof()]), packages: [pkg({ liveState: "live" })] }),
+    /claims live without a passing proof/,
+  );
+  assert.throws(
+    () => buildLiveStatus({ proofs: doc([proof()]), packages: [pkg({ installable: true })] }),
+    /claims installable without evidence/,
+  );
+  assert.throws(
+    () => buildLiveStatus({ proofs: doc([proof()]), packages: [pkg({ kind: "unknown-kind" })] }),
+    /No evidence requirement for kind/,
+  );
+});
+
+test("the committed catalog matches the published gate", () => {
+  const byId = new Map(listings.map((listing) => [listing.id, listing]));
   for (const listing of listings) {
-    assert(["live", "catalog-only"].includes(listing.liveState), listing.id);
-    assert.equal(listing.installable, listing.liveState === "live", listing.id);
-    assert.equal(listing.liveState === "live", covered.has(listing.id), `${listing.id} disagrees with its evidence`);
+    assert.equal(typeof listing.evidenceLevel, "number", listing.id);
+    assert.equal(listing.installable, (listing.installableFor ?? []).length > 0, listing.id);
+    if (!listing.installable) assert.equal(listing.evidenceLevel, 1, `${listing.id} has evidence but is not installable`);
+    if (listing.installable) {
+      const required = Math.max(REQUIRED_LEVEL_BY_KIND[listing.kind] ?? 0, 3);
+      assert(listing.evidenceLevel >= required, listing.id);
+    }
   }
-  assert.deepEqual(status.live, [...covered].filter((id) => listings.some((l) => l.id === id)).sort());
-  assert.equal(status.counts.live, status.live.length);
-  assert.equal(status.counts.catalogOnly, listings.length - status.live.length);
-  assert.equal(status.counts.listings, listings.length);
-});
-
-test("the catalog manifest publishes the gate and its checksum", () => {
+  assert.deepEqual(status.live, listings.filter((l) => l.installable).map((l) => l.id).sort());
+  assert.equal(status.counts.listings, byId.size);
+  assert.equal(status.counts.live + status.counts.catalogOnly, byId.size);
+  assert.equal(status.evaluatedAt, proofs.checkedAt);
   assert.equal(catalog.liveStatus, liveStatusPath);
   assert.deepEqual(catalog.counts.liveStatus, {
     live: status.counts.live,
     catalogOnly: status.counts.catalogOnly,
     proofsPassed: proofs.counts.passed,
+    staleProofs: status.counts.proofsStale,
+    byProfile: status.counts.byProfile,
   });
   const digest = `sha256:${createHash("sha256").update(readFileSync(join(root, liveStatusPath), "utf8")).digest("hex")}`;
   assert.equal(catalog.provenance.artifacts.liveStatus, digest);
-  assert.equal(status.evidence, "marketplace/sources/live-proofs.json");
-  assert.equal(status.checkedAt, proofs.checkedAt);
-});
-
-test("the gate refuses evidence it cannot support", () => {
-  const packages = [
-    { id: "a", market: "internal", kind: "mcp", category: "MCP" },
-    { id: "b", market: "external", kind: "connector", category: "Apps" },
-  ];
-  const proof = (overrides = {}) => ({
-    id: "p", kind: "platform-endpoint", url: "https://example.test", expect: [200],
-    status: 200, ok: true, latencyMs: 1, proves: "something observed", covers: [], ...overrides,
-  });
-  const doc = (probes) => ({ version: "spine-marketplace-live-proofs.v1", checkedAt: proofs.checkedAt, proofs: probes, counts: {} });
-
-  const passed = buildLiveStatus({ proofs: doc([proof({ covers: ["a"] })]), packages });
-  assert.equal(passed.assign.get("a").liveState, "live");
-  assert.equal(passed.assign.get("b").liveState, "catalog-only");
-  assert.deepEqual(passed.live, ["a"]);
-
-  const failed = buildLiveStatus({ proofs: doc([proof({ status: 503, ok: false, covers: ["a"] })]), packages });
-  assert.equal(failed.assign.get("a").liveState, "catalog-only", "a failing probe must not install anything");
-  assert.deepEqual(failed.live, []);
-
-  assert.throws(() => buildLiveStatus({ proofs: doc([proof({ covers: ["missing"] })]), packages }), /unknown listing/);
-  assert.throws(
-    () => buildLiveStatus({ proofs: doc([]), packages }),
-    /at least one probe/,
-  );
-  assert.throws(
-    () => buildLiveStatus({ proofs: doc([proof()]), packages: [{ ...packages[0], liveState: "live" }] }),
-    /claims live without a passing proof/,
-  );
-  assert.throws(
-    () => buildLiveStatus({ proofs: doc([proof()]), packages: [{ ...packages[0], installable: true }] }),
-    /claims installable without a passing proof/,
-  );
-});
-
-test("no listing is published as installable while its capability is unproven", () => {
-  // The catalog currently has zero bound proofs. This test documents that state
-  // rather than asserting it stays empty: it fails loudly once a listing claims
-  // live without evidence reaching the manifest.
-  const claimed = listings.filter((listing) => listing.installable || listing.liveState === "live").map((l) => l.id);
-  assert.deepEqual(claimed.sort(), status.live);
-  for (const id of claimed) {
-    const listing = listings.find((l) => l.id === id);
-    assert(Array.isArray(listing.liveProofs) && listing.liveProofs.length > 0, `${id} is live with no proof reference`);
-  }
 });

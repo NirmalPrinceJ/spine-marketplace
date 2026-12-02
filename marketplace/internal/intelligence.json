@@ -23,7 +23,8 @@
         "external"
       ],
       "liveState": "catalog-only",
-      "installable": false
+      "installable": false,
+      "evidenceLevel": 1
     }
   ]
 }

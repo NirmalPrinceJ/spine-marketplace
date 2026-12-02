@@ -23,7 +23,8 @@
         "external"
       ],
       "liveState": "catalog-only",
-      "installable": false
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "platform-gateway",
@@ -46,7 +47,8 @@
         "external"
       ],
       "liveState": "catalog-only",
-      "installable": false
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "platform-gateway",
@@ -69,7 +71,8 @@
         "external"
       ],
       "liveState": "catalog-only",
-      "installable": false
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "platform-gateway",
@@ -92,7 +95,8 @@
         "external"
       ],
       "liveState": "catalog-only",
-      "installable": false
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "platform-gateway",
@@ -112,7 +116,8 @@
         "external"
       ],
       "liveState": "catalog-only",
-      "installable": false
+      "installable": false,
+      "evidenceLevel": 1
     }
   ]
 }

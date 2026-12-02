@@ -38,13 +38,29 @@ Profiles decide what is discoverable. One Auth and Platform still decide install
 
 ## Live evidence and the installation gate
 
-A listing is discoverable until a real request proves the capability behind it. `npm run probe:live` makes one unauthenticated request per target, records the observed status, latency and what that observation proves in [the live proofs](marketplace/sources/live-proofs.json), and never converts a failure into a pass.
+Publication is not evidence, reachability is not installation, and `tools/list` is not execution. Every claim here is one of six levels, and a listing is installable only when its bound evidence reaches the level its kind requires for the audience asking.
 
-- [Live status](marketplace/live-status.json) lists only the listings whose passing proof is bound to them. Everything else is `catalog-only`: visible, not installable.
-- Every listing carries `liveState` and `installable`. `installable` is true only when a passing proof covers that exact listing, and `liveProofs` names the evidence.
-- The build refuses a listing that claims `liveState: "live"` or `installable: true` without a passing proof, and refuses a proof that covers an unknown listing. A 401 on the MCP endpoint is recorded as a pass with the note that it proves deployment and an auth challenge, not an authorized tool call.
+| Level | Claim | What establishes it |
+| --- | --- | --- |
+| 1 | Discovered | The listing exists in a registry or source |
+| 2 | Deployed | A runtime endpoint responded |
+| 3 | Authenticated | A credentialed client completed a handshake |
+| 4 | Bound | A tenant, host or provider binding was verified |
+| 5 | Executable | An authorized operation actually completed |
+| 6 | Operationally verified | The result was read back, reconciled and isolated |
 
-Current evidence: 9 of 9 probes pass — Gateway health and catalog, Spine Network MCP (401 challenge), the authorization server, the identity issuer, and the marketing, Platform, Workbench and Account Success surfaces. No catalog listing has a bound proof yet, so the catalog is 598 discoverable and 0 installable. Bringing a capability live means adding its probe to [the probe targets](scripts/probe-live.mjs) with a `covers` entry, running the probe, and committing the evidence.
+`npm run probe:live` makes one request per target and records what it observed: URL, expected and observed status, latency, evidence level, expiry window and a sentence naming what that observation does and does not prove. It never converts a failure into a pass.
+
+- Required level by kind lives in [the gate](scripts/live-status.mjs): `mcp`, `connector`, `agent`, `workflow` and `capability` need **5**; `service` and `plugin` need **4**; `package` and `skill` need **3**. Required level by audience: `development` **3**, `customer_zero` **4**, `external` **5**. A listing is installable for a profile only when its evidence clears both.
+- Each listing carries `evidenceLevel`, `liveState`, `installable` and, when earned, `installableFor` and `liveProofs`. [Live status](marketplace/live-status.json) publishes the installable set, the per-profile counts and any stale proofs.
+- Evidence expires. Every probe records `ttlHours` and `expiresAt`; the gate drops expired evidence from coverage and reports it in `staleProofs`, and `probe:live:check` exits non-zero once anything has expired.
+- A drifted contract installs nothing for anyone: a proof that records contract drift is capped at level 2.
+- The build never trusts a committed `ok` flag; it recomputes the outcome from the observation and fails when the two disagree. It also refuses a listing that claims `live` or `installable` without evidence, and a proof that covers an unknown listing.
+- The probe never runs inside `npm test`, so the gate stays deterministic offline. Readiness is published as of the evidence timestamp, not the machine clock.
+
+Current state: 9 targets pass at level 2 — Gateway health and catalog, the MCP endpoint's 401 challenge, the authorization server, the identity issuer, and the marketing, Platform, Workbench and Account Success surfaces. No listing has bound evidence, so **598 listings are discoverable and 0 are installable**. The first listing to move will be `spine-tools-mcp`, and only with level 5 evidence: an authorized `tools/list` reaches level 3 and is deliberately not enough.
+
+An authenticated proof needs a credential this repository must never hold. `npm run token:mcp` runs the interactive PKCE consent flow and prints a token to stdout; `SPINE_MCP_TOKEN=<token> npm run probe:live` records the evidence.
 
 ## Domain skills and workflows
 

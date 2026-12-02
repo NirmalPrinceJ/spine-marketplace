@@ -1,8 +1,9 @@
 {
   "version": "spine-marketplace-live-proofs.v1",
   "note": "Observed results from real requests. A passing probe proves only the behavior named in `proves`. It is not an installation, an authorization, a tenant binding or a verified business outcome.",
-  "checkedAt": "2026-12-02T09:08:11.738Z",
-  "endpoint": "GET, no credentials, redirects not followed",
+  "checkedAt": "2026-12-02T09:19:19.622Z",
+  "endpoint": "GET for reachability targets, POST JSON-RPC for the MCP handshake; redirects not followed",
+  "authenticatedProbe": false,
   "proofs": [
     {
       "id": "gateway-health",
@@ -13,9 +14,12 @@
       ],
       "status": 200,
       "ok": true,
-      "latencyMs": 392,
+      "latencyMs": 337,
       "proves": "The Platform Gateway is deployed and answering.",
-      "covers": []
+      "covers": [],
+      "level": 2,
+      "ttlHours": 24,
+      "expiresAt": "2026-12-03T09:19:19.622Z"
     },
     {
       "id": "gateway-catalog",
@@ -26,9 +30,12 @@
       ],
       "status": 200,
       "ok": true,
-      "latencyMs": 35,
+      "latencyMs": 29,
       "proves": "The public connector catalog is served by the deployed Gateway.",
-      "covers": []
+      "covers": [],
+      "level": 2,
+      "ttlHours": 24,
+      "expiresAt": "2026-12-03T09:19:19.622Z"
     },
     {
       "id": "mcp-endpoint",
@@ -39,9 +46,12 @@
       ],
       "status": 401,
       "ok": true,
-      "latencyMs": 209,
+      "latencyMs": 238,
       "proves": "Spine Network MCP is deployed and challenges unauthenticated calls. It does not prove an authorized tool call.",
-      "covers": []
+      "covers": [],
+      "level": 2,
+      "ttlHours": 24,
+      "expiresAt": "2026-12-03T09:19:19.622Z"
     },
     {
       "id": "auth-server",
@@ -52,9 +62,12 @@
       ],
       "status": 200,
       "ok": true,
-      "latencyMs": 229,
+      "latencyMs": 248,
       "proves": "The MCP authorization server publishes metadata.",
-      "covers": []
+      "covers": [],
+      "level": 2,
+      "ttlHours": 168,
+      "expiresAt": "2026-12-09T09:19:19.622Z"
     },
     {
       "id": "clerk-issuer",
@@ -65,9 +78,12 @@
       ],
       "status": 200,
       "ok": true,
-      "latencyMs": 137,
+      "latencyMs": 108,
       "proves": "The identity issuer publishes OIDC discovery. It does not prove a consented user.",
-      "covers": []
+      "covers": [],
+      "level": 2,
+      "ttlHours": 168,
+      "expiresAt": "2026-12-09T09:19:19.622Z"
     },
     {
       "id": "surface-marketing",
@@ -78,9 +94,12 @@
       ],
       "status": 200,
       "ok": true,
-      "latencyMs": 564,
+      "latencyMs": 704,
       "proves": "The public marketing surface responds.",
-      "covers": []
+      "covers": [],
+      "level": 2,
+      "ttlHours": 24,
+      "expiresAt": "2026-12-03T09:19:19.622Z"
     },
     {
       "id": "surface-platform",
@@ -91,9 +110,12 @@
       ],
       "status": 200,
       "ok": true,
-      "latencyMs": 310,
+      "latencyMs": 113,
       "proves": "The customer Platform surface responds.",
-      "covers": []
+      "covers": [],
+      "level": 2,
+      "ttlHours": 24,
+      "expiresAt": "2026-12-03T09:19:19.622Z"
     },
     {
       "id": "surface-workbench",
@@ -106,9 +128,12 @@
       ],
       "status": 307,
       "ok": true,
-      "latencyMs": 702,
+      "latencyMs": 755,
       "proves": "The Workbench surface responds. A redirect proves the host is served, not that a session exists.",
-      "covers": []
+      "covers": [],
+      "level": 2,
+      "ttlHours": 24,
+      "expiresAt": "2026-12-03T09:19:19.622Z"
     },
     {
       "id": "surface-account-success",
@@ -119,9 +144,12 @@
       ],
       "status": 200,
       "ok": true,
-      "latencyMs": 79,
+      "latencyMs": 93,
       "proves": "The Account Success surface responds.",
-      "covers": []
+      "covers": [],
+      "level": 2,
+      "ttlHours": 24,
+      "expiresAt": "2026-12-03T09:19:19.622Z"
     }
   ],
   "counts": {

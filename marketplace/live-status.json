@@ -3,15 +3,48 @@
   "published": true,
   "delivery": "catalog-projection",
   "evidence": "marketplace/sources/live-proofs.json",
-  "checkedAt": "2026-12-02T09:08:11.738Z",
-  "note": "Installable means a passing live probe is bound to this listing. Every listing not named in `live` is catalog-only: discoverable, not installable. Neither state grants authorization or proves an execution outcome.",
+  "evaluatedAt": "2026-12-02T09:19:19.622Z",
+  "levels": {
+    "1": "discovered",
+    "2": "deployed",
+    "3": "authenticated",
+    "4": "bound",
+    "5": "executable",
+    "6": "operationally-verified"
+  },
+  "requirements": {
+    "byKind": {
+      "mcp": 5,
+      "connector": 5,
+      "agent": 5,
+      "workflow": 5,
+      "capability": 5,
+      "service": 4,
+      "plugin": 4,
+      "package": 3,
+      "skill": 3
+    },
+    "byProfile": {
+      "development": 3,
+      "customer_zero": 4,
+      "external": 5
+    }
+  },
+  "note": "Installable means the bound evidence reaches the level this listing kind requires for that audience. Discovery, deployment and authentication are not installation, and none of these levels is an authorization or a business outcome.",
+  "staleProofs": [],
   "counts": {
     "proofs": 9,
     "proofsPassed": 9,
     "proofsFailed": 0,
+    "proofsStale": 0,
     "listings": 598,
     "live": 0,
-    "catalogOnly": 598
+    "catalogOnly": 598,
+    "byProfile": {
+      "development": 0,
+      "customer_zero": 0,
+      "external": 0
+    }
   },
   "live": []
 }

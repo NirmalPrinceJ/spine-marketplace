@@ -16,6 +16,8 @@ const TIMEOUT_MS = 12000;
 export const LIVE_TARGETS = [
   {
     id: "gateway-health",
+    level: 2,
+    ttlHours: 24,
     kind: "platform-endpoint",
     url: "https://gateway.spineworkspace.com/health",
     expect: [200],
@@ -24,6 +26,8 @@ export const LIVE_TARGETS = [
   },
   {
     id: "gateway-catalog",
+    level: 2,
+    ttlHours: 24,
     kind: "platform-endpoint",
     url: "https://gateway.spineworkspace.com/api/v1/connectors/catalog",
     expect: [200],
@@ -32,6 +36,8 @@ export const LIVE_TARGETS = [
   },
   {
     id: "mcp-endpoint",
+    level: 2,
+    ttlHours: 24,
     kind: "protected-endpoint",
     url: "https://mcp.spineworkspace.com/mcp",
     expect: [401],
@@ -40,6 +46,8 @@ export const LIVE_TARGETS = [
   },
   {
     id: "auth-server",
+    level: 2,
+    ttlHours: 168,
     kind: "platform-endpoint",
     url: "https://auth.spineworkspace.com/.well-known/oauth-authorization-server",
     expect: [200],
@@ -48,6 +56,8 @@ export const LIVE_TARGETS = [
   },
   {
     id: "clerk-issuer",
+    level: 2,
+    ttlHours: 168,
     kind: "identity-issuer",
     url: "https://clerk.spineworkspace.com/.well-known/openid-configuration",
     expect: [200],
@@ -56,6 +66,8 @@ export const LIVE_TARGETS = [
   },
   {
     id: "surface-marketing",
+    level: 2,
+    ttlHours: 24,
     kind: "surface",
     url: "https://spineworkspace.com",
     expect: [200],
@@ -64,6 +76,8 @@ export const LIVE_TARGETS = [
   },
   {
     id: "surface-platform",
+    level: 2,
+    ttlHours: 24,
     kind: "surface",
     url: "https://platform.spineworkspace.com",
     expect: [200],
@@ -72,6 +86,8 @@ export const LIVE_TARGETS = [
   },
   {
     id: "surface-workbench",
+    level: 2,
+    ttlHours: 24,
     kind: "surface",
     url: "https://app.spineworkspace.com",
     expect: [200, 307, 302],
@@ -80,6 +96,8 @@ export const LIVE_TARGETS = [
   },
   {
     id: "surface-account-success",
+    level: 2,
+    ttlHours: 24,
     kind: "surface",
     url: "https://cs.spineworkspace.com",
     expect: [200],
@@ -105,6 +123,8 @@ async function probe(target) {
       latencyMs: Date.now() - started,
       proves: target.proves,
       covers: target.covers,
+      level: target.level,
+      ttlHours: target.ttlHours,
     };
   } catch (error) {
     return {
@@ -117,6 +137,8 @@ async function probe(target) {
       latencyMs: Date.now() - started,
       proves: target.proves,
       covers: target.covers,
+      level: target.level,
+      ttlHours: target.ttlHours,
       error: String(error?.name === "AbortError" ? `timeout after ${TIMEOUT_MS}ms` : error?.message ?? error),
     };
   } finally {
@@ -126,6 +148,10 @@ async function probe(target) {
 
 const results = [];
 for (const target of LIVE_TARGETS) results.push(await probe(target));
+const stampExpiry = (proof, from) => ({
+  ...proof,
+  expiresAt: new Date(new Date(from).getTime() + proof.ttlHours * 3600_000).toISOString(),
+});
 
 // The authorized handshake needs a credential this repository must not hold.
 // With a token it runs; without one the previously committed evidence is kept
@@ -149,6 +175,7 @@ if (token) {
 }
 
 const checkedAt = new Date().toISOString();
+for (const proof of results) Object.assign(proof, stampExpiry(proof, checkedAt));
 const document = {
   version: "spine-marketplace-live-proofs.v1",
   note: "Observed results from real requests. A passing probe proves only the behavior named in `proves`. It is not an installation, an authorization, a tenant binding or a verified business outcome.",
@@ -171,10 +198,13 @@ if (process.argv.includes("--check")) {
   const before = new Map(committed.proofs.map((p) => [p.id, `${p.status}/${p.ok}`]));
   const after = new Map(results.map((p) => [p.id, `${p.status}/${p.ok}`]));
   const moved = [...after].filter(([id, state]) => before.get(id) !== state);
-  if (moved.length === 0) {
-    console.log(`Live proofs unchanged: ${document.counts.passed}/${document.counts.targets} passing.`);
+  const now = Date.now();
+  const expired = committed.proofs.filter((proof) => new Date(proof.expiresAt).getTime() <= now);
+  if (moved.length === 0 && expired.length === 0) {
+    console.log(`Live proofs unchanged: ${document.counts.passed}/${document.counts.targets} passing, none expired.`);
   } else {
     for (const [id, state] of moved) console.log(`Changed ${id}: ${before.get(id) ?? "absent"} -> ${state}`);
+    for (const proof of expired) console.log(`Expired ${proof.id} at ${proof.expiresAt}: refresh the evidence.`);
     process.exitCode = 1;
   }
 } else {

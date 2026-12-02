@@ -33,9 +33,11 @@ A projection is discovery scope only. It does not grant installation, authorizat
 
 ## Installable versus discoverable
 
-`liveState: "catalog-only"` with `installable: false` is the default for every listing. Only a listing whose passing proof is bound to it becomes `live` and installable, and `liveProofs` names that evidence. Read [live-status.json](marketplace/live-status.json) for the current set; treat any id absent from `live` as not installable regardless of what a screen renders.
+`liveState: "catalog-only"` with `installable: false` and `evidenceLevel: 1` is the default for every listing. A listing becomes installable for a profile only when its bound evidence reaches both the level its kind requires and the level that profile requires — then `installableFor` names the audiences and `liveProofs` names the evidence.
 
-Never derive installation from `published`, from a route badge, or from a green probe that covers a different listing than the one being installed.
+Levels: 1 discovered, 2 deployed, 3 authenticated, 4 bound, 5 executable, 6 operationally verified. An authorized handshake is level 3 and installs nothing; a completed authorized operation is level 5. Evidence expires, and expired evidence stops counting.
+
+Never derive installation from `published`, from a route badge, from `tools/list`, or from a probe that covers a different listing than the one being installed. Check `installableFor` against the audience you resolved server-side; a listing that is installable for `development` is not installable for `external`.
 
 ## Integration boundaries
 

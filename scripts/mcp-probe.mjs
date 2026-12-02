@@ -67,7 +67,15 @@ function makeTransport(fetchImpl) {
  * A credential is never echoed into the record.
  */
 export async function probeAuthorizedMcp({ token, contractToolCount, fetchImpl = globalThis.fetch } = {}) {
-  const base = { id: "spine-tools-authorized", kind: "authenticated-mcp", url: ENDPOINT, expect: [200] };
+  const ttlHours = 24;
+  const issuedAt = new Date();
+  const expiresAt = new Date(issuedAt.getTime() + ttlHours * 3600_000).toISOString();
+  // tools/list proves authentication and discovery. It is not a bound tenant
+  // and it is not an invocation, so this probe can never reach level 4 or 5.
+  const base = {
+    id: "spine-tools-authorized", kind: "authenticated-mcp", url: ENDPOINT, expect: [200],
+    level: 3, ttlHours, expiresAt,
+  };
 
   if (!token) {
     return {

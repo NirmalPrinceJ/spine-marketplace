@@ -18,12 +18,12 @@
   },
   "provenance": {
     "algorithm": "sha256",
-    "catalogChecksum": "sha256:b03602175f476271a84e88590a2c0c2068acfa356a78407be3870a2edbc06120",
+    "catalogChecksum": "sha256:d8937f66c9d0fc3d2f776d5d27c29036e439515ba53cb837024305c185b41d7b",
     "gatewaySource": "https://gateway.spineworkspace.com/api/v1/connectors/catalog",
     "mcpRevision": "f9cd42b622a6b75c3e6a73a72c94dbff0c18e7ce",
     "artifacts": {
-      "external": "sha256:a46c0583b1ff84e86e3020fe0048d4c3415f6540f1762a9f4a9a5863f6b1e2d3",
-      "internal": "sha256:e04f5b7d2998ca7e11cfa489268caccb09b6bdbeb412d15267a63b402936cd9c",
+      "external": "sha256:4c8c2fb16b46ac7242bb43316691a8b716bf9d53ab5893daf1916e6d8b638d38",
+      "internal": "sha256:c684fb29eeea5a0566804e85d0e945540f6c2912d4e6d2f85dcec62cd2695dbe",
       "distribution": "sha256:8ffc55f919849af5724a492435c482251ec0e202a0fe3e45cd696ea282176aea",
       "domainPacks": "sha256:4e2cada384da1f3f43b1f79b02159dd6b60170d8470154aab201a7cfdccb6a49",
       "claudeMarketplace": "sha256:36121526a780af9e6e11a7051672f23789f0361e3c001db9dc4d9c15a2c13b33",
@@ -31,8 +31,8 @@
       "profilesDevelopment": "sha256:d5f677448e999c8f83a4b0a578520ad92e3c731411b0a933eefd3c23d1cf6fdc",
       "profilesCustomerZero": "sha256:6ddbc0c2a3bf29b93cfce0b35d6b456a987995b780256538375c49ec19600624",
       "profilesExternal": "sha256:4738de852f6c43658820b5f565eafe94c6a9aea3011dcdc5eb25f287c69a86e6",
-      "liveStatus": "sha256:aa6603b4e359983ce243de0261196b4443e6039ab32010f8cf44269057cacc9f",
-      "schema": "sha256:24101ff32ef871d8c287309347b4a70d877236de7757a8b08b3a58c2cb006d02"
+      "liveStatus": "sha256:3ceeed39297e56034a6a7c520f0232ba39cf217286fbdf9d41e5b7fa6507c6ea",
+      "schema": "sha256:1d74c64a378a9824e4f0eb12af4727482f769fc82fd30fb228acdd82fa66c31e"
     }
   },
   "gateway": {
@@ -64,7 +64,13 @@
     "liveStatus": {
       "live": 0,
       "catalogOnly": 598,
-      "proofsPassed": 9
+      "proofsPassed": 9,
+      "staleProofs": 0,
+      "byProfile": {
+        "development": 0,
+        "customer_zero": 0,
+        "external": 0
+      }
     }
   },
   "note": "Public discovery and distribution. Installation, connection, and authorization live in Platform."

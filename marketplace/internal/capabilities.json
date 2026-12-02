@@ -19,7 +19,8 @@
         "external"
       ],
       "liveState": "catalog-only",
-      "installable": false
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "public-mcp-contract",
@@ -37,7 +38,8 @@
         "external"
       ],
       "liveState": "catalog-only",
-      "installable": false
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "public-mcp-contract",
@@ -55,7 +57,8 @@
         "external"
       ],
       "liveState": "catalog-only",
-      "installable": false
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "public-mcp-contract",
@@ -73,7 +76,8 @@
         "external"
       ],
       "liveState": "catalog-only",
-      "installable": false
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "public-mcp-contract",
@@ -91,7 +95,8 @@
         "external"
       ],
       "liveState": "catalog-only",
-      "installable": false
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "public-mcp-contract",
@@ -109,7 +114,8 @@
         "external"
       ],
       "liveState": "catalog-only",
-      "installable": false
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "public-mcp-contract",
@@ -127,7 +133,8 @@
         "external"
       ],
       "liveState": "catalog-only",
-      "installable": false
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "public-mcp-contract",
@@ -145,7 +152,8 @@
         "external"
       ],
       "liveState": "catalog-only",
-      "installable": false
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "public-mcp-contract",
@@ -163,7 +171,8 @@
         "external"
       ],
       "liveState": "catalog-only",
-      "installable": false
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "public-mcp-contract",
@@ -181,7 +190,8 @@
         "external"
       ],
       "liveState": "catalog-only",
-      "installable": false
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "public-mcp-contract",
@@ -199,7 +209,8 @@
         "external"
       ],
       "liveState": "catalog-only",
-      "installable": false
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "public-mcp-contract",
@@ -217,7 +228,8 @@
         "external"
       ],
       "liveState": "catalog-only",
-      "installable": false
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "public-mcp-contract",
@@ -235,7 +247,8 @@
         "external"
       ],
       "liveState": "catalog-only",
-      "installable": false
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "public-mcp-contract",
@@ -253,7 +266,8 @@
         "external"
       ],
       "liveState": "catalog-only",
-      "installable": false
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "public-mcp-contract",
@@ -271,7 +285,8 @@
         "external"
       ],
       "liveState": "catalog-only",
-      "installable": false
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "public-mcp-contract",
@@ -289,7 +304,8 @@
         "external"
       ],
       "liveState": "catalog-only",
-      "installable": false
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "public-mcp-contract",
@@ -307,7 +323,8 @@
         "external"
       ],
       "liveState": "catalog-only",
-      "installable": false
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "public-mcp-contract",
@@ -325,7 +342,8 @@
         "external"
       ],
       "liveState": "catalog-only",
-      "installable": false
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "public-mcp-contract",
@@ -343,7 +361,8 @@
         "external"
       ],
       "liveState": "catalog-only",
-      "installable": false
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "public-mcp-contract",
@@ -361,7 +380,8 @@
         "external"
       ],
       "liveState": "catalog-only",
-      "installable": false
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "public-mcp-contract",
@@ -379,7 +399,8 @@
         "external"
       ],
       "liveState": "catalog-only",
-      "installable": false
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "public-mcp-contract",
@@ -397,7 +418,8 @@
         "external"
       ],
       "liveState": "catalog-only",
-      "installable": false
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "public-mcp-contract",
@@ -415,7 +437,8 @@
         "external"
       ],
       "liveState": "catalog-only",
-      "installable": false
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "public-mcp-contract",
@@ -433,7 +456,8 @@
         "external"
       ],
       "liveState": "catalog-only",
-      "installable": false
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "public-mcp-contract",
@@ -451,7 +475,8 @@
         "external"
       ],
       "liveState": "catalog-only",
-      "installable": false
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "public-mcp-contract",
@@ -469,7 +494,8 @@
         "external"
       ],
       "liveState": "catalog-only",
-      "installable": false
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "public-mcp-contract",
@@ -487,7 +513,8 @@
         "external"
       ],
       "liveState": "catalog-only",
-      "installable": false
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "public-mcp-contract",
@@ -505,7 +532,8 @@
         "external"
       ],
       "liveState": "catalog-only",
-      "installable": false
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "public-mcp-contract",
@@ -523,7 +551,8 @@
         "external"
       ],
       "liveState": "catalog-only",
-      "installable": false
+      "installable": false,
+      "evidenceLevel": 1
     }
   ]
 }

@@ -124,6 +124,8 @@ for (const group of [...externalShelves, ...internalGroups]) {
     const state = liveness.assign.get(pkg.id);
     pkg.liveState = state.liveState;
     pkg.installable = state.installable;
+    pkg.evidenceLevel = state.evidenceLevel;
+    if (state.installableFor.length > 0) pkg.installableFor = state.installableFor;
     if (state.liveProofs.length > 0) pkg.liveProofs = state.liveProofs;
   }
   group.packages = group.entries.map(compact);
@@ -229,7 +231,13 @@ files.set("marketplace/catalog.json", json({
     domainWorkflows: domainPacks.workflows.length,
     claudePlugins: claudeMarketplace.plugins.length,
     profiles: consumption.counts,
-    liveStatus: { live: liveness.counts.live, catalogOnly: liveness.counts.catalogOnly, proofsPassed: liveness.counts.proofsPassed },
+    liveStatus: {
+      live: liveness.counts.live,
+      catalogOnly: liveness.counts.catalogOnly,
+      proofsPassed: liveness.counts.proofsPassed,
+      staleProofs: liveness.counts.proofsStale,
+      byProfile: liveness.counts.byProfile,
+    },
   },
   note: "Public discovery and distribution. Installation, connection, and authorization live in Platform.",
 }));
@@ -293,7 +301,8 @@ function generateGroup(market, group) {
 function compact(pkg) {
   const keys = [
     "id", "name", "kind", "published", "connected", "source", "platformId", "aliases", "domainSlug",
-    "domainId", "surfaceSlug", "delivery", "profiles", "liveState", "installable", "liveProofs",
+    "domainId", "surfaceSlug", "delivery", "profiles", "liveState", "installable", "installableFor",
+    "evidenceLevel", "liveProofs",
     "routes", "availability", "liveRead", "hostMarketplaceSubmitted", "distribution",
   ];
   return Object.fromEntries(keys.filter((key) => key in pkg).map((key) => [key, pkg[key]]));

@@ -3,86 +3,332 @@
   "title": "Marketplace package detail",
   "type": "object",
   "additionalProperties": false,
-  "dependentRequired": {"surfaceSlug": ["domainId"]},
-  "required": ["id", "name", "kind", "market", "category", "note", "published", "connected", "source"],
+  "dependentRequired": {
+    "surfaceSlug": [
+      "domainId"
+    ]
+  },
+  "required": [
+    "id",
+    "name",
+    "kind",
+    "market",
+    "category",
+    "note",
+    "published",
+    "connected",
+    "source"
+  ],
   "$defs": {
-    "id": {"type": "string", "pattern": "^[a-z0-9][a-z0-9_-]*$"},
-    "strings": {"type": "array", "items": {"type": "string", "minLength": 1}},
-    "ids": {"type": "array", "uniqueItems": true, "items": {"$ref": "#/$defs/id"}},
-    "references": {"type": "array", "minItems": 1, "uniqueItems": true, "items": {"$ref": "#/$defs/id"}},
-    "text": {"type": "string", "minLength": 1}
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9_-]*$"
+    },
+    "strings": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "ids": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "$ref": "#/$defs/id"
+      }
+    },
+    "references": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "$ref": "#/$defs/id"
+      }
+    },
+    "text": {
+      "type": "string",
+      "minLength": 1
+    }
   },
   "properties": {
-    "id": {"$ref": "#/$defs/id"},
-    "name": {"type": "string", "minLength": 1},
-    "kind": {"enum": ["connector", "plugin", "service", "agent", "skill", "capability", "workflow", "package", "mcp"]},
-    "market": {"enum": ["internal", "external"]},
-    "category": {"type": "string", "minLength": 1},
-    "shelf": {"$ref": "#/$defs/id"},
-    "note": {"type": "string", "minLength": 1},
-    "source": {"enum": ["platform-gateway", "spine-catalog", "public-mcp-contract"]},
-    "published": {"const": true},
-    "connected": {"const": false},
-    "liveRead": {"type": "boolean"},
-    "hostMarketplaceSubmitted": {"const": false},
-    "platformId": {"$ref": "#/$defs/id"},
-    "domainSlug": {"$ref": "#/$defs/id"},
-    "domainId": {"$ref": "#/$defs/id"},
-    "surfaceSlug": {"$ref": "#/$defs/id"},
-    "delivery": {"const": "catalog-template"},
-    "liveState": {"enum": ["live", "catalog-only"]},
-    "installable": {"type": "boolean"},
-    "liveProofs": {"$ref": "#/$defs/ids"},
+    "id": {
+      "$ref": "#/$defs/id"
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1
+    },
+    "kind": {
+      "enum": [
+        "connector",
+        "plugin",
+        "service",
+        "agent",
+        "skill",
+        "capability",
+        "workflow",
+        "package",
+        "mcp"
+      ]
+    },
+    "market": {
+      "enum": [
+        "internal",
+        "external"
+      ]
+    },
+    "category": {
+      "type": "string",
+      "minLength": 1
+    },
+    "shelf": {
+      "$ref": "#/$defs/id"
+    },
+    "note": {
+      "type": "string",
+      "minLength": 1
+    },
+    "source": {
+      "enum": [
+        "platform-gateway",
+        "spine-catalog",
+        "public-mcp-contract"
+      ]
+    },
+    "published": {
+      "const": true
+    },
+    "connected": {
+      "const": false
+    },
+    "liveRead": {
+      "type": "boolean"
+    },
+    "hostMarketplaceSubmitted": {
+      "const": false
+    },
+    "platformId": {
+      "$ref": "#/$defs/id"
+    },
+    "domainSlug": {
+      "$ref": "#/$defs/id"
+    },
+    "domainId": {
+      "$ref": "#/$defs/id"
+    },
+    "surfaceSlug": {
+      "$ref": "#/$defs/id"
+    },
+    "delivery": {
+      "const": "catalog-template"
+    },
+    "liveState": {
+      "enum": [
+        "live",
+        "catalog-only"
+      ]
+    },
+    "installable": {
+      "type": "boolean"
+    },
+    "liveProofs": {
+      "$ref": "#/$defs/ids"
+    },
     "profiles": {
       "type": "array",
       "minItems": 1,
       "uniqueItems": true,
-      "items": {"enum": ["developer", "customer-zero", "external-customer"]}
+      "items": {
+        "enum": [
+          "developer",
+          "customer-zero",
+          "external-customer"
+        ]
+      }
     },
-    "capabilityIds": {"$ref": "#/$defs/references"},
-    "skillIds": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/id"}},
-    "trigger": {"$ref": "#/$defs/text"},
-    "output": {"$ref": "#/$defs/text"},
-    "verification": {"$ref": "#/$defs/text"},
+    "capabilityIds": {
+      "$ref": "#/$defs/references"
+    },
+    "skillIds": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/id"
+      }
+    },
+    "trigger": {
+      "$ref": "#/$defs/text"
+    },
+    "output": {
+      "$ref": "#/$defs/text"
+    },
+    "verification": {
+      "$ref": "#/$defs/text"
+    },
     "approval": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["reviewer", "requiredFor"],
-      "properties": {"reviewer": {"$ref": "#/$defs/text"}, "requiredFor": {"$ref": "#/$defs/text"}}
+      "required": [
+        "reviewer",
+        "requiredFor"
+      ],
+      "properties": {
+        "reviewer": {
+          "$ref": "#/$defs/text"
+        },
+        "requiredFor": {
+          "$ref": "#/$defs/text"
+        }
+      }
     },
-    "aliases": {"$ref": "#/$defs/ids"},
-    "reads": {"$ref": "#/$defs/strings"},
-    "departments": {"$ref": "#/$defs/strings"},
-    "domains": {"$ref": "#/$defs/strings"},
-    "requiredConnectorIds": {"$ref": "#/$defs/ids"},
-    "supportedConnectorIds": {"$ref": "#/$defs/references"},
-    "description": {"type": "string"},
+    "aliases": {
+      "$ref": "#/$defs/ids"
+    },
+    "reads": {
+      "$ref": "#/$defs/strings"
+    },
+    "departments": {
+      "$ref": "#/$defs/strings"
+    },
+    "domains": {
+      "$ref": "#/$defs/strings"
+    },
+    "requiredConnectorIds": {
+      "$ref": "#/$defs/ids"
+    },
+    "supportedConnectorIds": {
+      "$ref": "#/$defs/references"
+    },
+    "description": {
+      "type": "string"
+    },
     "routes": {
       "type": "array",
       "uniqueItems": true,
-      "items": {"enum": ["spine-connector", "composio-managed", "composio-user-key"]}
+      "items": {
+        "enum": [
+          "spine-connector",
+          "composio-managed",
+          "composio-user-key"
+        ]
+      }
     },
-    "availability": {"enum": ["available", "not_available_yet"]},
-    "vetting": {"type": "string", "minLength": 1},
-    "registration": {"const": "not_registered"},
-    "linkedConnector": {"anyOf": [{"$ref": "#/$defs/id"}, {"type": "null"}]},
-    "distribution": {"type": "string", "pattern": "^distribution/[a-z0-9-]+/package\\.json$"}
+    "availability": {
+      "enum": [
+        "available",
+        "not_available_yet"
+      ]
+    },
+    "vetting": {
+      "type": "string",
+      "minLength": 1
+    },
+    "registration": {
+      "const": "not_registered"
+    },
+    "linkedConnector": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/id"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "distribution": {
+      "type": "string",
+      "pattern": "^distribution/[a-z0-9-]+/package\\.json$"
+    },
+    "evidenceLevel": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 6
+    },
+    "installableFor": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "enum": [
+          "development",
+          "customer_zero",
+          "external"
+        ]
+      }
+    }
   },
   "allOf": [
     {
-      "if": {"required": ["domainId"]},
+      "if": {
+        "required": [
+          "domainId"
+        ]
+      },
       "then": {
-        "required": ["delivery", "output"],
-        "properties": {"market": {"const": "internal"}, "kind": {"enum": ["skill", "workflow"]}}
+        "required": [
+          "delivery",
+          "output"
+        ],
+        "properties": {
+          "market": {
+            "const": "internal"
+          },
+          "kind": {
+            "enum": [
+              "skill",
+              "workflow"
+            ]
+          }
+        }
       }
     },
     {
-      "if": {"required": ["domainId", "kind"], "properties": {"kind": {"const": "skill"}}},
-      "then": {"required": ["reads", "capabilityIds"], "properties": {"reads": {"type": "array", "minItems": 1}}}
+      "if": {
+        "required": [
+          "domainId",
+          "kind"
+        ],
+        "properties": {
+          "kind": {
+            "const": "skill"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "reads",
+          "capabilityIds"
+        ],
+        "properties": {
+          "reads": {
+            "type": "array",
+            "minItems": 1
+          }
+        }
+      }
     },
     {
-      "if": {"required": ["domainId", "kind"], "properties": {"kind": {"const": "workflow"}}},
-      "then": {"required": ["skillIds", "trigger", "approval", "verification"]}
+      "if": {
+        "required": [
+          "domainId",
+          "kind"
+        ],
+        "properties": {
+          "kind": {
+            "const": "workflow"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "skillIds",
+          "trigger",
+          "approval",
+          "verification"
+        ]
+      }
     }
   ]
 }
