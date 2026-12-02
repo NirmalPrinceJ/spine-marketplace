@@ -21,20 +21,20 @@
         "stable"
       ],
       "counts": {
-        "total": 1083,
-        "internal": 194,
+        "total": 1097,
+        "internal": 208,
         "external": 889,
         "byKind": {
           "plugin": 18,
           "connector": 380,
-          "mcp": 18,
+          "mcp": 26,
           "provider": 20,
           "model": 465,
+          "package": 31,
           "service": 5,
           "agent": 6,
           "skill": 66,
           "workflow": 51,
-          "package": 25,
           "capability": 29
         },
         "byCategory": {
@@ -70,6 +70,8 @@
           "Customer success": 7,
           "Legal and compliance": 10,
           "Host packages": 10,
+          "Internal MCP": 8,
+          "SDKs and contracts": 6,
           "Core services": 4,
           "MCP": 2,
           "Intelligence": 1,
@@ -95,20 +97,20 @@
         "stable"
       ],
       "counts": {
-        "total": 1082,
-        "internal": 193,
+        "total": 1096,
+        "internal": 207,
         "external": 889,
         "byKind": {
           "plugin": 18,
           "connector": 380,
-          "mcp": 17,
+          "mcp": 25,
           "provider": 20,
           "model": 465,
+          "package": 31,
           "service": 5,
           "agent": 6,
           "skill": 66,
           "workflow": 51,
-          "package": 25,
           "capability": 29
         },
         "byCategory": {
@@ -144,6 +146,8 @@
           "Customer success": 7,
           "Legal and compliance": 10,
           "Host packages": 10,
+          "Internal MCP": 8,
+          "SDKs and contracts": 6,
           "Core services": 4,
           "MCP": 1,
           "Intelligence": 1,
@@ -168,20 +172,20 @@
         "stable"
       ],
       "counts": {
-        "total": 1082,
-        "internal": 193,
+        "total": 1096,
+        "internal": 207,
         "external": 889,
         "byKind": {
           "plugin": 18,
           "connector": 380,
-          "mcp": 17,
+          "mcp": 25,
           "provider": 20,
           "model": 465,
+          "package": 31,
           "service": 5,
           "agent": 6,
           "skill": 66,
           "workflow": 51,
-          "package": 25,
           "capability": 29
         },
         "byCategory": {
@@ -217,6 +221,8 @@
           "Customer success": 7,
           "Legal and compliance": 10,
           "Host packages": 10,
+          "Internal MCP": 8,
+          "SDKs and contracts": 6,
           "Core services": 4,
           "MCP": 1,
           "Intelligence": 1,
@@ -233,8 +239,8 @@
     }
   ],
   "counts": {
-    "development": 1083,
-    "customer_zero": 1082,
-    "external": 1082
+    "development": 1097,
+    "customer_zero": 1096,
+    "external": 1096
   }
 }

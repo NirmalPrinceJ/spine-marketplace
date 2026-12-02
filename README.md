@@ -11,6 +11,8 @@ Public discovery catalog and distribution packages for Spine Workspace. Start wi
 | Live status | Which listings have a passing live probe and may be installed | [Live status](marketplace/live-status.json) |
 | AI providers | Candidate inference providers, with no credential held and no capability asserted | [AI providers](marketplace/external/ai-providers.json) |
 | AI models | Model inventory synced from a public provider catalog, with provenance and digest | [AI models](marketplace/external/ai-models.json) |
+| Internal MCP | The canonical repository's internal MCP services, with their Worker name and path | [Internal MCP](marketplace/internal/internal-mcp.json) |
+| SDKs and contracts | Publishable packages from the canonical repository, with real names and versions | [SDKs and contracts](marketplace/internal/packages.json) |
 | Claude Code marketplace | The Spine Network plugin and one plugin for each Spine Workspace connector | [Claude marketplace](.claude-plugin/marketplace.json) |
 
 The Platform Gateway supplies the public app, AI host, third-party MCP, accelerator, and bundle inventories. The repository maintains editorial shelves and adds discovery entries for Spine packages. One Auth and the Platform connection registry own identity, installation, authorization, and account state. [Public Gateway catalog](https://gateway.spineworkspace.com/api/v1/connectors/catalog)
@@ -76,6 +78,24 @@ Providers and models are separate catalog records, because "this company sells i
 - Both kinds sit behind the same gate: a provider needs level **4** (an authorized, tenant-bound credential) and a model needs level **5** (a real inference). Everything here is level 1 and installable by nobody.
 
 No model is routed, priced for billing or invoked by this repository. Provider and model records are discovery; routing, budgets and inference belong to the Platform model gateway.
+
+## Internal MCP services and publishable packages
+
+Two shelves come straight from the canonical repository rather than from this one, so a listing here
+means the code exists — never that it runs.
+
+- [Internal MCP](marketplace/internal/internal-mcp.json) lists every service directory matching
+  `services/*mcp*`: eight MCP services with their Worker name, repository path and package version.
+  One is worth noting: `mcp-gateway` deploys as `spine-mcp-gateway` while the rest deploy as
+  `spineworkspace-*`.
+- [SDKs and contracts](marketplace/internal/packages.json) lists the six publishable packages
+  (`private` unset or false) with their npm name and version: `@spineworkspace/contracts`,
+  `connector-contracts`, `gateway-sdk`, `projection-contracts`, `sdk` and `iw-spine-network`.
+- Both carry the source repository and revision in [the inventory](marketplace/sources/canonical-catalog.json),
+  and both are evidence level 1. A definition is not a deployment, a registration is not an
+  authorization, and neither shelf is installable.
+
+Regenerate after the canonical repository moves: re-extract the inventory, then `npm run generate`.
 
 ## Domain skills and workflows
 

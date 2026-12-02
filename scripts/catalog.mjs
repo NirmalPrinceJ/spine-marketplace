@@ -5,6 +5,7 @@ import { dirname, join } from "node:path";
 import Ajv from "ajv/dist/2020.js";
 import { buildAppShelves } from "./app-shelves.mjs";
 import { buildModels, buildProviders, modelShelf, providerShelf } from "./ai-catalog.mjs";
+import { buildCanonicalShelves } from "./canonical-catalog.mjs";
 import { buildClaudeMarketplace, claudeMarketplacePath } from "./claude-marketplace.mjs";
 import { buildDistribution } from "./distribution.mjs";
 import { buildDomainPacks, domainPackPath } from "./domain-packs.mjs";
@@ -97,6 +98,7 @@ const internal = [
         : "Shared MCP entry for permitted business context, Work, continuity and governed capabilities.",
     })),
   },
+  ...buildCanonicalShelves({ catalog: load("sources/canonical-catalog.json") }),
   ...editorial.internalGroups.filter((group) => group !== workbench).map((group) => ({
     ...group,
     packages: [...group.packages, ...(domainEntries.get(group.id) ?? [])],
@@ -196,6 +198,7 @@ const sha256 = (text) => `sha256:${createHash("sha256").update(text).digest("hex
 const schemaContent = readFileSync(join(root, "marketplace/schemas/package.schema.json"), "utf8");
 const aiProviderSource = readFileSync(join(root, "marketplace/sources/ai-providers.json"), "utf8");
 const aiModelSource = readFileSync(join(root, "marketplace/sources/ai-models.json"), "utf8");
+const canonicalCatalogSource = readFileSync(join(root, "marketplace/sources/canonical-catalog.json"), "utf8");
 const artifactChecksums = {
   external: sha256(files.get("marketplace/external/marketplace.json")),
   internal: sha256(files.get("marketplace/internal/marketplace.json")),
@@ -209,6 +212,7 @@ const artifactChecksums = {
   liveStatus: sha256(files.get(liveStatusPath)),
   aiProviders: sha256(aiProviderSource),
   aiModels: sha256(aiModelSource),
+  canonicalCatalog: sha256(canonicalCatalogSource),
   schema: sha256(schemaContent),
 };
 const catalogChecksum = sha256(

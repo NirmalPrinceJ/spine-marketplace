@@ -1,0 +1,133 @@
+{
+  "marketplace": "internal",
+  "category": "SDKs and contracts",
+  "published": true,
+  "packages": [
+    {
+      "source": "spine-catalog",
+      "category": "SDKs and contracts",
+      "id": "pkg-connector-contracts",
+      "name": "@spineworkspace/connector-contracts",
+      "kind": "package",
+      "path": "packages/connector-contracts",
+      "version": "1.0.0",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "note": "Publishable package in the canonical repository at a09f81aa61ce. Distribution readiness is not proven by its presence here.",
+      "market": "internal",
+      "published": true,
+      "connected": false,
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
+    },
+    {
+      "source": "spine-catalog",
+      "category": "SDKs and contracts",
+      "id": "pkg-contracts",
+      "name": "@spineworkspace/contracts",
+      "kind": "package",
+      "path": "packages/contracts",
+      "version": "1.1.0",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "note": "Publishable package in the canonical repository at a09f81aa61ce. Distribution readiness is not proven by its presence here.",
+      "market": "internal",
+      "published": true,
+      "connected": false,
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
+    },
+    {
+      "source": "spine-catalog",
+      "category": "SDKs and contracts",
+      "id": "pkg-gateway-sdk",
+      "name": "@spineworkspace/gateway-sdk",
+      "kind": "package",
+      "path": "packages/gateway-sdk",
+      "version": "0.2.0",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "note": "Publishable package in the canonical repository at a09f81aa61ce. Distribution readiness is not proven by its presence here.",
+      "market": "internal",
+      "published": true,
+      "connected": false,
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
+    },
+    {
+      "source": "spine-catalog",
+      "category": "SDKs and contracts",
+      "id": "pkg-projection-contracts",
+      "name": "@spineworkspace/projection-contracts",
+      "kind": "package",
+      "path": "packages/projection-contracts",
+      "version": "1.0.0",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "note": "Publishable package in the canonical repository at a09f81aa61ce. Distribution readiness is not proven by its presence here.",
+      "market": "internal",
+      "published": true,
+      "connected": false,
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
+    },
+    {
+      "source": "spine-catalog",
+      "category": "SDKs and contracts",
+      "id": "pkg-sdk",
+      "name": "@spineworkspace/sdk",
+      "kind": "package",
+      "path": "packages/sdk",
+      "version": "1.2.0",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "note": "Publishable package in the canonical repository at a09f81aa61ce. Distribution readiness is not proven by its presence here.",
+      "market": "internal",
+      "published": true,
+      "connected": false,
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
+    },
+    {
+      "source": "spine-catalog",
+      "category": "SDKs and contracts",
+      "id": "pkg-spine-network",
+      "name": "iw-spine-network",
+      "kind": "package",
+      "path": "packages/spine-network",
+      "version": "1.1.0",
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "note": "Publishable package in the canonical repository at a09f81aa61ce. Distribution readiness is not proven by its presence here.",
+      "market": "internal",
+      "published": true,
+      "connected": false,
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
+    }
+  ]
+}
