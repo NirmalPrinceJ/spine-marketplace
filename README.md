@@ -92,3 +92,7 @@ Give the workflow a GitHub App so that CI runs on that pull request without manu
 2. Add a repository variable `SYNC_APP_CLIENT_ID` containing the App's client ID, and a repository secret `SYNC_APP_PRIVATE_KEY` containing a private key generated for the App.
 
 Without the App, the workflow uses `GITHUB_TOKEN`. Opening the pull request then requires **Settings > Actions > General > Allow GitHub Actions to create and approve pull requests**, and the pull request's CI waits until someone with write access selects **Approve workflows to run**.
+
+## Consume the catalog in product surfaces
+
+See [catalog consumption](docs/catalog-consumption.md) for the dependency-free discovery module, domain projection lookup, and Platform authorization boundaries.
