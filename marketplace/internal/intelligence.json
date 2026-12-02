@@ -21,7 +21,9 @@
         "development",
         "customer_zero",
         "external"
-      ]
+      ],
+      "liveState": "catalog-only",
+      "installable": false
     }
   ]
 }

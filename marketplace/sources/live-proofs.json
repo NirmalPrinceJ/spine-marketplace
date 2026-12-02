@@ -1,0 +1,132 @@
+{
+  "version": "spine-marketplace-live-proofs.v1",
+  "note": "Observed results from real requests. A passing probe proves only the behavior named in `proves`. It is not an installation, an authorization, a tenant binding or a verified business outcome.",
+  "checkedAt": "2026-12-02T09:08:11.738Z",
+  "endpoint": "GET, no credentials, redirects not followed",
+  "proofs": [
+    {
+      "id": "gateway-health",
+      "kind": "platform-endpoint",
+      "url": "https://gateway.spineworkspace.com/health",
+      "expect": [
+        200
+      ],
+      "status": 200,
+      "ok": true,
+      "latencyMs": 392,
+      "proves": "The Platform Gateway is deployed and answering.",
+      "covers": []
+    },
+    {
+      "id": "gateway-catalog",
+      "kind": "platform-endpoint",
+      "url": "https://gateway.spineworkspace.com/api/v1/connectors/catalog",
+      "expect": [
+        200
+      ],
+      "status": 200,
+      "ok": true,
+      "latencyMs": 35,
+      "proves": "The public connector catalog is served by the deployed Gateway.",
+      "covers": []
+    },
+    {
+      "id": "mcp-endpoint",
+      "kind": "protected-endpoint",
+      "url": "https://mcp.spineworkspace.com/mcp",
+      "expect": [
+        401
+      ],
+      "status": 401,
+      "ok": true,
+      "latencyMs": 209,
+      "proves": "Spine Network MCP is deployed and challenges unauthenticated calls. It does not prove an authorized tool call.",
+      "covers": []
+    },
+    {
+      "id": "auth-server",
+      "kind": "platform-endpoint",
+      "url": "https://auth.spineworkspace.com/.well-known/oauth-authorization-server",
+      "expect": [
+        200
+      ],
+      "status": 200,
+      "ok": true,
+      "latencyMs": 229,
+      "proves": "The MCP authorization server publishes metadata.",
+      "covers": []
+    },
+    {
+      "id": "clerk-issuer",
+      "kind": "identity-issuer",
+      "url": "https://clerk.spineworkspace.com/.well-known/openid-configuration",
+      "expect": [
+        200
+      ],
+      "status": 200,
+      "ok": true,
+      "latencyMs": 137,
+      "proves": "The identity issuer publishes OIDC discovery. It does not prove a consented user.",
+      "covers": []
+    },
+    {
+      "id": "surface-marketing",
+      "kind": "surface",
+      "url": "https://spineworkspace.com",
+      "expect": [
+        200
+      ],
+      "status": 200,
+      "ok": true,
+      "latencyMs": 564,
+      "proves": "The public marketing surface responds.",
+      "covers": []
+    },
+    {
+      "id": "surface-platform",
+      "kind": "surface",
+      "url": "https://platform.spineworkspace.com",
+      "expect": [
+        200
+      ],
+      "status": 200,
+      "ok": true,
+      "latencyMs": 310,
+      "proves": "The customer Platform surface responds.",
+      "covers": []
+    },
+    {
+      "id": "surface-workbench",
+      "kind": "surface",
+      "url": "https://app.spineworkspace.com",
+      "expect": [
+        200,
+        307,
+        302
+      ],
+      "status": 307,
+      "ok": true,
+      "latencyMs": 702,
+      "proves": "The Workbench surface responds. A redirect proves the host is served, not that a session exists.",
+      "covers": []
+    },
+    {
+      "id": "surface-account-success",
+      "kind": "surface",
+      "url": "https://cs.spineworkspace.com",
+      "expect": [
+        200
+      ],
+      "status": 200,
+      "ok": true,
+      "latencyMs": 79,
+      "proves": "The Account Success surface responds.",
+      "covers": []
+    }
+  ],
+  "counts": {
+    "targets": 9,
+    "passed": 9,
+    "failed": 0
+  }
+}

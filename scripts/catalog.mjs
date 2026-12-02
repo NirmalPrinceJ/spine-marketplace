@@ -7,6 +7,7 @@ import { buildAppShelves } from "./app-shelves.mjs";
 import { buildClaudeMarketplace, claudeMarketplacePath } from "./claude-marketplace.mjs";
 import { buildDistribution } from "./distribution.mjs";
 import { buildDomainPacks, domainPackPath } from "./domain-packs.mjs";
+import { buildLiveStatus, liveStatusPath } from "./live-status.mjs";
 import { buildProfiles, profileIndexPath, profilePath } from "./profiles.mjs";
 import {
   catalogUrl, gatewayUrl, json, projectGateway, readJson, root, uniqueBy,
@@ -113,14 +114,25 @@ const consumption = buildProfiles({
   definitions: profileDefinitions,
   packages: [...externalShelves, ...internalGroups].flatMap((group) => group.entries),
 });
+const liveness = buildLiveStatus({
+  proofs: load("sources/live-proofs.json"),
+  packages: [...externalShelves, ...internalGroups].flatMap((group) => group.entries),
+});
 for (const group of [...externalShelves, ...internalGroups]) {
-  for (const pkg of group.entries) pkg.profiles = consumption.assign.get(pkg.id);
+  for (const pkg of group.entries) {
+    pkg.profiles = consumption.assign.get(pkg.id);
+    const state = liveness.assign.get(pkg.id);
+    pkg.liveState = state.liveState;
+    pkg.installable = state.installable;
+    if (state.liveProofs.length > 0) pkg.liveProofs = state.liveProofs;
+  }
   group.packages = group.entries.map(compact);
   files.set(group.detail, json({
     marketplace: group.market, category: group.category, published: true, packages: group.entries,
   }));
 }
 for (const [path, document] of consumption.files) files.set(path, json(document));
+files.set(liveStatusPath, json(liveness.file));
 const externalCount = externalShelves.reduce((total, group) => total + group.packages.length, 0);
 const internalPackages = internalGroups.flatMap((group) =>
   group.packages.map((pkg) => ({ ...pkg, category: group.id })));
@@ -175,6 +187,7 @@ const artifactChecksums = {
   profilesDevelopment: sha256(files.get(profilePath("development"))),
   profilesCustomerZero: sha256(files.get(profilePath("customer_zero"))),
   profilesExternal: sha256(files.get(profilePath("external"))),
+  liveStatus: sha256(files.get(liveStatusPath)),
   schema: sha256(schemaContent),
 };
 const catalogChecksum = sha256(
@@ -193,6 +206,7 @@ files.set("marketplace/catalog.json", json({
   schema: "marketplace/schemas/package.schema.json",
   domainPacks: domainPackPath,
   profiles: profileIndexPath,
+  liveStatus: liveStatusPath,
   claudeMarketplace: claudeMarketplacePath,
   compatibility: {
     runtimeContract: "2026-11-28.platform-runtime.v1",
@@ -215,6 +229,7 @@ files.set("marketplace/catalog.json", json({
     domainWorkflows: domainPacks.workflows.length,
     claudePlugins: claudeMarketplace.plugins.length,
     profiles: consumption.counts,
+    liveStatus: { live: liveness.counts.live, catalogOnly: liveness.counts.catalogOnly, proofsPassed: liveness.counts.proofsPassed },
   },
   note: "Public discovery and distribution. Installation, connection, and authorization live in Platform.",
 }));
@@ -278,7 +293,7 @@ function generateGroup(market, group) {
 function compact(pkg) {
   const keys = [
     "id", "name", "kind", "published", "connected", "source", "platformId", "aliases", "domainSlug",
-    "domainId", "surfaceSlug", "delivery", "profiles",
+    "domainId", "surfaceSlug", "delivery", "profiles", "liveState", "installable", "liveProofs",
     "routes", "availability", "liveRead", "hostMarketplaceSubmitted", "distribution",
   ];
   return Object.fromEntries(keys.filter((key) => key in pkg).map((key) => [key, pkg[key]]));

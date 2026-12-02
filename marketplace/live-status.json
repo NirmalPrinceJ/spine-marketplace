@@ -1,0 +1,17 @@
+{
+  "version": "spine-marketplace-live-status.v1",
+  "published": true,
+  "delivery": "catalog-projection",
+  "evidence": "marketplace/sources/live-proofs.json",
+  "checkedAt": "2026-12-02T09:08:11.738Z",
+  "note": "Installable means a passing live probe is bound to this listing. Every listing not named in `live` is catalog-only: discoverable, not installable. Neither state grants authorization or proves an execution outcome.",
+  "counts": {
+    "proofs": 9,
+    "proofsPassed": 9,
+    "proofsFailed": 0,
+    "listings": 598,
+    "live": 0,
+    "catalogOnly": 598
+  },
+  "live": []
+}

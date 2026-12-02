@@ -80,6 +80,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "hostMarketplaceSubmitted": false,
       "distribution": "distribution/chatgpt/package.json",
       "category": "host"
@@ -96,6 +98,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "hostMarketplaceSubmitted": false,
       "distribution": "distribution/claude/package.json",
       "category": "host"
@@ -112,6 +116,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "hostMarketplaceSubmitted": false,
       "distribution": "distribution/cursor/package.json",
       "category": "host"
@@ -128,6 +134,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "hostMarketplaceSubmitted": false,
       "distribution": "distribution/gemini/package.json",
       "category": "host"
@@ -144,6 +152,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "hostMarketplaceSubmitted": false,
       "distribution": "distribution/grok/package.json",
       "category": "host"
@@ -160,6 +170,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "hostMarketplaceSubmitted": false,
       "distribution": "distribution/vscode/package.json",
       "category": "host"
@@ -176,6 +188,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "hostMarketplaceSubmitted": false,
       "distribution": "distribution/microsoft-365-copilot/package.json",
       "category": "host"
@@ -192,6 +206,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "hostMarketplaceSubmitted": false,
       "distribution": "distribution/windsurf/package.json",
       "category": "host"
@@ -208,6 +224,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "hostMarketplaceSubmitted": false,
       "distribution": "distribution/perplexity/package.json",
       "category": "host"
@@ -225,6 +243,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "hostMarketplaceSubmitted": false,
       "distribution": "distribution/generic-mcp/package.json",
       "category": "host"
@@ -241,6 +261,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "core"
     },
     {
@@ -255,6 +277,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "core"
     },
     {
@@ -269,6 +293,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "core"
     },
     {
@@ -287,6 +313,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "core"
     },
     {
@@ -299,6 +327,8 @@
       "profiles": [
         "development"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "mcp"
     },
     {
@@ -316,6 +346,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "mcp"
     },
     {
@@ -330,6 +362,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "intelligence"
     },
     {
@@ -347,6 +381,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "agent"
     },
     {
@@ -364,6 +400,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "agent"
     },
     {
@@ -381,6 +419,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "agent"
     },
     {
@@ -398,6 +438,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "agent"
     },
     {
@@ -415,6 +457,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "agent"
     },
     {
@@ -432,6 +476,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "agent"
     },
     {
@@ -446,6 +492,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "skill"
     },
     {
@@ -460,6 +508,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "skill"
     },
     {
@@ -474,6 +524,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "skill"
     },
     {
@@ -488,6 +540,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "skill"
     },
     {
@@ -503,6 +557,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "skill"
     },
     {
@@ -518,6 +574,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "skill"
     },
     {
@@ -534,6 +592,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "skill"
     },
     {
@@ -550,6 +610,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "skill"
     },
     {
@@ -566,6 +628,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "skill"
     },
     {
@@ -582,6 +646,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "skill"
     },
     {
@@ -598,6 +664,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "skill"
     },
     {
@@ -614,6 +682,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "skill"
     },
     {
@@ -630,6 +700,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "skill"
     },
     {
@@ -646,6 +718,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "skill"
     },
     {
@@ -662,6 +736,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "skill"
     },
     {
@@ -678,6 +754,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "skill"
     },
     {
@@ -694,6 +772,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "skill"
     },
     {
@@ -710,6 +790,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "skill"
     },
     {
@@ -726,6 +808,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "skill"
     },
     {
@@ -742,6 +826,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "skill"
     },
     {
@@ -758,6 +844,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "skill"
     },
     {
@@ -774,6 +862,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "skill"
     },
     {
@@ -790,6 +880,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "skill"
     },
     {
@@ -807,6 +899,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "skill"
     },
     {
@@ -824,6 +918,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "skill"
     },
     {
@@ -841,6 +937,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "skill"
     },
     {
@@ -857,6 +955,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "skill"
     },
     {
@@ -873,6 +973,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "skill"
     },
     {
@@ -889,6 +991,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "skill"
     },
     {
@@ -905,6 +1009,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "skill"
     },
     {
@@ -921,6 +1027,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "skill"
     },
     {
@@ -937,6 +1045,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "skill"
     },
     {
@@ -953,6 +1063,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "skill"
     },
     {
@@ -969,6 +1081,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "skill"
     },
     {
@@ -985,6 +1099,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "skill"
     },
     {
@@ -1001,6 +1117,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "skill"
     },
     {
@@ -1017,6 +1135,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "skill"
     },
     {
@@ -1033,6 +1153,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "skill"
     },
     {
@@ -1049,6 +1171,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "skill"
     },
     {
@@ -1065,6 +1189,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "skill"
     },
     {
@@ -1081,6 +1207,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "skill"
     },
     {
@@ -1097,6 +1225,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "skill"
     },
     {
@@ -1113,6 +1243,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "skill"
     },
     {
@@ -1129,6 +1261,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "skill"
     },
     {
@@ -1145,6 +1279,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "skill"
     },
     {
@@ -1161,6 +1297,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "skill"
     },
     {
@@ -1177,6 +1315,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "skill"
     },
     {
@@ -1193,6 +1333,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "skill"
     },
     {
@@ -1209,6 +1351,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "skill"
     },
     {
@@ -1225,6 +1369,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "skill"
     },
     {
@@ -1241,6 +1387,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "skill"
     },
     {
@@ -1257,6 +1405,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "skill"
     },
     {
@@ -1273,6 +1423,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "skill"
     },
     {
@@ -1289,6 +1441,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "skill"
     },
     {
@@ -1305,6 +1459,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "skill"
     },
     {
@@ -1321,6 +1477,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "skill"
     },
     {
@@ -1337,6 +1495,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "skill"
     },
     {
@@ -1353,6 +1513,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "skill"
     },
     {
@@ -1369,6 +1531,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "skill"
     },
     {
@@ -1385,6 +1549,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "skill"
     },
     {
@@ -1401,6 +1567,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "skill"
     },
     {
@@ -1417,6 +1585,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "skill"
     },
     {
@@ -1433,6 +1603,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "skill"
     },
     {
@@ -1449,6 +1621,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "skill"
     },
     {
@@ -1465,6 +1639,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "skill"
     },
     {
@@ -1481,6 +1657,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "skill"
     },
     {
@@ -1495,6 +1673,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "workflow"
     },
     {
@@ -1509,6 +1689,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "workflow"
     },
     {
@@ -1524,6 +1706,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "workflow"
     },
     {
@@ -1539,6 +1723,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "workflow"
     },
     {
@@ -1555,6 +1741,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "workflow"
     },
     {
@@ -1571,6 +1759,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "workflow"
     },
     {
@@ -1587,6 +1777,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "workflow"
     },
     {
@@ -1603,6 +1795,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "workflow"
     },
     {
@@ -1619,6 +1813,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "workflow"
     },
     {
@@ -1635,6 +1831,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "workflow"
     },
     {
@@ -1651,6 +1849,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "workflow"
     },
     {
@@ -1667,6 +1867,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "workflow"
     },
     {
@@ -1683,6 +1885,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "workflow"
     },
     {
@@ -1699,6 +1903,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "workflow"
     },
     {
@@ -1715,6 +1921,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "workflow"
     },
     {
@@ -1731,6 +1939,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "workflow"
     },
     {
@@ -1747,6 +1957,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "workflow"
     },
     {
@@ -1764,6 +1976,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "workflow"
     },
     {
@@ -1781,6 +1995,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "workflow"
     },
     {
@@ -1797,6 +2013,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "workflow"
     },
     {
@@ -1813,6 +2031,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "workflow"
     },
     {
@@ -1829,6 +2049,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "workflow"
     },
     {
@@ -1845,6 +2067,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "workflow"
     },
     {
@@ -1861,6 +2085,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "workflow"
     },
     {
@@ -1877,6 +2103,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "workflow"
     },
     {
@@ -1893,6 +2121,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "workflow"
     },
     {
@@ -1909,6 +2139,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "workflow"
     },
     {
@@ -1925,6 +2157,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "workflow"
     },
     {
@@ -1941,6 +2175,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "workflow"
     },
     {
@@ -1957,6 +2193,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "workflow"
     },
     {
@@ -1973,6 +2211,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "workflow"
     },
     {
@@ -1989,6 +2229,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "workflow"
     },
     {
@@ -2005,6 +2247,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "workflow"
     },
     {
@@ -2021,6 +2265,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "workflow"
     },
     {
@@ -2037,6 +2283,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "workflow"
     },
     {
@@ -2053,6 +2301,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "workflow"
     },
     {
@@ -2069,6 +2319,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "workflow"
     },
     {
@@ -2085,6 +2337,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "workflow"
     },
     {
@@ -2101,6 +2355,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "workflow"
     },
     {
@@ -2117,6 +2373,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "workflow"
     },
     {
@@ -2133,6 +2391,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "workflow"
     },
     {
@@ -2149,6 +2409,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "workflow"
     },
     {
@@ -2165,6 +2427,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "workflow"
     },
     {
@@ -2181,6 +2445,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "workflow"
     },
     {
@@ -2197,6 +2463,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "workflow"
     },
     {
@@ -2213,6 +2481,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "workflow"
     },
     {
@@ -2229,6 +2499,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "workflow"
     },
     {
@@ -2245,6 +2517,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "workflow"
     },
     {
@@ -2261,6 +2535,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "workflow"
     },
     {
@@ -2277,6 +2553,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "workflow"
     },
     {
@@ -2293,6 +2571,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "workflow"
     },
     {
@@ -2307,6 +2587,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "knowledge"
     },
     {
@@ -2321,6 +2603,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "knowledge"
     },
     {
@@ -2335,6 +2619,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "capability"
     },
     {
@@ -2349,6 +2635,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "capability"
     },
     {
@@ -2363,6 +2651,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "capability"
     },
     {
@@ -2377,6 +2667,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "capability"
     },
     {
@@ -2391,6 +2683,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "capability"
     },
     {
@@ -2405,6 +2699,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "capability"
     },
     {
@@ -2419,6 +2715,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "capability"
     },
     {
@@ -2433,6 +2731,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "capability"
     },
     {
@@ -2447,6 +2747,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "capability"
     },
     {
@@ -2461,6 +2763,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "capability"
     },
     {
@@ -2475,6 +2779,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "capability"
     },
     {
@@ -2489,6 +2795,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "capability"
     },
     {
@@ -2503,6 +2811,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "capability"
     },
     {
@@ -2517,6 +2827,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "capability"
     },
     {
@@ -2531,6 +2843,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "capability"
     },
     {
@@ -2545,6 +2859,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "capability"
     },
     {
@@ -2559,6 +2875,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "capability"
     },
     {
@@ -2573,6 +2891,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "capability"
     },
     {
@@ -2587,6 +2907,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "capability"
     },
     {
@@ -2601,6 +2923,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "capability"
     },
     {
@@ -2615,6 +2939,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "capability"
     },
     {
@@ -2629,6 +2955,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "capability"
     },
     {
@@ -2643,6 +2971,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "capability"
     },
     {
@@ -2657,6 +2987,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "capability"
     },
     {
@@ -2671,6 +3003,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "capability"
     },
     {
@@ -2685,6 +3019,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "capability"
     },
     {
@@ -2699,6 +3035,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "capability"
     },
     {
@@ -2713,6 +3051,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "capability"
     },
     {
@@ -2727,6 +3067,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "capability"
     },
     {
@@ -2745,6 +3087,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "workbench"
     },
     {
@@ -2760,6 +3104,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "workbench"
     },
     {
@@ -2778,6 +3124,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "workbench"
     },
     {
@@ -2796,6 +3144,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "workbench"
     },
     {
@@ -2814,6 +3164,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "workbench"
     },
     {
@@ -2829,6 +3181,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "workbench"
     },
     {
@@ -2844,6 +3198,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "workbench"
     },
     {
@@ -2859,6 +3215,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "workbench"
     },
     {
@@ -2874,6 +3232,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "workbench"
     },
     {
@@ -2889,6 +3249,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "workbench"
     },
     {
@@ -2907,6 +3269,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "workbench"
     },
     {
@@ -2922,6 +3286,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "workbench"
     },
     {
@@ -2937,6 +3303,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "accelerator"
     },
     {
@@ -2952,6 +3320,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "accelerator"
     },
     {
@@ -2967,6 +3337,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "accelerator"
     },
     {
@@ -2982,6 +3354,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "accelerator"
     },
     {
@@ -2997,6 +3371,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "accelerator"
     },
     {
@@ -3012,6 +3388,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "mcp-bundle"
     },
     {
@@ -3027,6 +3405,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "mcp-bundle"
     },
     {
@@ -3042,6 +3422,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "mcp-bundle"
     },
     {
@@ -3057,6 +3439,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "mcp-bundle"
     },
     {
@@ -3072,6 +3456,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "mcp-bundle"
     },
     {
@@ -3087,6 +3473,8 @@
         "customer_zero",
         "external"
       ],
+      "liveState": "catalog-only",
+      "installable": false,
       "category": "mcp-bundle"
     }
   ]

@@ -30,6 +30,9 @@
     "domainId": {"$ref": "#/$defs/id"},
     "surfaceSlug": {"$ref": "#/$defs/id"},
     "delivery": {"const": "catalog-template"},
+    "liveState": {"enum": ["live", "catalog-only"]},
+    "installable": {"type": "boolean"},
+    "liveProofs": {"$ref": "#/$defs/ids"},
     "profiles": {
       "type": "array",
       "minItems": 1,

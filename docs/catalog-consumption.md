@@ -31,6 +31,12 @@ The ids `development`, `customer_zero` and `external` come from the Platform run
 
 A projection is discovery scope only. It does not grant installation, authorization, activation or execution, and it is not the Personal/Team/Organization scope. Enforce the audience server-side from the signed-in identity; never accept a client-supplied profile as proof of entitlement.
 
+## Installable versus discoverable
+
+`liveState: "catalog-only"` with `installable: false` is the default for every listing. Only a listing whose passing proof is bound to it becomes `live` and installable, and `liveProofs` names that evidence. Read [live-status.json](marketplace/live-status.json) for the current set; treat any id absent from `live` as not installable regardless of what a screen renders.
+
+Never derive installation from `published`, from a route badge, or from a green probe that covers a different listing than the one being installed.
+
 ## Integration boundaries
 
 - Marketing and docs: public discovery, host setup instructions, and domain templates.

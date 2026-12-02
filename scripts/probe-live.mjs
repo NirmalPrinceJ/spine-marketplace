@@ -1,0 +1,165 @@
+// Live-evidence probe for the marketplace gate. Network-bound, run explicitly:
+//   npm run probe:live
+// The committed result is the evidence a listing must cite before it can be
+// installed. Regenerating in --check mode diffs against the committed file and
+// never invents a pass when a probe fails.
+import assert from "node:assert/strict";
+import { writeFileSync } from "node:fs";
+import { join } from "node:path";
+import { json, root } from "./sources.mjs";
+
+const TIMEOUT_MS = 12000;
+
+// A target proves one thing. `covers` names the catalog listings that may claim
+// live evidence from it; an unbound probe proves the platform endpoint only.
+export const LIVE_TARGETS = [
+  {
+    id: "gateway-health",
+    kind: "platform-endpoint",
+    url: "https://gateway.spineworkspace.com/health",
+    expect: [200],
+    proves: "The Platform Gateway is deployed and answering.",
+    covers: [],
+  },
+  {
+    id: "gateway-catalog",
+    kind: "platform-endpoint",
+    url: "https://gateway.spineworkspace.com/api/v1/connectors/catalog",
+    expect: [200],
+    proves: "The public connector catalog is served by the deployed Gateway.",
+    covers: [],
+  },
+  {
+    id: "mcp-endpoint",
+    kind: "protected-endpoint",
+    url: "https://mcp.spineworkspace.com/mcp",
+    expect: [401],
+    proves: "Spine Network MCP is deployed and challenges unauthenticated calls. It does not prove an authorized tool call.",
+    covers: [],
+  },
+  {
+    id: "auth-server",
+    kind: "platform-endpoint",
+    url: "https://auth.spineworkspace.com/.well-known/oauth-authorization-server",
+    expect: [200],
+    proves: "The MCP authorization server publishes metadata.",
+    covers: [],
+  },
+  {
+    id: "clerk-issuer",
+    kind: "identity-issuer",
+    url: "https://clerk.spineworkspace.com/.well-known/openid-configuration",
+    expect: [200],
+    proves: "The identity issuer publishes OIDC discovery. It does not prove a consented user.",
+    covers: [],
+  },
+  {
+    id: "surface-marketing",
+    kind: "surface",
+    url: "https://spineworkspace.com",
+    expect: [200],
+    proves: "The public marketing surface responds.",
+    covers: [],
+  },
+  {
+    id: "surface-platform",
+    kind: "surface",
+    url: "https://platform.spineworkspace.com",
+    expect: [200],
+    proves: "The customer Platform surface responds.",
+    covers: [],
+  },
+  {
+    id: "surface-workbench",
+    kind: "surface",
+    url: "https://app.spineworkspace.com",
+    expect: [200, 307, 302],
+    proves: "The Workbench surface responds. A redirect proves the host is served, not that a session exists.",
+    covers: [],
+  },
+  {
+    id: "surface-account-success",
+    kind: "surface",
+    url: "https://cs.spineworkspace.com",
+    expect: [200],
+    proves: "The Account Success surface responds.",
+    covers: [],
+  },
+];
+
+async function probe(target) {
+  const started = Date.now();
+  const controller = new AbortController();
+  const timer = setTimeout(() => controller.abort(), TIMEOUT_MS);
+  try {
+    const response = await fetch(target.url, { redirect: "manual", signal: controller.signal });
+    const status = response.status;
+    return {
+      id: target.id,
+      kind: target.kind,
+      url: target.url,
+      expect: target.expect,
+      status,
+      ok: target.expect.includes(status),
+      latencyMs: Date.now() - started,
+      proves: target.proves,
+      covers: target.covers,
+    };
+  } catch (error) {
+    return {
+      id: target.id,
+      kind: target.kind,
+      url: target.url,
+      expect: target.expect,
+      status: null,
+      ok: false,
+      latencyMs: Date.now() - started,
+      proves: target.proves,
+      covers: target.covers,
+      error: String(error?.name === "AbortError" ? `timeout after ${TIMEOUT_MS}ms` : error?.message ?? error),
+    };
+  } finally {
+    clearTimeout(timer);
+  }
+}
+
+const results = [];
+for (const target of LIVE_TARGETS) results.push(await probe(target));
+
+const checkedAt = new Date().toISOString();
+const document = {
+  version: "spine-marketplace-live-proofs.v1",
+  note: "Observed results from real requests. A passing probe proves only the behavior named in `proves`. It is not an installation, an authorization, a tenant binding or a verified business outcome.",
+  checkedAt,
+  endpoint: "GET, no credentials, redirects not followed",
+  proofs: results,
+  counts: {
+    targets: results.length,
+    passed: results.filter((p) => p.ok).length,
+    failed: results.filter((p) => !p.ok).length,
+  },
+};
+
+const target = join(root, "marketplace/sources/live-proofs.json");
+const content = json(document);
+
+if (process.argv.includes("--check")) {
+  const { readFileSync } = await import("node:fs");
+  const committed = JSON.parse(readFileSync(target, "utf8"));
+  const before = new Map(committed.proofs.map((p) => [p.id, `${p.status}/${p.ok}`]));
+  const after = new Map(results.map((p) => [p.id, `${p.status}/${p.ok}`]));
+  const moved = [...after].filter(([id, state]) => before.get(id) !== state);
+  if (moved.length === 0) {
+    console.log(`Live proofs unchanged: ${document.counts.passed}/${document.counts.targets} passing.`);
+  } else {
+    for (const [id, state] of moved) console.log(`Changed ${id}: ${before.get(id) ?? "absent"} -> ${state}`);
+    process.exitCode = 1;
+  }
+} else {
+  assert.equal(typeof checkedAt, "string");
+  writeFileSync(target, content);
+  console.log(
+    `Probed ${document.counts.targets} targets: ${document.counts.passed} passing, ${document.counts.failed} failing -> marketplace/sources/live-proofs.json`,
+  );
+  for (const proof of results.filter((p) => !p.ok)) console.log(`  FAILED ${proof.id}: ${proof.status ?? proof.error}`);
+}

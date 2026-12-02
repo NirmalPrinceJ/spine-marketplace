@@ -8,6 +8,7 @@ Public discovery catalog and distribution packages for Spine Workspace. Start wi
 | Internal | Spine services, Twin, agents, skills, workflows, knowledge packs, MCP tool listings, Workbench packs, accelerators, MCP bundles, and distribution packages | [Internal marketplace](marketplace/internal/marketplace.json) |
 | Distribution | AI host setup and a generic MCP Registry descriptor for the shared Spine Network MCP endpoint | [Distribution index](distribution/index.json) |
 | Consumption profiles | Which listings the Developer, Customer Zero and External Customer audiences can discover | [Profile index](marketplace/profiles/index.json) |
+| Live status | Which listings have a passing live probe and may be installed | [Live status](marketplace/live-status.json) |
 | Claude Code marketplace | The Spine Network plugin and one plugin for each Spine Workspace connector | [Claude marketplace](.claude-plugin/marketplace.json) |
 
 The Platform Gateway supplies the public app, AI host, third-party MCP, accelerator, and bundle inventories. The repository maintains editorial shelves and adds discovery entries for Spine packages. One Auth and the Platform connection registry own identity, installation, authorization, and account state. [Public Gateway catalog](https://gateway.spineworkspace.com/api/v1/connectors/catalog)
@@ -34,6 +35,16 @@ Three audiences consume the same catalog: **Developer** (builds and operates Spi
 The ids follow the Platform runtime profile contract, not a marketplace-local naming scheme. Entry channel and deployment surface are separate axes and are deliberately not encoded as catalog membership; the profile source records both omissions.
 
 Profiles decide what is discoverable. One Auth and Platform still decide installation, authorization, activation, effective capability and execution; a projection is not an entitlement.
+
+## Live evidence and the installation gate
+
+A listing is discoverable until a real request proves the capability behind it. `npm run probe:live` makes one unauthenticated request per target, records the observed status, latency and what that observation proves in [the live proofs](marketplace/sources/live-proofs.json), and never converts a failure into a pass.
+
+- [Live status](marketplace/live-status.json) lists only the listings whose passing proof is bound to them. Everything else is `catalog-only`: visible, not installable.
+- Every listing carries `liveState` and `installable`. `installable` is true only when a passing proof covers that exact listing, and `liveProofs` names the evidence.
+- The build refuses a listing that claims `liveState: "live"` or `installable: true` without a passing proof, and refuses a proof that covers an unknown listing. A 401 on the MCP endpoint is recorded as a pass with the note that it proves deployment and an auth challenge, not an authorized tool call.
+
+Current evidence: 9 of 9 probes pass — Gateway health and catalog, Spine Network MCP (401 challenge), the authorization server, the identity issuer, and the marketing, Platform, Workbench and Account Success surfaces. No catalog listing has a bound proof yet, so the catalog is 598 discoverable and 0 installable. Bringing a capability live means adding its probe to [the probe targets](scripts/probe-live.mjs) with a `covers` entry, running the probe, and committing the evidence.
 
 ## Domain skills and workflows
 
@@ -94,6 +105,7 @@ npm test
 
 - `sync:gateway` reads the signed-out public Gateway response and keeps the discovery fields in [the Gateway snapshot](marketplace/sources/gateway.json). Run `npm run sync:gateway -- --check` to compare the live response with the committed snapshot. Use `--from <gateway-response.json>` to refresh from a captured response.
 - `sync:mcp` reads tool names from `services/mcp-connector/server.json` at a specified Platform commit and records the revision in [the tool snapshot](marketplace/sources/public-tools.json).
+- `probe:live` refreshes [the live proofs](marketplace/sources/live-proofs.json) from real requests; `probe:live:check` reports drift without rewriting the file. The probe never runs as part of `npm test`, so the gate stays deterministic offline.
 - Edit the public descriptions, shelf assignments, Workbench mappings, and discovery listings in [the editorial source](marketplace/sources/editorial.json). Give a discovery listing the ID the Gateway would use, so the Gateway entry replaces it when published. `npm test` rejects a listing whose name repeats another connector. Workbench route IDs follow [the Platform domain catalog](https://github.com/SpineInnovTech/spineworkspace-live/blob/f9cd42b622a6b75c3e6a73a72c94dbff0c18e7ce/packages/workbench-config/src/domain-catalog.ts).
 - `npm test` verifies the source projections, consumption profiles, domain coverage, skill and workflow references, routing, host artifacts, the Claude Code marketplace, and generated files offline. Package details use [the JSON Schema](marketplace/schemas/package.schema.json).
 

@@ -22,7 +22,9 @@
         "development",
         "customer_zero",
         "external"
-      ]
+      ],
+      "liveState": "catalog-only",
+      "installable": false
     },
     {
       "source": "spine-catalog",
@@ -42,7 +44,9 @@
         "development",
         "customer_zero",
         "external"
-      ]
+      ],
+      "liveState": "catalog-only",
+      "installable": false
     },
     {
       "source": "spine-catalog",
@@ -62,7 +66,9 @@
         "development",
         "customer_zero",
         "external"
-      ]
+      ],
+      "liveState": "catalog-only",
+      "installable": false
     },
     {
       "source": "spine-catalog",
@@ -87,7 +93,9 @@
         "development",
         "customer_zero",
         "external"
-      ]
+      ],
+      "liveState": "catalog-only",
+      "installable": false
     }
   ]
 }
