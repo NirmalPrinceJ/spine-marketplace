@@ -81,3 +81,7 @@ npm test
 - `sync:mcp` reads tool names from `services/mcp-connector/server.json` at a specified Platform commit and records the revision in [the tool snapshot](marketplace/sources/public-tools.json).
 - Edit the public descriptions, shelf assignments, Workbench mappings, and discovery listings in [the editorial source](marketplace/sources/editorial.json). Give a discovery listing the ID the Gateway would use, so the Gateway entry replaces it when published. `npm test` rejects a listing whose name repeats another connector. Workbench route IDs follow [the Platform domain catalog](https://github.com/SpineInnovTech/spineworkspace-live/blob/f9cd42b622a6b75c3e6a73a72c94dbff0c18e7ce/packages/workbench-config/src/domain-catalog.ts).
 - `npm test` verifies the source projections, domain coverage, skill and workflow references, routing, host artifacts, the Claude Code marketplace, and generated files offline. Package details use [the JSON Schema](marketplace/schemas/package.schema.json).
+
+## Consume the catalog in product surfaces
+
+See [catalog consumption](docs/catalog-consumption.md) for the dependency-free discovery module, domain projection lookup, and Platform authorization boundaries.
