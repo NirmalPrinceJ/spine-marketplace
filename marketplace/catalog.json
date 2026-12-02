@@ -10,22 +10,28 @@
   "schema": "marketplace/schemas/package.schema.json",
   "domainPacks": "marketplace/internal/domain-packs.json",
   "claudeMarketplace": ".claude-plugin/marketplace.json",
+  "registries": [
+    "marketplace/registries/official-mcp/index.json"
+  ],
+  "registrySchema": "marketplace/schemas/registry-server.schema.json",
   "compatibility": {
     "runtimeContract": "2026-11-28.platform-runtime.v1",
     "gatewayContract": "spine-marketplace.v1"
   },
   "provenance": {
     "algorithm": "sha256",
-    "catalogChecksum": "sha256:e7b4c3d221e520f70200585dd090594a9aac2e8ca36085fcc8de9f893e13d989",
+    "catalogChecksum": "sha256:83f66d94620a4021e1c912799712a9bb36943bd4852744c72542e82fd6565cbc",
     "gatewaySource": "https://gateway.spineworkspace.com/api/v1/connectors/catalog",
     "mcpRevision": "f9cd42b622a6b75c3e6a73a72c94dbff0c18e7ce",
     "artifacts": {
-      "external": "sha256:208a7568af522eeea900eba8ff21b73ac178b43326b671ddb638e2f7ea72feeb",
+      "external": "sha256:9e0f4c2660328223adacc73466af1d36efd0a0cf4bff2e79250b0c73cfed70fb",
       "internal": "sha256:dbe84f90d463bea0e5ba39a7c053198d359a1bf994aeff9e8751d40ff633447e",
       "distribution": "sha256:8ffc55f919849af5724a492435c482251ec0e202a0fe3e45cd696ea282176aea",
       "domainPacks": "sha256:4e2cada384da1f3f43b1f79b02159dd6b60170d8470154aab201a7cfdccb6a49",
       "claudeMarketplace": "sha256:36121526a780af9e6e11a7051672f23789f0361e3c001db9dc4d9c15a2c13b33",
-      "schema": "sha256:eb7ba647629a00faf58cbedbec2c8f4a7bcbe6eec7d37ccce308774788010536"
+      "schema": "sha256:eb7ba647629a00faf58cbedbec2c8f4a7bcbe6eec7d37ccce308774788010536",
+      "registrySchema": "sha256:55c552b892f61779f22086e2e40be5dba1314c1ae33210d994eaaa80a567bad2",
+      "registry.official-mcp": "sha256:e73b640c94d83ef5ef618b4bba4c313ff81da89809c364a70aee01b83f6e52a5"
     }
   },
   "gateway": {
@@ -48,7 +54,8 @@
     "domainPacks": 13,
     "domainSkills": 60,
     "domainWorkflows": 47,
-    "claudePlugins": 381
+    "claudePlugins": 381,
+    "registryServers": 52756
   },
   "note": "Public discovery and distribution. Installation, connection, and authorization live in Platform."
 }
