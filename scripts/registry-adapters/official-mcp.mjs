@@ -68,17 +68,21 @@ export function normalizeServer(entry) {
   assert(server && typeof server === "object", "Registry entry has no server object");
   const name = requiredText(server.name, "name");
   const meta = entry._meta?.[officialMeta] ?? {};
-  const remotes = (server.remotes ?? []).map((remote) => {
-    assert(transports.has(remote.type), `Unknown remote transport ${remote.type} in ${name}`);
-    return { type: remote.type, url: requiredText(remote.url, `remote URL in ${name}`) };
+  // Remotes must be HTTPS with a known transport; anything else is dropped rather than
+  // listed, so a server left with no usable remote or package is rejected as not installable.
+  const remotes = (server.remotes ?? []).flatMap((remote) => {
+    const url = link(remote?.url);
+    return transports.has(remote?.type) && remote.type !== "stdio" && url?.startsWith("https://")
+      ? [{ type: remote.type, url }] : [];
   });
-  const packages = (server.packages ?? []).map((pkg) => ({
-    registryType: requiredText(pkg.registryType, `package registryType in ${name}`),
-    identifier: requiredText(pkg.identifier, `package identifier in ${name}`),
-    transport: requiredText(pkg.transport?.type, `package transport in ${name}`),
-  }));
-  const repository = optionalText(server.repository?.url);
-  const websiteUrl = optionalText(server.websiteUrl);
+  const packages = (server.packages ?? []).flatMap((pkg) => {
+    const registryType = optionalText(pkg?.registryType);
+    const identifier = optionalText(pkg?.identifier);
+    const transport = pkg?.transport?.type;
+    return registryType && identifier && transports.has(transport) ? [{ registryType, identifier, transport }] : [];
+  });
+  const repository = link(server.repository?.url);
+  const websiteUrl = link(server.websiteUrl);
   const title = optionalText(server.title);
   return {
     name,
@@ -93,6 +97,22 @@ export function normalizeServer(entry) {
     declaresSecrets: declaresSecrets(server),
     ...(meta.updatedAt && { updatedAt: meta.updatedAt }),
   };
+}
+
+// Normalizes every entry, counting the ones that lack required metadata instead of
+// failing the whole sync on them.
+export function normalizeEntries(entries) {
+  const records = [];
+  let invalid = 0;
+  for (const entry of entries) {
+    try {
+      records.push(normalizeServer(entry));
+    } catch (error) {
+      if (!(error instanceof assert.AssertionError)) throw error;
+      invalid += 1;
+    }
+  }
+  return { records, invalid };
 }
 
 function declaresSecrets(server) {
@@ -147,6 +167,13 @@ export function rejection(record, publisherServers) {
 function requiredText(value, field) {
   assert(typeof value === "string" && value.trim(), `Missing ${field}`);
   return value.trim();
+}
+
+// Accepts only http(s) links and lowercases the scheme, so "Https://x" becomes "https://x".
+function link(value) {
+  const text = optionalText(value);
+  const scheme = text?.match(/^https?:\/\//iu)?.[0];
+  return scheme ? scheme.toLowerCase() + text.slice(scheme.length) : undefined;
 }
 
 function optionalText(value) {

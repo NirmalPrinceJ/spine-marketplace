@@ -46,8 +46,20 @@ test("normalizes registry entries to public discovery metadata", () => {
   assert(validate(record), JSON.stringify(validate.errors));
   assert.equal(officialMcp.normalizeServer(entry("com.example/open")).declaresSecrets, false);
   assert.throws(() => officialMcp.normalizeServer({ server: { name: "com.example/x", version: "1" } }), /Missing description/);
-  assert.throws(() => officialMcp.normalizeServer(entry("com.example/y", { remotes: [{ type: "ws", url: "wss://x" }] })),
-    /Unknown remote transport/);
+
+  const messy = officialMcp.normalizeServer(entry("com.example/messy", {
+    websiteUrl: "Https://Example.com/Path", repository: { url: "git@github.com:example/messy.git" },
+    remotes: [{ type: "ws", url: "wss://x" }, { type: "sse", url: "http://insecure" }, { type: "sse", url: "HTTPS://ok.example.com" }],
+    packages: [{ registryType: "npm", identifier: "messy", transport: { type: "carrier-pigeon" } }],
+  }));
+  assert.equal(messy.websiteUrl, "https://Example.com/Path");
+  assert.equal(messy.repository, undefined);
+  assert.deepEqual(messy.remotes, [{ type: "sse", url: "https://ok.example.com" }]);
+  assert.equal(messy.packages, undefined);
+  assert(validate(messy), JSON.stringify(validate.errors));
+
+  const { records, invalid } = officialMcp.normalizeEntries([entry("com.example/a"), { server: { name: "com.example/b" } }]);
+  assert.deepEqual([records.length, invalid], [1, 1]);
 });
 
 test("deduplicates by name and applies each admission rule", () => {
@@ -66,6 +78,11 @@ test("deduplicates by name and applies each admission rule", () => {
   assert.deepEqual(admitted.map(({ name }) => name), ["com.example/dup", "com.example/ok"]);
   assert.equal(admitted[0].version, "2.0.0");
   assert.deepEqual(rejected, { duplicate: 1, inactive: 1, noSource: 1, notInstallable: 1, bulkPublisher: 11 });
+  const snapshot = buildSnapshot(officialMcp, records, { fetchedAt: "2026-12-02T00:00:00Z", invalid: 2 });
+  assert.deepEqual(snapshot.index.counts, {
+    fetched: records.length + 2, admitted: 2,
+    rejected: { invalid: 2, duplicate: 1, inactive: 1, noSource: 1, notInstallable: 1, bulkPublisher: 11 },
+  });
 });
 
 test("snapshots are deterministic, sharded by name hash and verifiable", () => {

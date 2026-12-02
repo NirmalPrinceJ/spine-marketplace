@@ -16,8 +16,8 @@ for (const adapter of adapters) {
   const capture = mode === "--from" ? readCapture(path) : null;
   const entries = capture?.servers ?? await adapter.fetchServers({ log: (line) => console.log(line) });
   const fetchedAt = capture?.fetchedAt ?? new Date().toISOString();
-  const records = entries.map((entry) => adapter.normalizeServer(entry));
-  const { index, files } = buildSnapshot(adapter, records, { fetchedAt });
+  const { records, invalid } = adapter.normalizeEntries(entries);
+  const { index, files } = buildSnapshot(adapter, records, { fetchedAt, invalid });
 
   // Keep the previous fetch time when no server changed, so an unchanged registry
   // produces no diff and no sync pull request.

@@ -22,8 +22,10 @@ export const sha256 = (text) => `sha256:${createHash("sha256").update(text).dige
 export const shardOf = (name) => createHash("sha256").update(name).digest("hex")[0];
 export const indexPath = (id) => `${registriesDir}/${id}/index.json`;
 
-export function buildSnapshot(adapter, records, { fetchedAt }) {
-  const { admitted, rejected } = adapter.admit(records);
+export function buildSnapshot(adapter, records, { fetchedAt, invalid = 0 }) {
+  const admission = adapter.admit(records);
+  const { admitted } = admission;
+  const rejected = { invalid, ...admission.rejected };
   const dir = `${registriesDir}/${adapter.registry.id}`;
   const files = new Map();
   const shards = shardKeys.map((key) => {
@@ -43,7 +45,7 @@ export function buildSnapshot(adapter, records, { fetchedAt }) {
     fetchedAt,
     lifecycle,
     policy: adapter.policy,
-    counts: { fetched: records.length, admitted: admitted.length, rejected },
+    counts: { fetched: records.length + invalid, admitted: admitted.length, rejected },
     shards,
   };
   files.set(`${dir}/index.json`, json(index));
