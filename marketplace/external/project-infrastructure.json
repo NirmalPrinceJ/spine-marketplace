@@ -245,6 +245,253 @@
       "shelf": "project",
       "published": true,
       "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Project infrastructure",
+      "id": "netlify",
+      "name": "Netlify",
+      "kind": "connector",
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "reads": [
+        "Sites",
+        "Deploys"
+      ],
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "project",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Project infrastructure",
+      "id": "cloudflare",
+      "name": "Cloudflare",
+      "kind": "connector",
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "reads": [
+        "Zones",
+        "Workers"
+      ],
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "project",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Project infrastructure",
+      "id": "supabase",
+      "name": "Supabase",
+      "kind": "connector",
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "reads": [
+        "Projects",
+        "Databases"
+      ],
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "project",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Project infrastructure",
+      "id": "neon",
+      "name": "Neon",
+      "kind": "connector",
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "reads": [
+        "Projects",
+        "Branches"
+      ],
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "project",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Project infrastructure",
+      "id": "heroku",
+      "name": "Heroku",
+      "kind": "connector",
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "reads": [
+        "Apps",
+        "Releases"
+      ],
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "project",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Project infrastructure",
+      "id": "render",
+      "name": "Render",
+      "kind": "connector",
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "reads": [
+        "Services",
+        "Deploys"
+      ],
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "project",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Project infrastructure",
+      "id": "railway",
+      "name": "Railway",
+      "kind": "connector",
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "reads": [
+        "Projects",
+        "Deployments"
+      ],
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "project",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Project infrastructure",
+      "id": "digitalocean",
+      "name": "DigitalOcean",
+      "kind": "connector",
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "reads": [
+        "Droplets",
+        "Apps"
+      ],
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "project",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Project infrastructure",
+      "id": "fly-io",
+      "name": "Fly.io",
+      "kind": "connector",
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "reads": [
+        "Apps",
+        "Machines"
+      ],
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "project",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Project infrastructure",
+      "id": "firebase",
+      "name": "Firebase",
+      "kind": "connector",
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "reads": [
+        "Projects",
+        "Apps"
+      ],
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "project",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Project infrastructure",
+      "id": "circleci",
+      "name": "CircleCI",
+      "kind": "connector",
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "reads": [
+        "Pipelines",
+        "Workflows"
+      ],
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "project",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Project infrastructure",
+      "id": "jenkins",
+      "name": "Jenkins",
+      "kind": "connector",
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "reads": [
+        "Jobs",
+        "Builds"
+      ],
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "project",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Project infrastructure",
+      "id": "pulumi",
+      "name": "Pulumi",
+      "kind": "connector",
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "reads": [
+        "Stacks",
+        "Updates"
+      ],
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "project",
+      "published": true,
+      "connected": false
     }
   ]
 }

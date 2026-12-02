@@ -1,0 +1,3717 @@
+{
+  "marketplace": "external",
+  "category": "Discovery connectors",
+  "published": true,
+  "packages": [
+    {
+      "source": "spine-catalog",
+      "category": "CRM",
+      "id": "keap",
+      "name": "Keap",
+      "kind": "connector",
+      "departments": [
+        "Sales",
+        "RevOps",
+        "Customer Success"
+      ],
+      "domains": [
+        "sales",
+        "revops",
+        "account-success"
+      ],
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "discovery",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "CRM",
+      "id": "insightly",
+      "name": "Insightly",
+      "kind": "connector",
+      "departments": [
+        "Sales",
+        "RevOps",
+        "Customer Success"
+      ],
+      "domains": [
+        "sales",
+        "revops",
+        "account-success"
+      ],
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "discovery",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "CRM",
+      "id": "sugarcrm",
+      "name": "SugarCRM",
+      "kind": "connector",
+      "departments": [
+        "Sales",
+        "RevOps",
+        "Customer Success"
+      ],
+      "domains": [
+        "sales",
+        "revops",
+        "account-success"
+      ],
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "discovery",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "CRM",
+      "id": "affinity",
+      "name": "Affinity",
+      "kind": "connector",
+      "departments": [
+        "Sales",
+        "RevOps",
+        "Customer Success"
+      ],
+      "domains": [
+        "sales",
+        "revops",
+        "account-success"
+      ],
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "discovery",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "CRM",
+      "id": "capsule-crm",
+      "name": "Capsule CRM",
+      "kind": "connector",
+      "departments": [
+        "Sales",
+        "RevOps",
+        "Customer Success"
+      ],
+      "domains": [
+        "sales",
+        "revops",
+        "account-success"
+      ],
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "discovery",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "CRM",
+      "id": "bitrix24",
+      "name": "Bitrix24",
+      "kind": "connector",
+      "departments": [
+        "Sales",
+        "RevOps",
+        "Customer Success"
+      ],
+      "domains": [
+        "sales",
+        "revops",
+        "account-success"
+      ],
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "discovery",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Sales engagement and prospecting",
+      "id": "hunter",
+      "name": "Hunter",
+      "kind": "connector",
+      "departments": [
+        "Sales"
+      ],
+      "domains": [
+        "sales"
+      ],
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "discovery",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Sales engagement and prospecting",
+      "id": "seamless-ai",
+      "name": "Seamless.AI",
+      "kind": "connector",
+      "departments": [
+        "Sales"
+      ],
+      "domains": [
+        "sales"
+      ],
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "discovery",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Sales engagement and prospecting",
+      "id": "instantly",
+      "name": "Instantly",
+      "kind": "connector",
+      "departments": [
+        "Sales"
+      ],
+      "domains": [
+        "sales"
+      ],
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "discovery",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Sales engagement and prospecting",
+      "id": "reply-io",
+      "name": "Reply.io",
+      "kind": "connector",
+      "departments": [
+        "Sales"
+      ],
+      "domains": [
+        "sales"
+      ],
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "discovery",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Sales engagement and prospecting",
+      "id": "rocketreach",
+      "name": "RocketReach",
+      "kind": "connector",
+      "departments": [
+        "Sales"
+      ],
+      "domains": [
+        "sales"
+      ],
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "discovery",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Sales engagement and prospecting",
+      "id": "smartlead",
+      "name": "Smartlead",
+      "kind": "connector",
+      "departments": [
+        "Sales"
+      ],
+      "domains": [
+        "sales"
+      ],
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "discovery",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Conversation intelligence",
+      "id": "avoma",
+      "name": "Avoma",
+      "kind": "connector",
+      "departments": [
+        "Sales",
+        "Customer Success"
+      ],
+      "domains": [
+        "sales",
+        "account-success"
+      ],
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "discovery",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Conversation intelligence",
+      "id": "tldv",
+      "name": "tl;dv",
+      "kind": "connector",
+      "departments": [
+        "Sales",
+        "Customer Success"
+      ],
+      "domains": [
+        "sales",
+        "account-success"
+      ],
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "discovery",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Conversation intelligence",
+      "id": "grain",
+      "name": "Grain",
+      "kind": "connector",
+      "departments": [
+        "Sales",
+        "Customer Success"
+      ],
+      "domains": [
+        "sales",
+        "account-success"
+      ],
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "discovery",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Conversation intelligence",
+      "id": "read-ai",
+      "name": "Read AI",
+      "kind": "connector",
+      "departments": [
+        "Sales",
+        "Customer Success"
+      ],
+      "domains": [
+        "sales",
+        "account-success"
+      ],
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "discovery",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Scheduling",
+      "id": "acuity-scheduling",
+      "name": "Acuity Scheduling",
+      "kind": "connector",
+      "departments": [
+        "Sales",
+        "Customer Success"
+      ],
+      "domains": [
+        "sales",
+        "account-success",
+        "founder-business-ops"
+      ],
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "discovery",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Scheduling",
+      "id": "savvycal",
+      "name": "SavvyCal",
+      "kind": "connector",
+      "departments": [
+        "Sales",
+        "Customer Success"
+      ],
+      "domains": [
+        "sales",
+        "account-success",
+        "founder-business-ops"
+      ],
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "discovery",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Scheduling",
+      "id": "microsoft-bookings",
+      "name": "Microsoft Bookings",
+      "kind": "connector",
+      "departments": [
+        "Sales",
+        "Customer Success"
+      ],
+      "domains": [
+        "sales",
+        "account-success",
+        "founder-business-ops"
+      ],
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "discovery",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Scheduling",
+      "id": "youcanbookme",
+      "name": "YouCanBook.me",
+      "kind": "connector",
+      "departments": [
+        "Sales",
+        "Customer Success"
+      ],
+      "domains": [
+        "sales",
+        "account-success",
+        "founder-business-ops"
+      ],
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "discovery",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Proposals and e-signature",
+      "id": "adobe-acrobat-sign",
+      "name": "Adobe Acrobat Sign",
+      "kind": "connector",
+      "departments": [
+        "Sales",
+        "Legal"
+      ],
+      "domains": [
+        "sales",
+        "legal-compliance"
+      ],
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "discovery",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Proposals and e-signature",
+      "id": "signnow",
+      "name": "signNow",
+      "kind": "connector",
+      "departments": [
+        "Sales",
+        "Legal"
+      ],
+      "domains": [
+        "sales",
+        "legal-compliance"
+      ],
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "discovery",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Proposals and e-signature",
+      "id": "proposify",
+      "name": "Proposify",
+      "kind": "connector",
+      "departments": [
+        "Sales",
+        "Legal"
+      ],
+      "domains": [
+        "sales",
+        "legal-compliance"
+      ],
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "discovery",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Proposals and e-signature",
+      "id": "qwilr",
+      "name": "Qwilr",
+      "kind": "connector",
+      "departments": [
+        "Sales",
+        "Legal"
+      ],
+      "domains": [
+        "sales",
+        "legal-compliance"
+      ],
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "discovery",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Revenue intelligence",
+      "id": "6sense",
+      "name": "6sense",
+      "kind": "connector",
+      "departments": [
+        "RevOps"
+      ],
+      "domains": [
+        "revops"
+      ],
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "discovery",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Revenue intelligence",
+      "id": "demandbase",
+      "name": "Demandbase",
+      "kind": "connector",
+      "departments": [
+        "RevOps"
+      ],
+      "domains": [
+        "revops"
+      ],
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "discovery",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Revenue intelligence",
+      "id": "people-ai",
+      "name": "People.ai",
+      "kind": "connector",
+      "departments": [
+        "RevOps"
+      ],
+      "domains": [
+        "revops"
+      ],
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "discovery",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Revenue intelligence",
+      "id": "aviso",
+      "name": "Aviso",
+      "kind": "connector",
+      "departments": [
+        "RevOps"
+      ],
+      "domains": [
+        "revops"
+      ],
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "discovery",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Marketing automation and email",
+      "id": "salesforce-marketing-cloud",
+      "name": "Salesforce Marketing Cloud",
+      "kind": "connector",
+      "departments": [
+        "Marketing"
+      ],
+      "domains": [
+        "marketing"
+      ],
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "discovery",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Marketing automation and email",
+      "id": "oracle-eloqua",
+      "name": "Oracle Eloqua",
+      "kind": "connector",
+      "departments": [
+        "Marketing"
+      ],
+      "domains": [
+        "marketing"
+      ],
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "discovery",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Marketing automation and email",
+      "id": "constant-contact",
+      "name": "Constant Contact",
+      "kind": "connector",
+      "departments": [
+        "Marketing"
+      ],
+      "domains": [
+        "marketing"
+      ],
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "discovery",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Marketing automation and email",
+      "id": "kit",
+      "name": "Kit",
+      "kind": "connector",
+      "departments": [
+        "Marketing"
+      ],
+      "domains": [
+        "marketing"
+      ],
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "discovery",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Marketing automation and email",
+      "id": "mailerlite",
+      "name": "MailerLite",
+      "kind": "connector",
+      "departments": [
+        "Marketing"
+      ],
+      "domains": [
+        "marketing"
+      ],
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "discovery",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Marketing automation and email",
+      "id": "omnisend",
+      "name": "Omnisend",
+      "kind": "connector",
+      "departments": [
+        "Marketing"
+      ],
+      "domains": [
+        "marketing"
+      ],
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "discovery",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Marketing automation and email",
+      "id": "campaign-monitor",
+      "name": "Campaign Monitor",
+      "kind": "connector",
+      "departments": [
+        "Marketing"
+      ],
+      "domains": [
+        "marketing"
+      ],
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "discovery",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Marketing automation and email",
+      "id": "postmark",
+      "name": "Postmark",
+      "kind": "connector",
+      "departments": [
+        "Marketing"
+      ],
+      "domains": [
+        "marketing"
+      ],
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "discovery",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Marketing automation and email",
+      "id": "resend",
+      "name": "Resend",
+      "kind": "connector",
+      "departments": [
+        "Marketing"
+      ],
+      "domains": [
+        "marketing"
+      ],
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "discovery",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Marketing automation and email",
+      "id": "zoho-campaigns",
+      "name": "Zoho Campaigns",
+      "kind": "connector",
+      "departments": [
+        "Marketing"
+      ],
+      "domains": [
+        "marketing"
+      ],
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "discovery",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Advertising",
+      "id": "amazon-ads",
+      "name": "Amazon Ads",
+      "kind": "connector",
+      "departments": [
+        "Marketing"
+      ],
+      "domains": [
+        "marketing"
+      ],
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "discovery",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Advertising",
+      "id": "pinterest-ads",
+      "name": "Pinterest Ads",
+      "kind": "connector",
+      "departments": [
+        "Marketing"
+      ],
+      "domains": [
+        "marketing"
+      ],
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "discovery",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Advertising",
+      "id": "snapchat-ads",
+      "name": "Snapchat Ads",
+      "kind": "connector",
+      "departments": [
+        "Marketing"
+      ],
+      "domains": [
+        "marketing"
+      ],
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "discovery",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Advertising",
+      "id": "reddit-ads",
+      "name": "Reddit Ads",
+      "kind": "connector",
+      "departments": [
+        "Marketing"
+      ],
+      "domains": [
+        "marketing"
+      ],
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "discovery",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Advertising",
+      "id": "x-ads",
+      "name": "X Ads",
+      "kind": "connector",
+      "departments": [
+        "Marketing"
+      ],
+      "domains": [
+        "marketing"
+      ],
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "discovery",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "SEO and market intelligence",
+      "id": "moz",
+      "name": "Moz",
+      "kind": "connector",
+      "departments": [
+        "Marketing"
+      ],
+      "domains": [
+        "marketing",
+        "content"
+      ],
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "discovery",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "SEO and market intelligence",
+      "id": "bing-webmaster-tools",
+      "name": "Bing Webmaster Tools",
+      "kind": "connector",
+      "departments": [
+        "Marketing"
+      ],
+      "domains": [
+        "marketing",
+        "content"
+      ],
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "discovery",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "SEO and market intelligence",
+      "id": "se-ranking",
+      "name": "SE Ranking",
+      "kind": "connector",
+      "departments": [
+        "Marketing"
+      ],
+      "domains": [
+        "marketing",
+        "content"
+      ],
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "discovery",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "SEO and market intelligence",
+      "id": "spyfu",
+      "name": "SpyFu",
+      "kind": "connector",
+      "departments": [
+        "Marketing"
+      ],
+      "domains": [
+        "marketing",
+        "content"
+      ],
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "discovery",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Social media",
+      "id": "facebook-pages",
+      "name": "Facebook Pages",
+      "kind": "connector",
+      "departments": [
+        "Marketing"
+      ],
+      "domains": [
+        "marketing",
+        "content"
+      ],
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "discovery",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Social media",
+      "id": "tiktok",
+      "name": "TikTok",
+      "kind": "connector",
+      "departments": [
+        "Marketing"
+      ],
+      "domains": [
+        "marketing",
+        "content"
+      ],
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "discovery",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Social media",
+      "id": "pinterest",
+      "name": "Pinterest",
+      "kind": "connector",
+      "departments": [
+        "Marketing"
+      ],
+      "domains": [
+        "marketing",
+        "content"
+      ],
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "discovery",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Social media",
+      "id": "threads",
+      "name": "Threads",
+      "kind": "connector",
+      "departments": [
+        "Marketing"
+      ],
+      "domains": [
+        "marketing",
+        "content"
+      ],
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "discovery",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Social media",
+      "id": "reddit",
+      "name": "Reddit",
+      "kind": "connector",
+      "departments": [
+        "Marketing"
+      ],
+      "domains": [
+        "marketing",
+        "content"
+      ],
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "discovery",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Social media",
+      "id": "later",
+      "name": "Later",
+      "kind": "connector",
+      "departments": [
+        "Marketing"
+      ],
+      "domains": [
+        "marketing",
+        "content"
+      ],
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "discovery",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Social media",
+      "id": "agorapulse",
+      "name": "Agorapulse",
+      "kind": "connector",
+      "departments": [
+        "Marketing"
+      ],
+      "domains": [
+        "marketing",
+        "content"
+      ],
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "discovery",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Content, CMS and design",
+      "id": "wix",
+      "name": "Wix",
+      "kind": "connector",
+      "departments": [
+        "Marketing"
+      ],
+      "domains": [
+        "content",
+        "marketing"
+      ],
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "discovery",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Content, CMS and design",
+      "id": "squarespace",
+      "name": "Squarespace",
+      "kind": "connector",
+      "departments": [
+        "Marketing"
+      ],
+      "domains": [
+        "content",
+        "marketing"
+      ],
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "discovery",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Content, CMS and design",
+      "id": "framer",
+      "name": "Framer",
+      "kind": "connector",
+      "departments": [
+        "Marketing"
+      ],
+      "domains": [
+        "content",
+        "marketing"
+      ],
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "discovery",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Content, CMS and design",
+      "id": "storyblok",
+      "name": "Storyblok",
+      "kind": "connector",
+      "departments": [
+        "Marketing"
+      ],
+      "domains": [
+        "content",
+        "marketing"
+      ],
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "discovery",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Content, CMS and design",
+      "id": "drupal",
+      "name": "Drupal",
+      "kind": "connector",
+      "departments": [
+        "Marketing"
+      ],
+      "domains": [
+        "content",
+        "marketing"
+      ],
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "discovery",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Content, CMS and design",
+      "id": "adobe-creative-cloud",
+      "name": "Adobe Creative Cloud",
+      "kind": "connector",
+      "departments": [
+        "Marketing"
+      ],
+      "domains": [
+        "content",
+        "marketing"
+      ],
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "discovery",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Content, CMS and design",
+      "id": "miro",
+      "name": "Miro",
+      "kind": "connector",
+      "departments": [
+        "Marketing"
+      ],
+      "domains": [
+        "content",
+        "marketing"
+      ],
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "discovery",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Content, CMS and design",
+      "id": "bynder",
+      "name": "Bynder",
+      "kind": "connector",
+      "departments": [
+        "Marketing"
+      ],
+      "domains": [
+        "content",
+        "marketing"
+      ],
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "discovery",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Forms and surveys",
+      "id": "qualtrics",
+      "name": "Qualtrics",
+      "kind": "connector",
+      "departments": [
+        "Marketing",
+        "Customer Success"
+      ],
+      "domains": [
+        "marketing",
+        "account-success"
+      ],
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "discovery",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Forms and surveys",
+      "id": "microsoft-forms",
+      "name": "Microsoft Forms",
+      "kind": "connector",
+      "departments": [
+        "Marketing",
+        "Customer Success"
+      ],
+      "domains": [
+        "marketing",
+        "account-success"
+      ],
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "discovery",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Forms and surveys",
+      "id": "formstack",
+      "name": "Formstack",
+      "kind": "connector",
+      "departments": [
+        "Marketing",
+        "Customer Success"
+      ],
+      "domains": [
+        "marketing",
+        "account-success"
+      ],
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "discovery",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Forms and surveys",
+      "id": "alchemer",
+      "name": "Alchemer",
+      "kind": "connector",
+      "departments": [
+        "Marketing",
+        "Customer Success"
+      ],
+      "domains": [
+        "marketing",
+        "account-success"
+      ],
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "discovery",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Web and product analytics",
+      "id": "fullstory",
+      "name": "Fullstory",
+      "kind": "connector",
+      "departments": [
+        "Marketing",
+        "Product"
+      ],
+      "domains": [
+        "marketing",
+        "product-engineering"
+      ],
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "discovery",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Web and product analytics",
+      "id": "adobe-analytics",
+      "name": "Adobe Analytics",
+      "kind": "connector",
+      "departments": [
+        "Marketing",
+        "Product"
+      ],
+      "domains": [
+        "marketing",
+        "product-engineering"
+      ],
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "discovery",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Web and product analytics",
+      "id": "microsoft-clarity",
+      "name": "Microsoft Clarity",
+      "kind": "connector",
+      "departments": [
+        "Marketing",
+        "Product"
+      ],
+      "domains": [
+        "marketing",
+        "product-engineering"
+      ],
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "discovery",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Web and product analytics",
+      "id": "plausible",
+      "name": "Plausible Analytics",
+      "kind": "connector",
+      "departments": [
+        "Marketing",
+        "Product"
+      ],
+      "domains": [
+        "marketing",
+        "product-engineering"
+      ],
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "discovery",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Web and product analytics",
+      "id": "matomo",
+      "name": "Matomo",
+      "kind": "connector",
+      "departments": [
+        "Marketing",
+        "Product"
+      ],
+      "domains": [
+        "marketing",
+        "product-engineering"
+      ],
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "discovery",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Web and product analytics",
+      "id": "logrocket",
+      "name": "LogRocket",
+      "kind": "connector",
+      "departments": [
+        "Marketing",
+        "Product"
+      ],
+      "domains": [
+        "marketing",
+        "product-engineering"
+      ],
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "discovery",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Web and product analytics",
+      "id": "rudderstack",
+      "name": "RudderStack",
+      "kind": "connector",
+      "departments": [
+        "Marketing",
+        "Product"
+      ],
+      "domains": [
+        "marketing",
+        "product-engineering"
+      ],
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "discovery",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Web and product analytics",
+      "id": "appcues",
+      "name": "Appcues",
+      "kind": "connector",
+      "departments": [
+        "Marketing",
+        "Product"
+      ],
+      "domains": [
+        "marketing",
+        "product-engineering"
+      ],
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "discovery",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Web and product analytics",
+      "id": "userpilot",
+      "name": "Userpilot",
+      "kind": "connector",
+      "departments": [
+        "Marketing",
+        "Product"
+      ],
+      "domains": [
+        "marketing",
+        "product-engineering"
+      ],
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "discovery",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Web and product analytics",
+      "id": "walkme",
+      "name": "WalkMe",
+      "kind": "connector",
+      "departments": [
+        "Marketing",
+        "Product"
+      ],
+      "domains": [
+        "marketing",
+        "product-engineering"
+      ],
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "discovery",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Customer success",
+      "id": "clientsuccess",
+      "name": "ClientSuccess",
+      "kind": "connector",
+      "departments": [
+        "Customer Success"
+      ],
+      "domains": [
+        "account-success",
+        "technical-account-success"
+      ],
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "discovery",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Customer success",
+      "id": "custify",
+      "name": "Custify",
+      "kind": "connector",
+      "departments": [
+        "Customer Success"
+      ],
+      "domains": [
+        "account-success",
+        "technical-account-success"
+      ],
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "discovery",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Customer support",
+      "id": "zoho-desk",
+      "name": "Zoho Desk",
+      "kind": "connector",
+      "departments": [
+        "Support"
+      ],
+      "domains": [
+        "support",
+        "technical-account-success"
+      ],
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "discovery",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Customer support",
+      "id": "freshchat",
+      "name": "Freshchat",
+      "kind": "connector",
+      "departments": [
+        "Support"
+      ],
+      "domains": [
+        "support",
+        "technical-account-success"
+      ],
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "discovery",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Customer support",
+      "id": "gladly",
+      "name": "Gladly",
+      "kind": "connector",
+      "departments": [
+        "Support"
+      ],
+      "domains": [
+        "support",
+        "technical-account-success"
+      ],
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "discovery",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Customer support",
+      "id": "dixa",
+      "name": "Dixa",
+      "kind": "connector",
+      "departments": [
+        "Support"
+      ],
+      "domains": [
+        "support",
+        "technical-account-success"
+      ],
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "discovery",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Customer support",
+      "id": "livechat",
+      "name": "LiveChat",
+      "kind": "connector",
+      "departments": [
+        "Support"
+      ],
+      "domains": [
+        "support",
+        "technical-account-success"
+      ],
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "discovery",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Customer support",
+      "id": "tidio",
+      "name": "Tidio",
+      "kind": "connector",
+      "departments": [
+        "Support"
+      ],
+      "domains": [
+        "support",
+        "technical-account-success"
+      ],
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "discovery",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Communication",
+      "id": "google-chat",
+      "name": "Google Chat",
+      "kind": "connector",
+      "departments": [
+        "Sales",
+        "Marketing",
+        "Customer Success",
+        "Support"
+      ],
+      "domains": [
+        "founder-business-ops"
+      ],
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "discovery",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Communication",
+      "id": "webex",
+      "name": "Webex",
+      "kind": "connector",
+      "departments": [
+        "Sales",
+        "Marketing",
+        "Customer Success",
+        "Support"
+      ],
+      "domains": [
+        "founder-business-ops"
+      ],
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "discovery",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Communication",
+      "id": "ringcentral",
+      "name": "RingCentral",
+      "kind": "connector",
+      "departments": [
+        "Sales",
+        "Marketing",
+        "Customer Success",
+        "Support"
+      ],
+      "domains": [
+        "founder-business-ops"
+      ],
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "discovery",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Communication",
+      "id": "aircall",
+      "name": "Aircall",
+      "kind": "connector",
+      "departments": [
+        "Sales",
+        "Marketing",
+        "Customer Success",
+        "Support"
+      ],
+      "domains": [
+        "founder-business-ops"
+      ],
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "discovery",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Communication",
+      "id": "dialpad",
+      "name": "Dialpad",
+      "kind": "connector",
+      "departments": [
+        "Sales",
+        "Marketing",
+        "Customer Success",
+        "Support"
+      ],
+      "domains": [
+        "founder-business-ops"
+      ],
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "discovery",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Communication",
+      "id": "vonage",
+      "name": "Vonage",
+      "kind": "connector",
+      "departments": [
+        "Sales",
+        "Marketing",
+        "Customer Success",
+        "Support"
+      ],
+      "domains": [
+        "founder-business-ops"
+      ],
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "discovery",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Communication",
+      "id": "telegram",
+      "name": "Telegram",
+      "kind": "connector",
+      "departments": [
+        "Sales",
+        "Marketing",
+        "Customer Success",
+        "Support"
+      ],
+      "domains": [
+        "founder-business-ops"
+      ],
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "discovery",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Communication",
+      "id": "loom",
+      "name": "Loom",
+      "kind": "connector",
+      "departments": [
+        "Sales",
+        "Marketing",
+        "Customer Success",
+        "Support"
+      ],
+      "domains": [
+        "founder-business-ops"
+      ],
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "discovery",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Communication",
+      "id": "exotel",
+      "name": "Exotel",
+      "kind": "connector",
+      "departments": [
+        "Sales",
+        "Marketing",
+        "Customer Success",
+        "Support"
+      ],
+      "domains": [
+        "founder-business-ops"
+      ],
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "discovery",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Communication",
+      "id": "gupshup",
+      "name": "Gupshup",
+      "kind": "connector",
+      "departments": [
+        "Sales",
+        "Marketing",
+        "Customer Success",
+        "Support"
+      ],
+      "domains": [
+        "founder-business-ops"
+      ],
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "discovery",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Files and knowledge",
+      "id": "google-slides",
+      "name": "Google Slides",
+      "kind": "connector",
+      "departments": [
+        "Service Operations",
+        "Product"
+      ],
+      "domains": [
+        "founder-business-ops",
+        "content"
+      ],
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "discovery",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Files and knowledge",
+      "id": "evernote",
+      "name": "Evernote",
+      "kind": "connector",
+      "departments": [
+        "Service Operations",
+        "Product"
+      ],
+      "domains": [
+        "founder-business-ops",
+        "content"
+      ],
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "discovery",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Files and knowledge",
+      "id": "slab",
+      "name": "Slab",
+      "kind": "connector",
+      "departments": [
+        "Service Operations",
+        "Product"
+      ],
+      "domains": [
+        "founder-business-ops",
+        "content"
+      ],
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "discovery",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Files and knowledge",
+      "id": "document360",
+      "name": "Document360",
+      "kind": "connector",
+      "departments": [
+        "Service Operations",
+        "Product"
+      ],
+      "domains": [
+        "founder-business-ops",
+        "content"
+      ],
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "discovery",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Files and knowledge",
+      "id": "gitbook",
+      "name": "GitBook",
+      "kind": "connector",
+      "departments": [
+        "Service Operations",
+        "Product"
+      ],
+      "domains": [
+        "founder-business-ops",
+        "content"
+      ],
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "discovery",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Calendar",
+      "id": "icloud-calendar",
+      "name": "iCloud Calendar",
+      "kind": "connector",
+      "departments": [
+        "Sales",
+        "Customer Success"
+      ],
+      "domains": [
+        "founder-business-ops"
+      ],
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "discovery",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Calendar",
+      "id": "zoho-calendar",
+      "name": "Zoho Calendar",
+      "kind": "connector",
+      "departments": [
+        "Sales",
+        "Customer Success"
+      ],
+      "domains": [
+        "founder-business-ops"
+      ],
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "discovery",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Work management",
+      "id": "microsoft-planner",
+      "name": "Microsoft Planner",
+      "kind": "connector",
+      "departments": [
+        "Service Operations",
+        "Product"
+      ],
+      "domains": [
+        "services",
+        "product-engineering",
+        "founder-business-ops"
+      ],
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "discovery",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Work management",
+      "id": "todoist",
+      "name": "Todoist",
+      "kind": "connector",
+      "departments": [
+        "Service Operations",
+        "Product"
+      ],
+      "domains": [
+        "services",
+        "product-engineering",
+        "founder-business-ops"
+      ],
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "discovery",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Work management",
+      "id": "teamwork",
+      "name": "Teamwork.com",
+      "kind": "connector",
+      "departments": [
+        "Service Operations",
+        "Product"
+      ],
+      "domains": [
+        "services",
+        "product-engineering",
+        "founder-business-ops"
+      ],
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "discovery",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Work management",
+      "id": "zoho-projects",
+      "name": "Zoho Projects",
+      "kind": "connector",
+      "departments": [
+        "Service Operations",
+        "Product"
+      ],
+      "domains": [
+        "services",
+        "product-engineering",
+        "founder-business-ops"
+      ],
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "discovery",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Work management",
+      "id": "clockify",
+      "name": "Clockify",
+      "kind": "connector",
+      "departments": [
+        "Service Operations",
+        "Product"
+      ],
+      "domains": [
+        "services",
+        "product-engineering",
+        "founder-business-ops"
+      ],
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "discovery",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Work management",
+      "id": "float",
+      "name": "Float",
+      "kind": "connector",
+      "departments": [
+        "Service Operations",
+        "Product"
+      ],
+      "domains": [
+        "services",
+        "product-engineering",
+        "founder-business-ops"
+      ],
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "discovery",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Engineering and delivery",
+      "id": "azure-devops",
+      "name": "Azure DevOps",
+      "kind": "connector",
+      "departments": [
+        "Engineering",
+        "Product"
+      ],
+      "domains": [
+        "product-engineering"
+      ],
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "discovery",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Engineering and delivery",
+      "id": "new-relic",
+      "name": "New Relic",
+      "kind": "connector",
+      "departments": [
+        "Engineering",
+        "Product"
+      ],
+      "domains": [
+        "product-engineering"
+      ],
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "discovery",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Engineering and delivery",
+      "id": "grafana",
+      "name": "Grafana",
+      "kind": "connector",
+      "departments": [
+        "Engineering",
+        "Product"
+      ],
+      "domains": [
+        "product-engineering"
+      ],
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "discovery",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Engineering and delivery",
+      "id": "splunk",
+      "name": "Splunk",
+      "kind": "connector",
+      "departments": [
+        "Engineering",
+        "Product"
+      ],
+      "domains": [
+        "product-engineering"
+      ],
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "discovery",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Engineering and delivery",
+      "id": "incident-io",
+      "name": "incident.io",
+      "kind": "connector",
+      "departments": [
+        "Engineering",
+        "Product"
+      ],
+      "domains": [
+        "product-engineering"
+      ],
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "discovery",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Engineering and delivery",
+      "id": "launchdarkly",
+      "name": "LaunchDarkly",
+      "kind": "connector",
+      "departments": [
+        "Engineering",
+        "Product"
+      ],
+      "domains": [
+        "product-engineering"
+      ],
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "discovery",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Finance and billing",
+      "id": "square",
+      "name": "Square",
+      "kind": "connector",
+      "departments": [
+        "Finance"
+      ],
+      "domains": [
+        "finance"
+      ],
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "discovery",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Finance and billing",
+      "id": "adyen",
+      "name": "Adyen",
+      "kind": "connector",
+      "departments": [
+        "Finance"
+      ],
+      "domains": [
+        "finance"
+      ],
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "discovery",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Finance and billing",
+      "id": "braintree",
+      "name": "Braintree",
+      "kind": "connector",
+      "departments": [
+        "Finance"
+      ],
+      "domains": [
+        "finance"
+      ],
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "discovery",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Finance and billing",
+      "id": "gocardless",
+      "name": "GoCardless",
+      "kind": "connector",
+      "departments": [
+        "Finance"
+      ],
+      "domains": [
+        "finance"
+      ],
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "discovery",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Finance and billing",
+      "id": "payu",
+      "name": "PayU",
+      "kind": "connector",
+      "departments": [
+        "Finance"
+      ],
+      "domains": [
+        "finance"
+      ],
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "discovery",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Finance and billing",
+      "id": "wise",
+      "name": "Wise",
+      "kind": "connector",
+      "departments": [
+        "Finance"
+      ],
+      "domains": [
+        "finance"
+      ],
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "discovery",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Finance and billing",
+      "id": "mercury",
+      "name": "Mercury",
+      "kind": "connector",
+      "departments": [
+        "Finance"
+      ],
+      "domains": [
+        "finance"
+      ],
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "discovery",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Finance and billing",
+      "id": "airwallex",
+      "name": "Airwallex",
+      "kind": "connector",
+      "departments": [
+        "Finance"
+      ],
+      "domains": [
+        "finance"
+      ],
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "discovery",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Finance and billing",
+      "id": "payoneer",
+      "name": "Payoneer",
+      "kind": "connector",
+      "departments": [
+        "Finance"
+      ],
+      "domains": [
+        "finance"
+      ],
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "discovery",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Finance and billing",
+      "id": "sage-intacct",
+      "name": "Sage Intacct",
+      "kind": "connector",
+      "departments": [
+        "Finance"
+      ],
+      "domains": [
+        "finance"
+      ],
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "discovery",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Finance and billing",
+      "id": "myob",
+      "name": "MYOB",
+      "kind": "connector",
+      "departments": [
+        "Finance"
+      ],
+      "domains": [
+        "finance"
+      ],
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "discovery",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Finance and billing",
+      "id": "zuora",
+      "name": "Zuora",
+      "kind": "connector",
+      "departments": [
+        "Finance"
+      ],
+      "domains": [
+        "finance"
+      ],
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "discovery",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Finance and billing",
+      "id": "maxio",
+      "name": "Maxio",
+      "kind": "connector",
+      "departments": [
+        "Finance"
+      ],
+      "domains": [
+        "finance"
+      ],
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "discovery",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Finance and billing",
+      "id": "chartmogul",
+      "name": "ChartMogul",
+      "kind": "connector",
+      "departments": [
+        "Finance"
+      ],
+      "domains": [
+        "finance"
+      ],
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "discovery",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Finance and billing",
+      "id": "sap-concur",
+      "name": "SAP Concur",
+      "kind": "connector",
+      "departments": [
+        "Finance"
+      ],
+      "domains": [
+        "finance"
+      ],
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "discovery",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Finance and billing",
+      "id": "navan",
+      "name": "Navan",
+      "kind": "connector",
+      "departments": [
+        "Finance"
+      ],
+      "domains": [
+        "finance"
+      ],
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "discovery",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Finance and billing",
+      "id": "carta",
+      "name": "Carta",
+      "kind": "connector",
+      "departments": [
+        "Finance"
+      ],
+      "domains": [
+        "finance"
+      ],
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "discovery",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "People and recruiting",
+      "id": "adp-workforce-now",
+      "name": "ADP Workforce Now",
+      "kind": "connector",
+      "departments": [
+        "HR"
+      ],
+      "domains": [
+        "human-resources"
+      ],
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "discovery",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "People and recruiting",
+      "id": "paylocity",
+      "name": "Paylocity",
+      "kind": "connector",
+      "departments": [
+        "HR"
+      ],
+      "domains": [
+        "human-resources"
+      ],
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "discovery",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "People and recruiting",
+      "id": "ukg-pro",
+      "name": "UKG Pro",
+      "kind": "connector",
+      "departments": [
+        "HR"
+      ],
+      "domains": [
+        "human-resources"
+      ],
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "discovery",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "People and recruiting",
+      "id": "justworks",
+      "name": "Justworks",
+      "kind": "connector",
+      "departments": [
+        "HR"
+      ],
+      "domains": [
+        "human-resources"
+      ],
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "discovery",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "People and recruiting",
+      "id": "remote-com",
+      "name": "Remote",
+      "kind": "connector",
+      "departments": [
+        "HR"
+      ],
+      "domains": [
+        "human-resources"
+      ],
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "discovery",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "People and recruiting",
+      "id": "oyster",
+      "name": "Oyster",
+      "kind": "connector",
+      "departments": [
+        "HR"
+      ],
+      "domains": [
+        "human-resources"
+      ],
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "discovery",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "People and recruiting",
+      "id": "lattice",
+      "name": "Lattice",
+      "kind": "connector",
+      "departments": [
+        "HR"
+      ],
+      "domains": [
+        "human-resources"
+      ],
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "discovery",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "People and recruiting",
+      "id": "culture-amp",
+      "name": "Culture Amp",
+      "kind": "connector",
+      "departments": [
+        "HR"
+      ],
+      "domains": [
+        "human-resources"
+      ],
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "discovery",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "People and recruiting",
+      "id": "15five",
+      "name": "15Five",
+      "kind": "connector",
+      "departments": [
+        "HR"
+      ],
+      "domains": [
+        "human-resources"
+      ],
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "discovery",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "People and recruiting",
+      "id": "smartrecruiters",
+      "name": "SmartRecruiters",
+      "kind": "connector",
+      "departments": [
+        "HR"
+      ],
+      "domains": [
+        "human-resources"
+      ],
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "discovery",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "People and recruiting",
+      "id": "workable",
+      "name": "Workable",
+      "kind": "connector",
+      "departments": [
+        "HR"
+      ],
+      "domains": [
+        "human-resources"
+      ],
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "discovery",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "People and recruiting",
+      "id": "teamtailor",
+      "name": "Teamtailor",
+      "kind": "connector",
+      "departments": [
+        "HR"
+      ],
+      "domains": [
+        "human-resources"
+      ],
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "discovery",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "People and recruiting",
+      "id": "greythr",
+      "name": "greytHR",
+      "kind": "connector",
+      "departments": [
+        "HR"
+      ],
+      "domains": [
+        "human-resources"
+      ],
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "discovery",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Legal and compliance",
+      "id": "juro",
+      "name": "Juro",
+      "kind": "connector",
+      "departments": [
+        "Legal"
+      ],
+      "domains": [
+        "legal-compliance"
+      ],
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "discovery",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Legal and compliance",
+      "id": "spotdraft",
+      "name": "SpotDraft",
+      "kind": "connector",
+      "departments": [
+        "Legal"
+      ],
+      "domains": [
+        "legal-compliance"
+      ],
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "discovery",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Legal and compliance",
+      "id": "linksquares",
+      "name": "LinkSquares",
+      "kind": "connector",
+      "departments": [
+        "Legal"
+      ],
+      "domains": [
+        "legal-compliance"
+      ],
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "discovery",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Legal and compliance",
+      "id": "clio",
+      "name": "Clio",
+      "kind": "connector",
+      "departments": [
+        "Legal"
+      ],
+      "domains": [
+        "legal-compliance"
+      ],
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "discovery",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Legal and compliance",
+      "id": "secureframe",
+      "name": "Secureframe",
+      "kind": "connector",
+      "departments": [
+        "Legal"
+      ],
+      "domains": [
+        "legal-compliance"
+      ],
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "discovery",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Legal and compliance",
+      "id": "sprinto",
+      "name": "Sprinto",
+      "kind": "connector",
+      "departments": [
+        "Legal"
+      ],
+      "domains": [
+        "legal-compliance"
+      ],
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "discovery",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Data and BI",
+      "id": "mongodb",
+      "name": "MongoDB",
+      "kind": "connector",
+      "departments": [
+        "RevOps",
+        "Finance",
+        "Product"
+      ],
+      "domains": [
+        "founder-business-ops",
+        "revops"
+      ],
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "discovery",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Data and BI",
+      "id": "microsoft-sql-server",
+      "name": "Microsoft SQL Server",
+      "kind": "connector",
+      "departments": [
+        "RevOps",
+        "Finance",
+        "Product"
+      ],
+      "domains": [
+        "founder-business-ops",
+        "revops"
+      ],
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "discovery",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Data and BI",
+      "id": "clickhouse",
+      "name": "ClickHouse",
+      "kind": "connector",
+      "departments": [
+        "RevOps",
+        "Finance",
+        "Product"
+      ],
+      "domains": [
+        "founder-business-ops",
+        "revops"
+      ],
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "discovery",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Data and BI",
+      "id": "airbyte",
+      "name": "Airbyte",
+      "kind": "connector",
+      "departments": [
+        "RevOps",
+        "Finance",
+        "Product"
+      ],
+      "domains": [
+        "founder-business-ops",
+        "revops"
+      ],
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "discovery",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Data and BI",
+      "id": "dbt",
+      "name": "dbt",
+      "kind": "connector",
+      "departments": [
+        "RevOps",
+        "Finance",
+        "Product"
+      ],
+      "domains": [
+        "founder-business-ops",
+        "revops"
+      ],
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "discovery",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Data and BI",
+      "id": "sigma",
+      "name": "Sigma Computing",
+      "kind": "connector",
+      "departments": [
+        "RevOps",
+        "Finance",
+        "Product"
+      ],
+      "domains": [
+        "founder-business-ops",
+        "revops"
+      ],
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "discovery",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Data and BI",
+      "id": "thoughtspot",
+      "name": "ThoughtSpot",
+      "kind": "connector",
+      "departments": [
+        "RevOps",
+        "Finance",
+        "Product"
+      ],
+      "domains": [
+        "founder-business-ops",
+        "revops"
+      ],
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "discovery",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Data and BI",
+      "id": "domo",
+      "name": "Domo",
+      "kind": "connector",
+      "departments": [
+        "RevOps",
+        "Finance",
+        "Product"
+      ],
+      "domains": [
+        "founder-business-ops",
+        "revops"
+      ],
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "discovery",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Data and BI",
+      "id": "qlik-sense",
+      "name": "Qlik Sense",
+      "kind": "connector",
+      "departments": [
+        "RevOps",
+        "Finance",
+        "Product"
+      ],
+      "domains": [
+        "founder-business-ops",
+        "revops"
+      ],
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "discovery",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Data and BI",
+      "id": "looker-studio",
+      "name": "Looker Studio",
+      "kind": "connector",
+      "departments": [
+        "RevOps",
+        "Finance",
+        "Product"
+      ],
+      "domains": [
+        "founder-business-ops",
+        "revops"
+      ],
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "discovery",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Commerce and logistics",
+      "id": "amazon-seller-central",
+      "name": "Amazon Seller Central",
+      "kind": "connector",
+      "departments": [
+        "Supply Chain"
+      ],
+      "domains": [
+        "founder-business-ops"
+      ],
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "discovery",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Commerce and logistics",
+      "id": "adobe-commerce",
+      "name": "Adobe Commerce",
+      "kind": "connector",
+      "departments": [
+        "Supply Chain"
+      ],
+      "domains": [
+        "founder-business-ops"
+      ],
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "discovery",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Commerce and logistics",
+      "id": "etsy",
+      "name": "Etsy",
+      "kind": "connector",
+      "departments": [
+        "Supply Chain"
+      ],
+      "domains": [
+        "founder-business-ops"
+      ],
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "discovery",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Commerce and logistics",
+      "id": "ebay",
+      "name": "eBay",
+      "kind": "connector",
+      "departments": [
+        "Supply Chain"
+      ],
+      "domains": [
+        "founder-business-ops"
+      ],
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "discovery",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Commerce and logistics",
+      "id": "shipstation",
+      "name": "ShipStation",
+      "kind": "connector",
+      "departments": [
+        "Supply Chain"
+      ],
+      "domains": [
+        "founder-business-ops"
+      ],
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "discovery",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Commerce and logistics",
+      "id": "shippo",
+      "name": "Shippo",
+      "kind": "connector",
+      "departments": [
+        "Supply Chain"
+      ],
+      "domains": [
+        "founder-business-ops"
+      ],
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "discovery",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Commerce and logistics",
+      "id": "delhivery",
+      "name": "Delhivery",
+      "kind": "connector",
+      "departments": [
+        "Supply Chain"
+      ],
+      "domains": [
+        "founder-business-ops"
+      ],
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "discovery",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Commerce and logistics",
+      "id": "zoho-inventory",
+      "name": "Zoho Inventory",
+      "kind": "connector",
+      "departments": [
+        "Supply Chain"
+      ],
+      "domains": [
+        "founder-business-ops"
+      ],
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "note": "Discovery listing awaiting a Platform connection route.",
+      "market": "external",
+      "shelf": "discovery",
+      "published": true,
+      "connected": false
+    }
+  ]
+}

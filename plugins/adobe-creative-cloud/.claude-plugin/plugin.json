@@ -1,0 +1,18 @@
+{
+  "name": "spine-adobe-creative-cloud",
+  "displayName": "Spine · Adobe Creative Cloud",
+  "version": "0.1.0",
+  "description": "Adobe Creative Cloud (Content, CMS and design) Spine Workspace listing. The connection route is not available yet.",
+  "author": {
+    "name": "Spine Workspace",
+    "url": "https://spineworkspace.com"
+  },
+  "homepage": "https://spineworkspace.com",
+  "repository": "https://github.com/NirmalPrinceJ/spine-marketplace",
+  "keywords": [
+    "spine",
+    "adobe-creative-cloud",
+    "content, cms and design",
+    "marketing"
+  ]
+}

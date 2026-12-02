@@ -20,6 +20,48 @@
       ]
     },
     {
+      "name": "spine-15five",
+      "source": "./plugins/15five",
+      "displayName": "Spine · 15Five",
+      "description": "15Five (People and recruiting) Spine Workspace listing. The connection route is not available yet.",
+      "category": "People and recruiting",
+      "tags": [
+        "spine",
+        "discovery",
+        "human-resources"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "15five",
+        "shelf": "discovery",
+        "availability": "not_available_yet",
+        "routes": []
+      }
+    },
+    {
+      "name": "spine-6sense",
+      "source": "./plugins/6sense",
+      "displayName": "Spine · 6sense",
+      "description": "6sense (Revenue intelligence) Spine Workspace listing. The connection route is not available yet.",
+      "category": "Revenue intelligence",
+      "tags": [
+        "spine",
+        "discovery",
+        "revops"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "6sense",
+        "shelf": "discovery",
+        "availability": "not_available_yet",
+        "routes": []
+      }
+    },
+    {
       "name": "spine-activecampaign",
       "source": "./plugins/activecampaign",
       "displayName": "Spine · ActiveCampaign",
@@ -41,6 +83,203 @@
         "routes": [
           "composio-user-key"
         ]
+      }
+    },
+    {
+      "name": "spine-acuity-scheduling",
+      "source": "./plugins/acuity-scheduling",
+      "displayName": "Spine · Acuity Scheduling",
+      "description": "Acuity Scheduling (Scheduling) Spine Workspace listing. The connection route is not available yet.",
+      "category": "Scheduling",
+      "tags": [
+        "spine",
+        "discovery",
+        "sales",
+        "account-success",
+        "founder-business-ops"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "acuity-scheduling",
+        "shelf": "discovery",
+        "availability": "not_available_yet",
+        "routes": []
+      }
+    },
+    {
+      "name": "spine-adobe-acrobat-sign",
+      "source": "./plugins/adobe-acrobat-sign",
+      "displayName": "Spine · Adobe Acrobat Sign",
+      "description": "Adobe Acrobat Sign (Proposals and e-signature) Spine Workspace listing. The connection route is not available yet.",
+      "category": "Proposals and e-signature",
+      "tags": [
+        "spine",
+        "discovery",
+        "sales",
+        "legal-compliance"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "adobe-acrobat-sign",
+        "shelf": "discovery",
+        "availability": "not_available_yet",
+        "routes": []
+      }
+    },
+    {
+      "name": "spine-adobe-analytics",
+      "source": "./plugins/adobe-analytics",
+      "displayName": "Spine · Adobe Analytics",
+      "description": "Adobe Analytics (Web and product analytics) Spine Workspace listing. The connection route is not available yet.",
+      "category": "Web and product analytics",
+      "tags": [
+        "spine",
+        "discovery",
+        "marketing",
+        "product-engineering"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "adobe-analytics",
+        "shelf": "discovery",
+        "availability": "not_available_yet",
+        "routes": []
+      }
+    },
+    {
+      "name": "spine-adobe-commerce",
+      "source": "./plugins/adobe-commerce",
+      "displayName": "Spine · Adobe Commerce",
+      "description": "Adobe Commerce (Commerce and logistics) Spine Workspace listing. The connection route is not available yet.",
+      "category": "Commerce and logistics",
+      "tags": [
+        "spine",
+        "discovery",
+        "founder-business-ops"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "adobe-commerce",
+        "shelf": "discovery",
+        "availability": "not_available_yet",
+        "routes": []
+      }
+    },
+    {
+      "name": "spine-adobe-creative-cloud",
+      "source": "./plugins/adobe-creative-cloud",
+      "displayName": "Spine · Adobe Creative Cloud",
+      "description": "Adobe Creative Cloud (Content, CMS and design) Spine Workspace listing. The connection route is not available yet.",
+      "category": "Content, CMS and design",
+      "tags": [
+        "spine",
+        "discovery",
+        "content",
+        "marketing"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "adobe-creative-cloud",
+        "shelf": "discovery",
+        "availability": "not_available_yet",
+        "routes": []
+      }
+    },
+    {
+      "name": "spine-adp-workforce-now",
+      "source": "./plugins/adp-workforce-now",
+      "displayName": "Spine · ADP Workforce Now",
+      "description": "ADP Workforce Now (People and recruiting) Spine Workspace listing. The connection route is not available yet.",
+      "category": "People and recruiting",
+      "tags": [
+        "spine",
+        "discovery",
+        "human-resources"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "adp-workforce-now",
+        "shelf": "discovery",
+        "availability": "not_available_yet",
+        "routes": []
+      }
+    },
+    {
+      "name": "spine-adyen",
+      "source": "./plugins/adyen",
+      "displayName": "Spine · Adyen",
+      "description": "Adyen (Finance and billing) Spine Workspace listing. The connection route is not available yet.",
+      "category": "Finance and billing",
+      "tags": [
+        "spine",
+        "discovery",
+        "finance"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "adyen",
+        "shelf": "discovery",
+        "availability": "not_available_yet",
+        "routes": []
+      }
+    },
+    {
+      "name": "spine-affinity",
+      "source": "./plugins/affinity",
+      "displayName": "Spine · Affinity",
+      "description": "Affinity (CRM) Spine Workspace listing. The connection route is not available yet.",
+      "category": "CRM",
+      "tags": [
+        "spine",
+        "discovery",
+        "sales",
+        "revops",
+        "account-success"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "affinity",
+        "shelf": "discovery",
+        "availability": "not_available_yet",
+        "routes": []
+      }
+    },
+    {
+      "name": "spine-agorapulse",
+      "source": "./plugins/agorapulse",
+      "displayName": "Spine · Agorapulse",
+      "description": "Agorapulse (Social media) Spine Workspace listing. The connection route is not available yet.",
+      "category": "Social media",
+      "tags": [
+        "spine",
+        "discovery",
+        "marketing",
+        "content"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "agorapulse",
+        "shelf": "discovery",
+        "availability": "not_available_yet",
+        "routes": []
       }
     },
     {
@@ -69,6 +308,49 @@
       }
     },
     {
+      "name": "spine-airbyte",
+      "source": "./plugins/airbyte",
+      "displayName": "Spine · Airbyte",
+      "description": "Airbyte (Data and BI) Spine Workspace listing. The connection route is not available yet.",
+      "category": "Data and BI",
+      "tags": [
+        "spine",
+        "discovery",
+        "founder-business-ops",
+        "revops"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "airbyte",
+        "shelf": "discovery",
+        "availability": "not_available_yet",
+        "routes": []
+      }
+    },
+    {
+      "name": "spine-aircall",
+      "source": "./plugins/aircall",
+      "displayName": "Spine · Aircall",
+      "description": "Aircall (Communication) Spine Workspace listing. The connection route is not available yet.",
+      "category": "Communication",
+      "tags": [
+        "spine",
+        "discovery",
+        "founder-business-ops"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "aircall",
+        "shelf": "discovery",
+        "availability": "not_available_yet",
+        "routes": []
+      }
+    },
+    {
       "name": "spine-airtable",
       "source": "./plugins/airtable",
       "displayName": "Spine · Airtable",
@@ -92,6 +374,91 @@
           "spine-connector",
           "composio-managed"
         ]
+      }
+    },
+    {
+      "name": "spine-airwallex",
+      "source": "./plugins/airwallex",
+      "displayName": "Spine · Airwallex",
+      "description": "Airwallex (Finance and billing) Spine Workspace listing. The connection route is not available yet.",
+      "category": "Finance and billing",
+      "tags": [
+        "spine",
+        "discovery",
+        "finance"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "airwallex",
+        "shelf": "discovery",
+        "availability": "not_available_yet",
+        "routes": []
+      }
+    },
+    {
+      "name": "spine-alchemer",
+      "source": "./plugins/alchemer",
+      "displayName": "Spine · Alchemer",
+      "description": "Alchemer (Forms and surveys) Spine Workspace listing. The connection route is not available yet.",
+      "category": "Forms and surveys",
+      "tags": [
+        "spine",
+        "discovery",
+        "marketing",
+        "account-success"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "alchemer",
+        "shelf": "discovery",
+        "availability": "not_available_yet",
+        "routes": []
+      }
+    },
+    {
+      "name": "spine-amazon-ads",
+      "source": "./plugins/amazon-ads",
+      "displayName": "Spine · Amazon Ads",
+      "description": "Amazon Ads (Advertising) Spine Workspace listing. The connection route is not available yet.",
+      "category": "Advertising",
+      "tags": [
+        "spine",
+        "discovery",
+        "marketing"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "amazon-ads",
+        "shelf": "discovery",
+        "availability": "not_available_yet",
+        "routes": []
+      }
+    },
+    {
+      "name": "spine-amazon-seller-central",
+      "source": "./plugins/amazon-seller-central",
+      "displayName": "Spine · Amazon Seller Central",
+      "description": "Amazon Seller Central (Commerce and logistics) Spine Workspace listing. The connection route is not available yet.",
+      "category": "Commerce and logistics",
+      "tags": [
+        "spine",
+        "discovery",
+        "founder-business-ops"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "amazon-seller-central",
+        "shelf": "discovery",
+        "availability": "not_available_yet",
+        "routes": []
       }
     },
     {
@@ -142,6 +509,28 @@
         "routes": [
           "composio-user-key"
         ]
+      }
+    },
+    {
+      "name": "spine-appcues",
+      "source": "./plugins/appcues",
+      "displayName": "Spine · Appcues",
+      "description": "Appcues (Web and product analytics) Spine Workspace listing. The connection route is not available yet.",
+      "category": "Web and product analytics",
+      "tags": [
+        "spine",
+        "discovery",
+        "marketing",
+        "product-engineering"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "appcues",
+        "shelf": "discovery",
+        "availability": "not_available_yet",
+        "routes": []
       }
     },
     {
@@ -222,6 +611,49 @@
       }
     },
     {
+      "name": "spine-aviso",
+      "source": "./plugins/aviso",
+      "displayName": "Spine · Aviso",
+      "description": "Aviso (Revenue intelligence) Spine Workspace listing. The connection route is not available yet.",
+      "category": "Revenue intelligence",
+      "tags": [
+        "spine",
+        "discovery",
+        "revops"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "aviso",
+        "shelf": "discovery",
+        "availability": "not_available_yet",
+        "routes": []
+      }
+    },
+    {
+      "name": "spine-avoma",
+      "source": "./plugins/avoma",
+      "displayName": "Spine · Avoma",
+      "description": "Avoma (Conversation intelligence) Spine Workspace listing. The connection route is not available yet.",
+      "category": "Conversation intelligence",
+      "tags": [
+        "spine",
+        "discovery",
+        "sales",
+        "account-success"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "avoma",
+        "shelf": "discovery",
+        "availability": "not_available_yet",
+        "routes": []
+      }
+    },
+    {
       "name": "spine-aws",
       "source": "./plugins/aws",
       "displayName": "Spine · AWS",
@@ -257,6 +689,27 @@
       "metadata": {
         "catalogId": "azure",
         "shelf": "project",
+        "availability": "not_available_yet",
+        "routes": []
+      }
+    },
+    {
+      "name": "spine-azure-devops",
+      "source": "./plugins/azure-devops",
+      "displayName": "Spine · Azure DevOps",
+      "description": "Azure DevOps (Engineering and delivery) Spine Workspace listing. The connection route is not available yet.",
+      "category": "Engineering and delivery",
+      "tags": [
+        "spine",
+        "discovery",
+        "product-engineering"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "azure-devops",
+        "shelf": "discovery",
         "availability": "not_available_yet",
         "routes": []
       }
@@ -381,6 +834,28 @@
       }
     },
     {
+      "name": "spine-bing-webmaster-tools",
+      "source": "./plugins/bing-webmaster-tools",
+      "displayName": "Spine · Bing Webmaster Tools",
+      "description": "Bing Webmaster Tools (SEO and market intelligence) Spine Workspace listing. The connection route is not available yet.",
+      "category": "SEO and market intelligence",
+      "tags": [
+        "spine",
+        "discovery",
+        "marketing",
+        "content"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "bing-webmaster-tools",
+        "shelf": "discovery",
+        "availability": "not_available_yet",
+        "routes": []
+      }
+    },
+    {
       "name": "spine-bitbucket",
       "source": "./plugins/bitbucket",
       "displayName": "Spine · Bitbucket",
@@ -406,6 +881,29 @@
       }
     },
     {
+      "name": "spine-bitrix24",
+      "source": "./plugins/bitrix24",
+      "displayName": "Spine · Bitrix24",
+      "description": "Bitrix24 (CRM) Spine Workspace listing. The connection route is not available yet.",
+      "category": "CRM",
+      "tags": [
+        "spine",
+        "discovery",
+        "sales",
+        "revops",
+        "account-success"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "bitrix24",
+        "shelf": "discovery",
+        "availability": "not_available_yet",
+        "routes": []
+      }
+    },
+    {
       "name": "spine-box",
       "source": "./plugins/box",
       "displayName": "Spine · Box",
@@ -428,6 +926,27 @@
         "routes": [
           "composio-managed"
         ]
+      }
+    },
+    {
+      "name": "spine-braintree",
+      "source": "./plugins/braintree",
+      "displayName": "Spine · Braintree",
+      "description": "Braintree (Finance and billing) Spine Workspace listing. The connection route is not available yet.",
+      "category": "Finance and billing",
+      "tags": [
+        "spine",
+        "discovery",
+        "finance"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "braintree",
+        "shelf": "discovery",
+        "availability": "not_available_yet",
+        "routes": []
       }
     },
     {
@@ -527,6 +1046,28 @@
       }
     },
     {
+      "name": "spine-bynder",
+      "source": "./plugins/bynder",
+      "displayName": "Spine · Bynder",
+      "description": "Bynder (Content, CMS and design) Spine Workspace listing. The connection route is not available yet.",
+      "category": "Content, CMS and design",
+      "tags": [
+        "spine",
+        "discovery",
+        "content",
+        "marketing"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "bynder",
+        "shelf": "discovery",
+        "availability": "not_available_yet",
+        "routes": []
+      }
+    },
+    {
       "name": "spine-cal-com",
       "source": "./plugins/cal-com",
       "displayName": "Spine · Cal.com",
@@ -578,6 +1119,27 @@
       }
     },
     {
+      "name": "spine-campaign-monitor",
+      "source": "./plugins/campaign-monitor",
+      "displayName": "Spine · Campaign Monitor",
+      "description": "Campaign Monitor (Marketing automation and email) Spine Workspace listing. The connection route is not available yet.",
+      "category": "Marketing automation and email",
+      "tags": [
+        "spine",
+        "discovery",
+        "marketing"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "campaign-monitor",
+        "shelf": "discovery",
+        "availability": "not_available_yet",
+        "routes": []
+      }
+    },
+    {
       "name": "spine-canva",
       "source": "./plugins/canva",
       "displayName": "Spine · Canva",
@@ -600,6 +1162,50 @@
         "routes": [
           "composio-managed"
         ]
+      }
+    },
+    {
+      "name": "spine-capsule-crm",
+      "source": "./plugins/capsule-crm",
+      "displayName": "Spine · Capsule CRM",
+      "description": "Capsule CRM (CRM) Spine Workspace listing. The connection route is not available yet.",
+      "category": "CRM",
+      "tags": [
+        "spine",
+        "discovery",
+        "sales",
+        "revops",
+        "account-success"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "capsule-crm",
+        "shelf": "discovery",
+        "availability": "not_available_yet",
+        "routes": []
+      }
+    },
+    {
+      "name": "spine-carta",
+      "source": "./plugins/carta",
+      "displayName": "Spine · Carta",
+      "description": "Carta (Finance and billing) Spine Workspace listing. The connection route is not available yet.",
+      "category": "Finance and billing",
+      "tags": [
+        "spine",
+        "discovery",
+        "finance"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "carta",
+        "shelf": "discovery",
+        "availability": "not_available_yet",
+        "routes": []
       }
     },
     {
@@ -672,6 +1278,27 @@
       }
     },
     {
+      "name": "spine-chartmogul",
+      "source": "./plugins/chartmogul",
+      "displayName": "Spine · ChartMogul",
+      "description": "ChartMogul (Finance and billing) Spine Workspace listing. The connection route is not available yet.",
+      "category": "Finance and billing",
+      "tags": [
+        "spine",
+        "discovery",
+        "finance"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "chartmogul",
+        "shelf": "discovery",
+        "availability": "not_available_yet",
+        "routes": []
+      }
+    },
+    {
       "name": "spine-chili-piper",
       "source": "./plugins/chili-piper",
       "displayName": "Spine · Chili Piper",
@@ -714,6 +1341,26 @@
         "catalogId": "churnzero",
         "platformId": "churnzero",
         "shelf": "apps",
+        "availability": "not_available_yet",
+        "routes": []
+      }
+    },
+    {
+      "name": "spine-circleci",
+      "source": "./plugins/circleci",
+      "displayName": "Spine · CircleCI",
+      "description": "CircleCI (Project infrastructure) Spine Workspace listing. The connection route is not available yet.",
+      "category": "Project infrastructure",
+      "tags": [
+        "spine",
+        "project"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "circleci",
+        "shelf": "project",
         "availability": "not_available_yet",
         "routes": []
       }
@@ -765,6 +1412,28 @@
       }
     },
     {
+      "name": "spine-clickhouse",
+      "source": "./plugins/clickhouse",
+      "displayName": "Spine · ClickHouse",
+      "description": "ClickHouse (Data and BI) Spine Workspace listing. The connection route is not available yet.",
+      "category": "Data and BI",
+      "tags": [
+        "spine",
+        "discovery",
+        "founder-business-ops",
+        "revops"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "clickhouse",
+        "shelf": "discovery",
+        "availability": "not_available_yet",
+        "routes": []
+      }
+    },
+    {
       "name": "spine-clickup",
       "source": "./plugins/clickup",
       "displayName": "Spine · ClickUp",
@@ -792,6 +1461,72 @@
       }
     },
     {
+      "name": "spine-clientsuccess",
+      "source": "./plugins/clientsuccess",
+      "displayName": "Spine · ClientSuccess",
+      "description": "ClientSuccess (Customer success) Spine Workspace listing. The connection route is not available yet.",
+      "category": "Customer success",
+      "tags": [
+        "spine",
+        "discovery",
+        "account-success",
+        "technical-account-success"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "clientsuccess",
+        "shelf": "discovery",
+        "availability": "not_available_yet",
+        "routes": []
+      }
+    },
+    {
+      "name": "spine-clio",
+      "source": "./plugins/clio",
+      "displayName": "Spine · Clio",
+      "description": "Clio (Legal and compliance) Spine Workspace listing. The connection route is not available yet.",
+      "category": "Legal and compliance",
+      "tags": [
+        "spine",
+        "discovery",
+        "legal-compliance"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "clio",
+        "shelf": "discovery",
+        "availability": "not_available_yet",
+        "routes": []
+      }
+    },
+    {
+      "name": "spine-clockify",
+      "source": "./plugins/clockify",
+      "displayName": "Spine · Clockify",
+      "description": "Clockify (Work management) Spine Workspace listing. The connection route is not available yet.",
+      "category": "Work management",
+      "tags": [
+        "spine",
+        "discovery",
+        "services",
+        "product-engineering",
+        "founder-business-ops"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "clockify",
+        "shelf": "discovery",
+        "availability": "not_available_yet",
+        "routes": []
+      }
+    },
+    {
       "name": "spine-close",
       "source": "./plugins/close",
       "displayName": "Spine · Close",
@@ -816,6 +1551,26 @@
           "spine-connector",
           "composio-user-key"
         ]
+      }
+    },
+    {
+      "name": "spine-cloudflare",
+      "source": "./plugins/cloudflare",
+      "displayName": "Spine · Cloudflare",
+      "description": "Cloudflare (Project infrastructure) Spine Workspace listing. The connection route is not available yet.",
+      "category": "Project infrastructure",
+      "tags": [
+        "spine",
+        "project"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "cloudflare",
+        "shelf": "project",
+        "availability": "not_available_yet",
+        "routes": []
       }
     },
     {
@@ -909,6 +1664,27 @@
           "spine-connector",
           "composio-managed"
         ]
+      }
+    },
+    {
+      "name": "spine-constant-contact",
+      "source": "./plugins/constant-contact",
+      "displayName": "Spine · Constant Contact",
+      "description": "Constant Contact (Marketing automation and email) Spine Workspace listing. The connection route is not available yet.",
+      "category": "Marketing automation and email",
+      "tags": [
+        "spine",
+        "discovery",
+        "marketing"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "constant-contact",
+        "shelf": "discovery",
+        "availability": "not_available_yet",
+        "routes": []
       }
     },
     {
@@ -1010,6 +1786,49 @@
       }
     },
     {
+      "name": "spine-culture-amp",
+      "source": "./plugins/culture-amp",
+      "displayName": "Spine · Culture Amp",
+      "description": "Culture Amp (People and recruiting) Spine Workspace listing. The connection route is not available yet.",
+      "category": "People and recruiting",
+      "tags": [
+        "spine",
+        "discovery",
+        "human-resources"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "culture-amp",
+        "shelf": "discovery",
+        "availability": "not_available_yet",
+        "routes": []
+      }
+    },
+    {
+      "name": "spine-custify",
+      "source": "./plugins/custify",
+      "displayName": "Spine · Custify",
+      "description": "Custify (Customer success) Spine Workspace listing. The connection route is not available yet.",
+      "category": "Customer success",
+      "tags": [
+        "spine",
+        "discovery",
+        "account-success",
+        "technical-account-success"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "custify",
+        "shelf": "discovery",
+        "availability": "not_available_yet",
+        "routes": []
+      }
+    },
+    {
       "name": "spine-customer-io",
       "source": "./plugins/customer-io",
       "displayName": "Spine · Customer.io",
@@ -1106,6 +1925,28 @@
       }
     },
     {
+      "name": "spine-dbt",
+      "source": "./plugins/dbt",
+      "displayName": "Spine · dbt",
+      "description": "dbt (Data and BI) Spine Workspace listing. The connection route is not available yet.",
+      "category": "Data and BI",
+      "tags": [
+        "spine",
+        "discovery",
+        "founder-business-ops",
+        "revops"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "dbt",
+        "shelf": "discovery",
+        "availability": "not_available_yet",
+        "routes": []
+      }
+    },
+    {
       "name": "spine-deel",
       "source": "./plugins/deel",
       "displayName": "Spine · Deel",
@@ -1123,6 +1964,89 @@
         "catalogId": "deel",
         "platformId": "deel",
         "shelf": "apps",
+        "availability": "not_available_yet",
+        "routes": []
+      }
+    },
+    {
+      "name": "spine-delhivery",
+      "source": "./plugins/delhivery",
+      "displayName": "Spine · Delhivery",
+      "description": "Delhivery (Commerce and logistics) Spine Workspace listing. The connection route is not available yet.",
+      "category": "Commerce and logistics",
+      "tags": [
+        "spine",
+        "discovery",
+        "founder-business-ops"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "delhivery",
+        "shelf": "discovery",
+        "availability": "not_available_yet",
+        "routes": []
+      }
+    },
+    {
+      "name": "spine-demandbase",
+      "source": "./plugins/demandbase",
+      "displayName": "Spine · Demandbase",
+      "description": "Demandbase (Revenue intelligence) Spine Workspace listing. The connection route is not available yet.",
+      "category": "Revenue intelligence",
+      "tags": [
+        "spine",
+        "discovery",
+        "revops"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "demandbase",
+        "shelf": "discovery",
+        "availability": "not_available_yet",
+        "routes": []
+      }
+    },
+    {
+      "name": "spine-dialpad",
+      "source": "./plugins/dialpad",
+      "displayName": "Spine · Dialpad",
+      "description": "Dialpad (Communication) Spine Workspace listing. The connection route is not available yet.",
+      "category": "Communication",
+      "tags": [
+        "spine",
+        "discovery",
+        "founder-business-ops"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "dialpad",
+        "shelf": "discovery",
+        "availability": "not_available_yet",
+        "routes": []
+      }
+    },
+    {
+      "name": "spine-digitalocean",
+      "source": "./plugins/digitalocean",
+      "displayName": "Spine · DigitalOcean",
+      "description": "DigitalOcean (Project infrastructure) Spine Workspace listing. The connection route is not available yet.",
+      "category": "Project infrastructure",
+      "tags": [
+        "spine",
+        "project"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "digitalocean",
+        "shelf": "project",
         "availability": "not_available_yet",
         "routes": []
       }
@@ -1153,6 +2077,28 @@
       }
     },
     {
+      "name": "spine-dixa",
+      "source": "./plugins/dixa",
+      "displayName": "Spine · Dixa",
+      "description": "Dixa (Customer support) Spine Workspace listing. The connection route is not available yet.",
+      "category": "Customer support",
+      "tags": [
+        "spine",
+        "discovery",
+        "support",
+        "technical-account-success"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "dixa",
+        "shelf": "discovery",
+        "availability": "not_available_yet",
+        "routes": []
+      }
+    },
+    {
       "name": "spine-docker",
       "source": "./plugins/docker",
       "displayName": "Spine · Docker",
@@ -1168,6 +2114,28 @@
       "metadata": {
         "catalogId": "docker",
         "shelf": "project",
+        "availability": "not_available_yet",
+        "routes": []
+      }
+    },
+    {
+      "name": "spine-document360",
+      "source": "./plugins/document360",
+      "displayName": "Spine · Document360",
+      "description": "Document360 (Files and knowledge) Spine Workspace listing. The connection route is not available yet.",
+      "category": "Files and knowledge",
+      "tags": [
+        "spine",
+        "discovery",
+        "founder-business-ops",
+        "content"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "document360",
+        "shelf": "discovery",
         "availability": "not_available_yet",
         "routes": []
       }
@@ -1191,6 +2159,28 @@
         "catalogId": "docusign",
         "platformId": "docusign",
         "shelf": "domain",
+        "availability": "not_available_yet",
+        "routes": []
+      }
+    },
+    {
+      "name": "spine-domo",
+      "source": "./plugins/domo",
+      "displayName": "Spine · Domo",
+      "description": "Domo (Data and BI) Spine Workspace listing. The connection route is not available yet.",
+      "category": "Data and BI",
+      "tags": [
+        "spine",
+        "discovery",
+        "founder-business-ops",
+        "revops"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "domo",
+        "shelf": "discovery",
         "availability": "not_available_yet",
         "routes": []
       }
@@ -1269,6 +2259,28 @@
       }
     },
     {
+      "name": "spine-drupal",
+      "source": "./plugins/drupal",
+      "displayName": "Spine · Drupal",
+      "description": "Drupal (Content, CMS and design) Spine Workspace listing. The connection route is not available yet.",
+      "category": "Content, CMS and design",
+      "tags": [
+        "spine",
+        "discovery",
+        "content",
+        "marketing"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "drupal",
+        "shelf": "discovery",
+        "availability": "not_available_yet",
+        "routes": []
+      }
+    },
+    {
       "name": "spine-dynamics-365",
       "source": "./plugins/dynamics-365",
       "displayName": "Spine · Microsoft Dynamics 365",
@@ -1295,6 +2307,27 @@
       }
     },
     {
+      "name": "spine-ebay",
+      "source": "./plugins/ebay",
+      "displayName": "Spine · eBay",
+      "description": "eBay (Commerce and logistics) Spine Workspace listing. The connection route is not available yet.",
+      "category": "Commerce and logistics",
+      "tags": [
+        "spine",
+        "discovery",
+        "founder-business-ops"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "ebay",
+        "shelf": "discovery",
+        "availability": "not_available_yet",
+        "routes": []
+      }
+    },
+    {
       "name": "spine-egnyte",
       "source": "./plugins/egnyte",
       "displayName": "Spine · Egnyte",
@@ -1318,6 +2351,70 @@
       }
     },
     {
+      "name": "spine-etsy",
+      "source": "./plugins/etsy",
+      "displayName": "Spine · Etsy",
+      "description": "Etsy (Commerce and logistics) Spine Workspace listing. The connection route is not available yet.",
+      "category": "Commerce and logistics",
+      "tags": [
+        "spine",
+        "discovery",
+        "founder-business-ops"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "etsy",
+        "shelf": "discovery",
+        "availability": "not_available_yet",
+        "routes": []
+      }
+    },
+    {
+      "name": "spine-evernote",
+      "source": "./plugins/evernote",
+      "displayName": "Spine · Evernote",
+      "description": "Evernote (Files and knowledge) Spine Workspace listing. The connection route is not available yet.",
+      "category": "Files and knowledge",
+      "tags": [
+        "spine",
+        "discovery",
+        "founder-business-ops",
+        "content"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "evernote",
+        "shelf": "discovery",
+        "availability": "not_available_yet",
+        "routes": []
+      }
+    },
+    {
+      "name": "spine-exotel",
+      "source": "./plugins/exotel",
+      "displayName": "Spine · Exotel",
+      "description": "Exotel (Communication) Spine Workspace listing. The connection route is not available yet.",
+      "category": "Communication",
+      "tags": [
+        "spine",
+        "discovery",
+        "founder-business-ops"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "exotel",
+        "shelf": "discovery",
+        "availability": "not_available_yet",
+        "routes": []
+      }
+    },
+    {
       "name": "spine-expensify",
       "source": "./plugins/expensify",
       "displayName": "Spine · Expensify",
@@ -1335,6 +2432,28 @@
         "catalogId": "expensify",
         "platformId": "expensify",
         "shelf": "apps",
+        "availability": "not_available_yet",
+        "routes": []
+      }
+    },
+    {
+      "name": "spine-facebook-pages",
+      "source": "./plugins/facebook-pages",
+      "displayName": "Spine · Facebook Pages",
+      "description": "Facebook Pages (Social media) Spine Workspace listing. The connection route is not available yet.",
+      "category": "Social media",
+      "tags": [
+        "spine",
+        "discovery",
+        "marketing",
+        "content"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "facebook-pages",
+        "shelf": "discovery",
         "availability": "not_available_yet",
         "routes": []
       }
@@ -1391,6 +2510,26 @@
       }
     },
     {
+      "name": "spine-firebase",
+      "source": "./plugins/firebase",
+      "displayName": "Spine · Firebase",
+      "description": "Firebase (Project infrastructure) Spine Workspace listing. The connection route is not available yet.",
+      "category": "Project infrastructure",
+      "tags": [
+        "spine",
+        "project"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "firebase",
+        "shelf": "project",
+        "availability": "not_available_yet",
+        "routes": []
+      }
+    },
+    {
       "name": "spine-fireflies",
       "source": "./plugins/fireflies",
       "displayName": "Spine · Fireflies.ai",
@@ -1439,6 +2578,93 @@
       }
     },
     {
+      "name": "spine-float",
+      "source": "./plugins/float",
+      "displayName": "Spine · Float",
+      "description": "Float (Work management) Spine Workspace listing. The connection route is not available yet.",
+      "category": "Work management",
+      "tags": [
+        "spine",
+        "discovery",
+        "services",
+        "product-engineering",
+        "founder-business-ops"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "float",
+        "shelf": "discovery",
+        "availability": "not_available_yet",
+        "routes": []
+      }
+    },
+    {
+      "name": "spine-fly-io",
+      "source": "./plugins/fly-io",
+      "displayName": "Spine · Fly.io",
+      "description": "Fly.io (Project infrastructure) Spine Workspace listing. The connection route is not available yet.",
+      "category": "Project infrastructure",
+      "tags": [
+        "spine",
+        "project"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "fly-io",
+        "shelf": "project",
+        "availability": "not_available_yet",
+        "routes": []
+      }
+    },
+    {
+      "name": "spine-formstack",
+      "source": "./plugins/formstack",
+      "displayName": "Spine · Formstack",
+      "description": "Formstack (Forms and surveys) Spine Workspace listing. The connection route is not available yet.",
+      "category": "Forms and surveys",
+      "tags": [
+        "spine",
+        "discovery",
+        "marketing",
+        "account-success"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "formstack",
+        "shelf": "discovery",
+        "availability": "not_available_yet",
+        "routes": []
+      }
+    },
+    {
+      "name": "spine-framer",
+      "source": "./plugins/framer",
+      "displayName": "Spine · Framer",
+      "description": "Framer (Content, CMS and design) Spine Workspace listing. The connection route is not available yet.",
+      "category": "Content, CMS and design",
+      "tags": [
+        "spine",
+        "discovery",
+        "content",
+        "marketing"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "framer",
+        "shelf": "discovery",
+        "availability": "not_available_yet",
+        "routes": []
+      }
+    },
+    {
       "name": "spine-freshbooks",
       "source": "./plugins/freshbooks",
       "displayName": "Spine · FreshBooks",
@@ -1461,6 +2687,28 @@
           "spine-connector",
           "composio-managed"
         ]
+      }
+    },
+    {
+      "name": "spine-freshchat",
+      "source": "./plugins/freshchat",
+      "displayName": "Spine · Freshchat",
+      "description": "Freshchat (Customer support) Spine Workspace listing. The connection route is not available yet.",
+      "category": "Customer support",
+      "tags": [
+        "spine",
+        "discovery",
+        "support",
+        "technical-account-success"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "freshchat",
+        "shelf": "discovery",
+        "availability": "not_available_yet",
+        "routes": []
       }
     },
     {
@@ -1543,6 +2791,28 @@
       }
     },
     {
+      "name": "spine-fullstory",
+      "source": "./plugins/fullstory",
+      "displayName": "Spine · Fullstory",
+      "description": "Fullstory (Web and product analytics) Spine Workspace listing. The connection route is not available yet.",
+      "category": "Web and product analytics",
+      "tags": [
+        "spine",
+        "discovery",
+        "marketing",
+        "product-engineering"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "fullstory",
+        "shelf": "discovery",
+        "availability": "not_available_yet",
+        "routes": []
+      }
+    },
+    {
       "name": "spine-gainsight",
       "source": "./plugins/gainsight",
       "displayName": "Spine · Gainsight",
@@ -1604,6 +2874,28 @@
         "catalogId": "ghost",
         "platformId": "ghost",
         "shelf": "apps",
+        "availability": "not_available_yet",
+        "routes": []
+      }
+    },
+    {
+      "name": "spine-gitbook",
+      "source": "./plugins/gitbook",
+      "displayName": "Spine · GitBook",
+      "description": "GitBook (Files and knowledge) Spine Workspace listing. The connection route is not available yet.",
+      "category": "Files and knowledge",
+      "tags": [
+        "spine",
+        "discovery",
+        "founder-business-ops",
+        "content"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "gitbook",
+        "shelf": "discovery",
         "availability": "not_available_yet",
         "routes": []
       }
@@ -1679,6 +2971,28 @@
       }
     },
     {
+      "name": "spine-gladly",
+      "source": "./plugins/gladly",
+      "displayName": "Spine · Gladly",
+      "description": "Gladly (Customer support) Spine Workspace listing. The connection route is not available yet.",
+      "category": "Customer support",
+      "tags": [
+        "spine",
+        "discovery",
+        "support",
+        "technical-account-success"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "gladly",
+        "shelf": "discovery",
+        "availability": "not_available_yet",
+        "routes": []
+      }
+    },
+    {
       "name": "spine-gmail",
       "source": "./plugins/gmail",
       "displayName": "Spine · Gmail",
@@ -1701,6 +3015,27 @@
           "spine-connector",
           "composio-managed"
         ]
+      }
+    },
+    {
+      "name": "spine-gocardless",
+      "source": "./plugins/gocardless",
+      "displayName": "Spine · GoCardless",
+      "description": "GoCardless (Finance and billing) Spine Workspace listing. The connection route is not available yet.",
+      "category": "Finance and billing",
+      "tags": [
+        "spine",
+        "discovery",
+        "finance"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "gocardless",
+        "shelf": "discovery",
+        "availability": "not_available_yet",
+        "routes": []
       }
     },
     {
@@ -1801,6 +3136,27 @@
           "spine-connector",
           "composio-managed"
         ]
+      }
+    },
+    {
+      "name": "spine-google-chat",
+      "source": "./plugins/google-chat",
+      "displayName": "Spine · Google Chat",
+      "description": "Google Chat (Communication) Spine Workspace listing. The connection route is not available yet.",
+      "category": "Communication",
+      "tags": [
+        "spine",
+        "discovery",
+        "founder-business-ops"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "google-chat",
+        "shelf": "discovery",
+        "availability": "not_available_yet",
+        "routes": []
       }
     },
     {
@@ -1953,6 +3309,28 @@
       }
     },
     {
+      "name": "spine-google-slides",
+      "source": "./plugins/google-slides",
+      "displayName": "Spine · Google Slides",
+      "description": "Google Slides (Files and knowledge) Spine Workspace listing. The connection route is not available yet.",
+      "category": "Files and knowledge",
+      "tags": [
+        "spine",
+        "discovery",
+        "founder-business-ops",
+        "content"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "google-slides",
+        "shelf": "discovery",
+        "availability": "not_available_yet",
+        "routes": []
+      }
+    },
+    {
       "name": "spine-gorgias",
       "source": "./plugins/gorgias",
       "displayName": "Spine · Gorgias",
@@ -1978,6 +3356,49 @@
       }
     },
     {
+      "name": "spine-grafana",
+      "source": "./plugins/grafana",
+      "displayName": "Spine · Grafana",
+      "description": "Grafana (Engineering and delivery) Spine Workspace listing. The connection route is not available yet.",
+      "category": "Engineering and delivery",
+      "tags": [
+        "spine",
+        "discovery",
+        "product-engineering"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "grafana",
+        "shelf": "discovery",
+        "availability": "not_available_yet",
+        "routes": []
+      }
+    },
+    {
+      "name": "spine-grain",
+      "source": "./plugins/grain",
+      "displayName": "Spine · Grain",
+      "description": "Grain (Conversation intelligence) Spine Workspace listing. The connection route is not available yet.",
+      "category": "Conversation intelligence",
+      "tags": [
+        "spine",
+        "discovery",
+        "sales",
+        "account-success"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "grain",
+        "shelf": "discovery",
+        "availability": "not_available_yet",
+        "routes": []
+      }
+    },
+    {
       "name": "spine-greenhouse",
       "source": "./plugins/greenhouse",
       "displayName": "Spine · Greenhouse",
@@ -1999,6 +3420,48 @@
         "routes": [
           "composio-managed"
         ]
+      }
+    },
+    {
+      "name": "spine-greythr",
+      "source": "./plugins/greythr",
+      "displayName": "Spine · greytHR",
+      "description": "greytHR (People and recruiting) Spine Workspace listing. The connection route is not available yet.",
+      "category": "People and recruiting",
+      "tags": [
+        "spine",
+        "discovery",
+        "human-resources"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "greythr",
+        "shelf": "discovery",
+        "availability": "not_available_yet",
+        "routes": []
+      }
+    },
+    {
+      "name": "spine-gupshup",
+      "source": "./plugins/gupshup",
+      "displayName": "Spine · Gupshup",
+      "description": "Gupshup (Communication) Spine Workspace listing. The connection route is not available yet.",
+      "category": "Communication",
+      "tags": [
+        "spine",
+        "discovery",
+        "founder-business-ops"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "gupshup",
+        "shelf": "discovery",
+        "availability": "not_available_yet",
+        "routes": []
       }
     },
     {
@@ -2120,6 +3583,26 @@
         "routes": [
           "spine-connector"
         ]
+      }
+    },
+    {
+      "name": "spine-heroku",
+      "source": "./plugins/heroku",
+      "displayName": "Spine · Heroku",
+      "description": "Heroku (Project infrastructure) Spine Workspace listing. The connection route is not available yet.",
+      "category": "Project infrastructure",
+      "tags": [
+        "spine",
+        "project"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "heroku",
+        "shelf": "project",
+        "availability": "not_available_yet",
+        "routes": []
       }
     },
     {
@@ -2269,6 +3752,92 @@
       }
     },
     {
+      "name": "spine-hunter",
+      "source": "./plugins/hunter",
+      "displayName": "Spine · Hunter",
+      "description": "Hunter (Sales engagement and prospecting) Spine Workspace listing. The connection route is not available yet.",
+      "category": "Sales engagement and prospecting",
+      "tags": [
+        "spine",
+        "discovery",
+        "sales"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "hunter",
+        "shelf": "discovery",
+        "availability": "not_available_yet",
+        "routes": []
+      }
+    },
+    {
+      "name": "spine-icloud-calendar",
+      "source": "./plugins/icloud-calendar",
+      "displayName": "Spine · iCloud Calendar",
+      "description": "iCloud Calendar (Calendar) Spine Workspace listing. The connection route is not available yet.",
+      "category": "Calendar",
+      "tags": [
+        "spine",
+        "discovery",
+        "founder-business-ops"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "icloud-calendar",
+        "shelf": "discovery",
+        "availability": "not_available_yet",
+        "routes": []
+      }
+    },
+    {
+      "name": "spine-incident-io",
+      "source": "./plugins/incident-io",
+      "displayName": "Spine · incident.io",
+      "description": "incident.io (Engineering and delivery) Spine Workspace listing. The connection route is not available yet.",
+      "category": "Engineering and delivery",
+      "tags": [
+        "spine",
+        "discovery",
+        "product-engineering"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "incident-io",
+        "shelf": "discovery",
+        "availability": "not_available_yet",
+        "routes": []
+      }
+    },
+    {
+      "name": "spine-insightly",
+      "source": "./plugins/insightly",
+      "displayName": "Spine · Insightly",
+      "description": "Insightly (CRM) Spine Workspace listing. The connection route is not available yet.",
+      "category": "CRM",
+      "tags": [
+        "spine",
+        "discovery",
+        "sales",
+        "revops",
+        "account-success"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "insightly",
+        "shelf": "discovery",
+        "availability": "not_available_yet",
+        "routes": []
+      }
+    },
+    {
       "name": "spine-instagram",
       "source": "./plugins/instagram",
       "displayName": "Spine · Instagram",
@@ -2291,6 +3860,27 @@
         "routes": [
           "composio-managed"
         ]
+      }
+    },
+    {
+      "name": "spine-instantly",
+      "source": "./plugins/instantly",
+      "displayName": "Spine · Instantly",
+      "description": "Instantly (Sales engagement and prospecting) Spine Workspace listing. The connection route is not available yet.",
+      "category": "Sales engagement and prospecting",
+      "tags": [
+        "spine",
+        "discovery",
+        "sales"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "instantly",
+        "shelf": "discovery",
+        "availability": "not_available_yet",
+        "routes": []
       }
     },
     {
@@ -2363,6 +3953,26 @@
         "routes": [
           "composio-user-key"
         ]
+      }
+    },
+    {
+      "name": "spine-jenkins",
+      "source": "./plugins/jenkins",
+      "displayName": "Spine · Jenkins",
+      "description": "Jenkins (Project infrastructure) Spine Workspace listing. The connection route is not available yet.",
+      "category": "Project infrastructure",
+      "tags": [
+        "spine",
+        "project"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "jenkins",
+        "shelf": "project",
+        "availability": "not_available_yet",
+        "routes": []
       }
     },
     {
@@ -2439,6 +4049,71 @@
       }
     },
     {
+      "name": "spine-juro",
+      "source": "./plugins/juro",
+      "displayName": "Spine · Juro",
+      "description": "Juro (Legal and compliance) Spine Workspace listing. The connection route is not available yet.",
+      "category": "Legal and compliance",
+      "tags": [
+        "spine",
+        "discovery",
+        "legal-compliance"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "juro",
+        "shelf": "discovery",
+        "availability": "not_available_yet",
+        "routes": []
+      }
+    },
+    {
+      "name": "spine-justworks",
+      "source": "./plugins/justworks",
+      "displayName": "Spine · Justworks",
+      "description": "Justworks (People and recruiting) Spine Workspace listing. The connection route is not available yet.",
+      "category": "People and recruiting",
+      "tags": [
+        "spine",
+        "discovery",
+        "human-resources"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "justworks",
+        "shelf": "discovery",
+        "availability": "not_available_yet",
+        "routes": []
+      }
+    },
+    {
+      "name": "spine-keap",
+      "source": "./plugins/keap",
+      "displayName": "Spine · Keap",
+      "description": "Keap (CRM) Spine Workspace listing. The connection route is not available yet.",
+      "category": "CRM",
+      "tags": [
+        "spine",
+        "discovery",
+        "sales",
+        "revops",
+        "account-success"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "keap",
+        "shelf": "discovery",
+        "availability": "not_available_yet",
+        "routes": []
+      }
+    },
+    {
       "name": "spine-keka",
       "source": "./plugins/keka",
       "displayName": "Spine · Keka",
@@ -2482,6 +4157,27 @@
         "routes": [
           "spine-connector"
         ]
+      }
+    },
+    {
+      "name": "spine-kit",
+      "source": "./plugins/kit",
+      "displayName": "Spine · Kit",
+      "description": "Kit (Marketing automation and email) Spine Workspace listing. The connection route is not available yet.",
+      "category": "Marketing automation and email",
+      "tags": [
+        "spine",
+        "discovery",
+        "marketing"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "kit",
+        "shelf": "discovery",
+        "availability": "not_available_yet",
+        "routes": []
       }
     },
     {
@@ -2551,6 +4247,70 @@
         "routes": [
           "spine-connector"
         ]
+      }
+    },
+    {
+      "name": "spine-later",
+      "source": "./plugins/later",
+      "displayName": "Spine · Later",
+      "description": "Later (Social media) Spine Workspace listing. The connection route is not available yet.",
+      "category": "Social media",
+      "tags": [
+        "spine",
+        "discovery",
+        "marketing",
+        "content"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "later",
+        "shelf": "discovery",
+        "availability": "not_available_yet",
+        "routes": []
+      }
+    },
+    {
+      "name": "spine-lattice",
+      "source": "./plugins/lattice",
+      "displayName": "Spine · Lattice",
+      "description": "Lattice (People and recruiting) Spine Workspace listing. The connection route is not available yet.",
+      "category": "People and recruiting",
+      "tags": [
+        "spine",
+        "discovery",
+        "human-resources"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "lattice",
+        "shelf": "discovery",
+        "availability": "not_available_yet",
+        "routes": []
+      }
+    },
+    {
+      "name": "spine-launchdarkly",
+      "source": "./plugins/launchdarkly",
+      "displayName": "Spine · LaunchDarkly",
+      "description": "LaunchDarkly (Engineering and delivery) Spine Workspace listing. The connection route is not available yet.",
+      "category": "Engineering and delivery",
+      "tags": [
+        "spine",
+        "discovery",
+        "product-engineering"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "launchdarkly",
+        "shelf": "discovery",
+        "availability": "not_available_yet",
+        "routes": []
       }
     },
     {
@@ -2718,6 +4478,71 @@
       }
     },
     {
+      "name": "spine-linksquares",
+      "source": "./plugins/linksquares",
+      "displayName": "Spine · LinkSquares",
+      "description": "LinkSquares (Legal and compliance) Spine Workspace listing. The connection route is not available yet.",
+      "category": "Legal and compliance",
+      "tags": [
+        "spine",
+        "discovery",
+        "legal-compliance"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "linksquares",
+        "shelf": "discovery",
+        "availability": "not_available_yet",
+        "routes": []
+      }
+    },
+    {
+      "name": "spine-livechat",
+      "source": "./plugins/livechat",
+      "displayName": "Spine · LiveChat",
+      "description": "LiveChat (Customer support) Spine Workspace listing. The connection route is not available yet.",
+      "category": "Customer support",
+      "tags": [
+        "spine",
+        "discovery",
+        "support",
+        "technical-account-success"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "livechat",
+        "shelf": "discovery",
+        "availability": "not_available_yet",
+        "routes": []
+      }
+    },
+    {
+      "name": "spine-logrocket",
+      "source": "./plugins/logrocket",
+      "displayName": "Spine · LogRocket",
+      "description": "LogRocket (Web and product analytics) Spine Workspace listing. The connection route is not available yet.",
+      "category": "Web and product analytics",
+      "tags": [
+        "spine",
+        "discovery",
+        "marketing",
+        "product-engineering"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "logrocket",
+        "shelf": "discovery",
+        "availability": "not_available_yet",
+        "routes": []
+      }
+    },
+    {
       "name": "spine-looker",
       "source": "./plugins/looker",
       "displayName": "Spine · Looker",
@@ -2736,6 +4561,49 @@
         "catalogId": "looker",
         "platformId": "looker",
         "shelf": "apps",
+        "availability": "not_available_yet",
+        "routes": []
+      }
+    },
+    {
+      "name": "spine-looker-studio",
+      "source": "./plugins/looker-studio",
+      "displayName": "Spine · Looker Studio",
+      "description": "Looker Studio (Data and BI) Spine Workspace listing. The connection route is not available yet.",
+      "category": "Data and BI",
+      "tags": [
+        "spine",
+        "discovery",
+        "founder-business-ops",
+        "revops"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "looker-studio",
+        "shelf": "discovery",
+        "availability": "not_available_yet",
+        "routes": []
+      }
+    },
+    {
+      "name": "spine-loom",
+      "source": "./plugins/loom",
+      "displayName": "Spine · Loom",
+      "description": "Loom (Communication) Spine Workspace listing. The connection route is not available yet.",
+      "category": "Communication",
+      "tags": [
+        "spine",
+        "discovery",
+        "founder-business-ops"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "loom",
+        "shelf": "discovery",
         "availability": "not_available_yet",
         "routes": []
       }
@@ -2790,6 +4658,27 @@
       }
     },
     {
+      "name": "spine-mailerlite",
+      "source": "./plugins/mailerlite",
+      "displayName": "Spine · MailerLite",
+      "description": "MailerLite (Marketing automation and email) Spine Workspace listing. The connection route is not available yet.",
+      "category": "Marketing automation and email",
+      "tags": [
+        "spine",
+        "discovery",
+        "marketing"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "mailerlite",
+        "shelf": "discovery",
+        "availability": "not_available_yet",
+        "routes": []
+      }
+    },
+    {
       "name": "spine-marketo",
       "source": "./plugins/marketo",
       "displayName": "Spine · Adobe Marketo Engage",
@@ -2811,6 +4700,70 @@
         "routes": [
           "spine-connector"
         ]
+      }
+    },
+    {
+      "name": "spine-matomo",
+      "source": "./plugins/matomo",
+      "displayName": "Spine · Matomo",
+      "description": "Matomo (Web and product analytics) Spine Workspace listing. The connection route is not available yet.",
+      "category": "Web and product analytics",
+      "tags": [
+        "spine",
+        "discovery",
+        "marketing",
+        "product-engineering"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "matomo",
+        "shelf": "discovery",
+        "availability": "not_available_yet",
+        "routes": []
+      }
+    },
+    {
+      "name": "spine-maxio",
+      "source": "./plugins/maxio",
+      "displayName": "Spine · Maxio",
+      "description": "Maxio (Finance and billing) Spine Workspace listing. The connection route is not available yet.",
+      "category": "Finance and billing",
+      "tags": [
+        "spine",
+        "discovery",
+        "finance"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "maxio",
+        "shelf": "discovery",
+        "availability": "not_available_yet",
+        "routes": []
+      }
+    },
+    {
+      "name": "spine-mercury",
+      "source": "./plugins/mercury",
+      "displayName": "Spine · Mercury",
+      "description": "Mercury (Finance and billing) Spine Workspace listing. The connection route is not available yet.",
+      "category": "Finance and billing",
+      "tags": [
+        "spine",
+        "discovery",
+        "finance"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "mercury",
+        "shelf": "discovery",
+        "availability": "not_available_yet",
+        "routes": []
       }
     },
     {
@@ -2908,6 +4861,140 @@
       }
     },
     {
+      "name": "spine-microsoft-bookings",
+      "source": "./plugins/microsoft-bookings",
+      "displayName": "Spine · Microsoft Bookings",
+      "description": "Microsoft Bookings (Scheduling) Spine Workspace listing. The connection route is not available yet.",
+      "category": "Scheduling",
+      "tags": [
+        "spine",
+        "discovery",
+        "sales",
+        "account-success",
+        "founder-business-ops"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "microsoft-bookings",
+        "shelf": "discovery",
+        "availability": "not_available_yet",
+        "routes": []
+      }
+    },
+    {
+      "name": "spine-microsoft-clarity",
+      "source": "./plugins/microsoft-clarity",
+      "displayName": "Spine · Microsoft Clarity",
+      "description": "Microsoft Clarity (Web and product analytics) Spine Workspace listing. The connection route is not available yet.",
+      "category": "Web and product analytics",
+      "tags": [
+        "spine",
+        "discovery",
+        "marketing",
+        "product-engineering"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "microsoft-clarity",
+        "shelf": "discovery",
+        "availability": "not_available_yet",
+        "routes": []
+      }
+    },
+    {
+      "name": "spine-microsoft-forms",
+      "source": "./plugins/microsoft-forms",
+      "displayName": "Spine · Microsoft Forms",
+      "description": "Microsoft Forms (Forms and surveys) Spine Workspace listing. The connection route is not available yet.",
+      "category": "Forms and surveys",
+      "tags": [
+        "spine",
+        "discovery",
+        "marketing",
+        "account-success"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "microsoft-forms",
+        "shelf": "discovery",
+        "availability": "not_available_yet",
+        "routes": []
+      }
+    },
+    {
+      "name": "spine-microsoft-planner",
+      "source": "./plugins/microsoft-planner",
+      "displayName": "Spine · Microsoft Planner",
+      "description": "Microsoft Planner (Work management) Spine Workspace listing. The connection route is not available yet.",
+      "category": "Work management",
+      "tags": [
+        "spine",
+        "discovery",
+        "services",
+        "product-engineering",
+        "founder-business-ops"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "microsoft-planner",
+        "shelf": "discovery",
+        "availability": "not_available_yet",
+        "routes": []
+      }
+    },
+    {
+      "name": "spine-microsoft-sql-server",
+      "source": "./plugins/microsoft-sql-server",
+      "displayName": "Spine · Microsoft SQL Server",
+      "description": "Microsoft SQL Server (Data and BI) Spine Workspace listing. The connection route is not available yet.",
+      "category": "Data and BI",
+      "tags": [
+        "spine",
+        "discovery",
+        "founder-business-ops",
+        "revops"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "microsoft-sql-server",
+        "shelf": "discovery",
+        "availability": "not_available_yet",
+        "routes": []
+      }
+    },
+    {
+      "name": "spine-miro",
+      "source": "./plugins/miro",
+      "displayName": "Spine · Miro",
+      "description": "Miro (Content, CMS and design) Spine Workspace listing. The connection route is not available yet.",
+      "category": "Content, CMS and design",
+      "tags": [
+        "spine",
+        "discovery",
+        "content",
+        "marketing"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "miro",
+        "shelf": "discovery",
+        "availability": "not_available_yet",
+        "routes": []
+      }
+    },
+    {
       "name": "spine-mixpanel",
       "source": "./plugins/mixpanel",
       "displayName": "Spine · Mixpanel",
@@ -2983,6 +5070,71 @@
       }
     },
     {
+      "name": "spine-mongodb",
+      "source": "./plugins/mongodb",
+      "displayName": "Spine · MongoDB",
+      "description": "MongoDB (Data and BI) Spine Workspace listing. The connection route is not available yet.",
+      "category": "Data and BI",
+      "tags": [
+        "spine",
+        "discovery",
+        "founder-business-ops",
+        "revops"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "mongodb",
+        "shelf": "discovery",
+        "availability": "not_available_yet",
+        "routes": []
+      }
+    },
+    {
+      "name": "spine-moz",
+      "source": "./plugins/moz",
+      "displayName": "Spine · Moz",
+      "description": "Moz (SEO and market intelligence) Spine Workspace listing. The connection route is not available yet.",
+      "category": "SEO and market intelligence",
+      "tags": [
+        "spine",
+        "discovery",
+        "marketing",
+        "content"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "moz",
+        "shelf": "discovery",
+        "availability": "not_available_yet",
+        "routes": []
+      }
+    },
+    {
+      "name": "spine-myob",
+      "source": "./plugins/myob",
+      "displayName": "Spine · MYOB",
+      "description": "MYOB (Finance and billing) Spine Workspace listing. The connection route is not available yet.",
+      "category": "Finance and billing",
+      "tags": [
+        "spine",
+        "discovery",
+        "finance"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "myob",
+        "shelf": "discovery",
+        "availability": "not_available_yet",
+        "routes": []
+      }
+    },
+    {
       "name": "spine-mysql",
       "source": "./plugins/mysql",
       "displayName": "Spine · MySQL",
@@ -3008,6 +5160,67 @@
       }
     },
     {
+      "name": "spine-navan",
+      "source": "./plugins/navan",
+      "displayName": "Spine · Navan",
+      "description": "Navan (Finance and billing) Spine Workspace listing. The connection route is not available yet.",
+      "category": "Finance and billing",
+      "tags": [
+        "spine",
+        "discovery",
+        "finance"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "navan",
+        "shelf": "discovery",
+        "availability": "not_available_yet",
+        "routes": []
+      }
+    },
+    {
+      "name": "spine-neon",
+      "source": "./plugins/neon",
+      "displayName": "Spine · Neon",
+      "description": "Neon (Project infrastructure) Spine Workspace listing. The connection route is not available yet.",
+      "category": "Project infrastructure",
+      "tags": [
+        "spine",
+        "project"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "neon",
+        "shelf": "project",
+        "availability": "not_available_yet",
+        "routes": []
+      }
+    },
+    {
+      "name": "spine-netlify",
+      "source": "./plugins/netlify",
+      "displayName": "Spine · Netlify",
+      "description": "Netlify (Project infrastructure) Spine Workspace listing. The connection route is not available yet.",
+      "category": "Project infrastructure",
+      "tags": [
+        "spine",
+        "project"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "netlify",
+        "shelf": "project",
+        "availability": "not_available_yet",
+        "routes": []
+      }
+    },
+    {
       "name": "spine-netsuite",
       "source": "./plugins/netsuite",
       "displayName": "Spine · NetSuite",
@@ -3025,6 +5238,27 @@
         "catalogId": "netsuite",
         "platformId": "netsuite",
         "shelf": "apps",
+        "availability": "not_available_yet",
+        "routes": []
+      }
+    },
+    {
+      "name": "spine-new-relic",
+      "source": "./plugins/new-relic",
+      "displayName": "Spine · New Relic",
+      "description": "New Relic (Engineering and delivery) Spine Workspace listing. The connection route is not available yet.",
+      "category": "Engineering and delivery",
+      "tags": [
+        "spine",
+        "discovery",
+        "product-engineering"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "new-relic",
+        "shelf": "discovery",
         "availability": "not_available_yet",
         "routes": []
       }
@@ -3053,6 +5287,27 @@
           "spine-connector",
           "composio-managed"
         ]
+      }
+    },
+    {
+      "name": "spine-omnisend",
+      "source": "./plugins/omnisend",
+      "displayName": "Spine · Omnisend",
+      "description": "Omnisend (Marketing automation and email) Spine Workspace listing. The connection route is not available yet.",
+      "category": "Marketing automation and email",
+      "tags": [
+        "spine",
+        "discovery",
+        "marketing"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "omnisend",
+        "shelf": "discovery",
+        "availability": "not_available_yet",
+        "routes": []
       }
     },
     {
@@ -3099,6 +5354,27 @@
         "catalogId": "onetrust",
         "platformId": "onetrust",
         "shelf": "apps",
+        "availability": "not_available_yet",
+        "routes": []
+      }
+    },
+    {
+      "name": "spine-oracle-eloqua",
+      "source": "./plugins/oracle-eloqua",
+      "displayName": "Spine · Oracle Eloqua",
+      "description": "Oracle Eloqua (Marketing automation and email) Spine Workspace listing. The connection route is not available yet.",
+      "category": "Marketing automation and email",
+      "tags": [
+        "spine",
+        "discovery",
+        "marketing"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "oracle-eloqua",
+        "shelf": "discovery",
         "availability": "not_available_yet",
         "routes": []
       }
@@ -3198,6 +5474,27 @@
       }
     },
     {
+      "name": "spine-oyster",
+      "source": "./plugins/oyster",
+      "displayName": "Spine · Oyster",
+      "description": "Oyster (People and recruiting) Spine Workspace listing. The connection route is not available yet.",
+      "category": "People and recruiting",
+      "tags": [
+        "spine",
+        "discovery",
+        "human-resources"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "oyster",
+        "shelf": "discovery",
+        "availability": "not_available_yet",
+        "routes": []
+      }
+    },
+    {
       "name": "spine-paddle",
       "source": "./plugins/paddle",
       "displayName": "Spine · Paddle",
@@ -3271,6 +5568,48 @@
       }
     },
     {
+      "name": "spine-paylocity",
+      "source": "./plugins/paylocity",
+      "displayName": "Spine · Paylocity",
+      "description": "Paylocity (People and recruiting) Spine Workspace listing. The connection route is not available yet.",
+      "category": "People and recruiting",
+      "tags": [
+        "spine",
+        "discovery",
+        "human-resources"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "paylocity",
+        "shelf": "discovery",
+        "availability": "not_available_yet",
+        "routes": []
+      }
+    },
+    {
+      "name": "spine-payoneer",
+      "source": "./plugins/payoneer",
+      "displayName": "Spine · Payoneer",
+      "description": "Payoneer (Finance and billing) Spine Workspace listing. The connection route is not available yet.",
+      "category": "Finance and billing",
+      "tags": [
+        "spine",
+        "discovery",
+        "finance"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "payoneer",
+        "shelf": "discovery",
+        "availability": "not_available_yet",
+        "routes": []
+      }
+    },
+    {
       "name": "spine-paypal",
       "source": "./plugins/paypal",
       "displayName": "Spine · PayPal",
@@ -3288,6 +5627,27 @@
         "catalogId": "paypal",
         "platformId": "paypal",
         "shelf": "apps",
+        "availability": "not_available_yet",
+        "routes": []
+      }
+    },
+    {
+      "name": "spine-payu",
+      "source": "./plugins/payu",
+      "displayName": "Spine · PayU",
+      "description": "PayU (Finance and billing) Spine Workspace listing. The connection route is not available yet.",
+      "category": "Finance and billing",
+      "tags": [
+        "spine",
+        "discovery",
+        "finance"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "payu",
+        "shelf": "discovery",
         "availability": "not_available_yet",
         "routes": []
       }
@@ -3316,6 +5676,27 @@
       }
     },
     {
+      "name": "spine-people-ai",
+      "source": "./plugins/people-ai",
+      "displayName": "Spine · People.ai",
+      "description": "People.ai (Revenue intelligence) Spine Workspace listing. The connection route is not available yet.",
+      "category": "Revenue intelligence",
+      "tags": [
+        "spine",
+        "discovery",
+        "revops"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "people-ai",
+        "shelf": "discovery",
+        "availability": "not_available_yet",
+        "routes": []
+      }
+    },
+    {
       "name": "spine-personio",
       "source": "./plugins/personio",
       "displayName": "Spine · Personio",
@@ -3333,6 +5714,49 @@
         "catalogId": "personio",
         "platformId": "personio",
         "shelf": "apps",
+        "availability": "not_available_yet",
+        "routes": []
+      }
+    },
+    {
+      "name": "spine-pinterest",
+      "source": "./plugins/pinterest",
+      "displayName": "Spine · Pinterest",
+      "description": "Pinterest (Social media) Spine Workspace listing. The connection route is not available yet.",
+      "category": "Social media",
+      "tags": [
+        "spine",
+        "discovery",
+        "marketing",
+        "content"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "pinterest",
+        "shelf": "discovery",
+        "availability": "not_available_yet",
+        "routes": []
+      }
+    },
+    {
+      "name": "spine-pinterest-ads",
+      "source": "./plugins/pinterest-ads",
+      "displayName": "Spine · Pinterest Ads",
+      "description": "Pinterest Ads (Advertising) Spine Workspace listing. The connection route is not available yet.",
+      "category": "Advertising",
+      "tags": [
+        "spine",
+        "discovery",
+        "marketing"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "pinterest-ads",
+        "shelf": "discovery",
         "availability": "not_available_yet",
         "routes": []
       }
@@ -3388,6 +5812,28 @@
       }
     },
     {
+      "name": "spine-plausible",
+      "source": "./plugins/plausible",
+      "displayName": "Spine · Plausible Analytics",
+      "description": "Plausible Analytics (Web and product analytics) Spine Workspace listing. The connection route is not available yet.",
+      "category": "Web and product analytics",
+      "tags": [
+        "spine",
+        "discovery",
+        "marketing",
+        "product-engineering"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "plausible",
+        "shelf": "discovery",
+        "availability": "not_available_yet",
+        "routes": []
+      }
+    },
+    {
       "name": "spine-postgresql",
       "source": "./plugins/postgresql",
       "displayName": "Spine · PostgreSQL",
@@ -3438,6 +5884,27 @@
       }
     },
     {
+      "name": "spine-postmark",
+      "source": "./plugins/postmark",
+      "displayName": "Spine · Postmark",
+      "description": "Postmark (Marketing automation and email) Spine Workspace listing. The connection route is not available yet.",
+      "category": "Marketing automation and email",
+      "tags": [
+        "spine",
+        "discovery",
+        "marketing"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "postmark",
+        "shelf": "discovery",
+        "availability": "not_available_yet",
+        "routes": []
+      }
+    },
+    {
       "name": "spine-power-bi",
       "source": "./plugins/power-bi",
       "displayName": "Spine · Power BI",
@@ -3456,6 +5923,92 @@
         "catalogId": "power-bi",
         "platformId": "power-bi",
         "shelf": "apps",
+        "availability": "not_available_yet",
+        "routes": []
+      }
+    },
+    {
+      "name": "spine-proposify",
+      "source": "./plugins/proposify",
+      "displayName": "Spine · Proposify",
+      "description": "Proposify (Proposals and e-signature) Spine Workspace listing. The connection route is not available yet.",
+      "category": "Proposals and e-signature",
+      "tags": [
+        "spine",
+        "discovery",
+        "sales",
+        "legal-compliance"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "proposify",
+        "shelf": "discovery",
+        "availability": "not_available_yet",
+        "routes": []
+      }
+    },
+    {
+      "name": "spine-pulumi",
+      "source": "./plugins/pulumi",
+      "displayName": "Spine · Pulumi",
+      "description": "Pulumi (Project infrastructure) Spine Workspace listing. The connection route is not available yet.",
+      "category": "Project infrastructure",
+      "tags": [
+        "spine",
+        "project"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "pulumi",
+        "shelf": "project",
+        "availability": "not_available_yet",
+        "routes": []
+      }
+    },
+    {
+      "name": "spine-qlik-sense",
+      "source": "./plugins/qlik-sense",
+      "displayName": "Spine · Qlik Sense",
+      "description": "Qlik Sense (Data and BI) Spine Workspace listing. The connection route is not available yet.",
+      "category": "Data and BI",
+      "tags": [
+        "spine",
+        "discovery",
+        "founder-business-ops",
+        "revops"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "qlik-sense",
+        "shelf": "discovery",
+        "availability": "not_available_yet",
+        "routes": []
+      }
+    },
+    {
+      "name": "spine-qualtrics",
+      "source": "./plugins/qualtrics",
+      "displayName": "Spine · Qualtrics",
+      "description": "Qualtrics (Forms and surveys) Spine Workspace listing. The connection route is not available yet.",
+      "category": "Forms and surveys",
+      "tags": [
+        "spine",
+        "discovery",
+        "marketing",
+        "account-success"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "qualtrics",
+        "shelf": "discovery",
         "availability": "not_available_yet",
         "routes": []
       }
@@ -3483,6 +6036,48 @@
           "spine-connector",
           "composio-managed"
         ]
+      }
+    },
+    {
+      "name": "spine-qwilr",
+      "source": "./plugins/qwilr",
+      "displayName": "Spine · Qwilr",
+      "description": "Qwilr (Proposals and e-signature) Spine Workspace listing. The connection route is not available yet.",
+      "category": "Proposals and e-signature",
+      "tags": [
+        "spine",
+        "discovery",
+        "sales",
+        "legal-compliance"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "qwilr",
+        "shelf": "discovery",
+        "availability": "not_available_yet",
+        "routes": []
+      }
+    },
+    {
+      "name": "spine-railway",
+      "source": "./plugins/railway",
+      "displayName": "Spine · Railway",
+      "description": "Railway (Project infrastructure) Spine Workspace listing. The connection route is not available yet.",
+      "category": "Project infrastructure",
+      "tags": [
+        "spine",
+        "project"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "railway",
+        "shelf": "project",
+        "availability": "not_available_yet",
+        "routes": []
       }
     },
     {
@@ -3533,6 +6128,28 @@
       }
     },
     {
+      "name": "spine-read-ai",
+      "source": "./plugins/read-ai",
+      "displayName": "Spine · Read AI",
+      "description": "Read AI (Conversation intelligence) Spine Workspace listing. The connection route is not available yet.",
+      "category": "Conversation intelligence",
+      "tags": [
+        "spine",
+        "discovery",
+        "sales",
+        "account-success"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "read-ai",
+        "shelf": "discovery",
+        "availability": "not_available_yet",
+        "routes": []
+      }
+    },
+    {
       "name": "spine-recurly",
       "source": "./plugins/recurly",
       "displayName": "Spine · Recurly",
@@ -3557,6 +6174,49 @@
       }
     },
     {
+      "name": "spine-reddit",
+      "source": "./plugins/reddit",
+      "displayName": "Spine · Reddit",
+      "description": "Reddit (Social media) Spine Workspace listing. The connection route is not available yet.",
+      "category": "Social media",
+      "tags": [
+        "spine",
+        "discovery",
+        "marketing",
+        "content"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "reddit",
+        "shelf": "discovery",
+        "availability": "not_available_yet",
+        "routes": []
+      }
+    },
+    {
+      "name": "spine-reddit-ads",
+      "source": "./plugins/reddit-ads",
+      "displayName": "Spine · Reddit Ads",
+      "description": "Reddit Ads (Advertising) Spine Workspace listing. The connection route is not available yet.",
+      "category": "Advertising",
+      "tags": [
+        "spine",
+        "discovery",
+        "marketing"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "reddit-ads",
+        "shelf": "discovery",
+        "availability": "not_available_yet",
+        "routes": []
+      }
+    },
+    {
       "name": "spine-redshift",
       "source": "./plugins/redshift",
       "displayName": "Spine · Amazon Redshift",
@@ -3575,6 +6235,110 @@
         "catalogId": "redshift",
         "platformId": "redshift",
         "shelf": "apps",
+        "availability": "not_available_yet",
+        "routes": []
+      }
+    },
+    {
+      "name": "spine-remote-com",
+      "source": "./plugins/remote-com",
+      "displayName": "Spine · Remote",
+      "description": "Remote (People and recruiting) Spine Workspace listing. The connection route is not available yet.",
+      "category": "People and recruiting",
+      "tags": [
+        "spine",
+        "discovery",
+        "human-resources"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "remote-com",
+        "shelf": "discovery",
+        "availability": "not_available_yet",
+        "routes": []
+      }
+    },
+    {
+      "name": "spine-render",
+      "source": "./plugins/render",
+      "displayName": "Spine · Render",
+      "description": "Render (Project infrastructure) Spine Workspace listing. The connection route is not available yet.",
+      "category": "Project infrastructure",
+      "tags": [
+        "spine",
+        "project"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "render",
+        "shelf": "project",
+        "availability": "not_available_yet",
+        "routes": []
+      }
+    },
+    {
+      "name": "spine-reply-io",
+      "source": "./plugins/reply-io",
+      "displayName": "Spine · Reply.io",
+      "description": "Reply.io (Sales engagement and prospecting) Spine Workspace listing. The connection route is not available yet.",
+      "category": "Sales engagement and prospecting",
+      "tags": [
+        "spine",
+        "discovery",
+        "sales"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "reply-io",
+        "shelf": "discovery",
+        "availability": "not_available_yet",
+        "routes": []
+      }
+    },
+    {
+      "name": "spine-resend",
+      "source": "./plugins/resend",
+      "displayName": "Spine · Resend",
+      "description": "Resend (Marketing automation and email) Spine Workspace listing. The connection route is not available yet.",
+      "category": "Marketing automation and email",
+      "tags": [
+        "spine",
+        "discovery",
+        "marketing"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "resend",
+        "shelf": "discovery",
+        "availability": "not_available_yet",
+        "routes": []
+      }
+    },
+    {
+      "name": "spine-ringcentral",
+      "source": "./plugins/ringcentral",
+      "displayName": "Spine · RingCentral",
+      "description": "RingCentral (Communication) Spine Workspace listing. The connection route is not available yet.",
+      "category": "Communication",
+      "tags": [
+        "spine",
+        "discovery",
+        "founder-business-ops"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "ringcentral",
+        "shelf": "discovery",
         "availability": "not_available_yet",
         "routes": []
       }
@@ -3604,6 +6368,70 @@
       }
     },
     {
+      "name": "spine-rocketreach",
+      "source": "./plugins/rocketreach",
+      "displayName": "Spine · RocketReach",
+      "description": "RocketReach (Sales engagement and prospecting) Spine Workspace listing. The connection route is not available yet.",
+      "category": "Sales engagement and prospecting",
+      "tags": [
+        "spine",
+        "discovery",
+        "sales"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "rocketreach",
+        "shelf": "discovery",
+        "availability": "not_available_yet",
+        "routes": []
+      }
+    },
+    {
+      "name": "spine-rudderstack",
+      "source": "./plugins/rudderstack",
+      "displayName": "Spine · RudderStack",
+      "description": "RudderStack (Web and product analytics) Spine Workspace listing. The connection route is not available yet.",
+      "category": "Web and product analytics",
+      "tags": [
+        "spine",
+        "discovery",
+        "marketing",
+        "product-engineering"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "rudderstack",
+        "shelf": "discovery",
+        "availability": "not_available_yet",
+        "routes": []
+      }
+    },
+    {
+      "name": "spine-sage-intacct",
+      "source": "./plugins/sage-intacct",
+      "displayName": "Spine · Sage Intacct",
+      "description": "Sage Intacct (Finance and billing) Spine Workspace listing. The connection route is not available yet.",
+      "category": "Finance and billing",
+      "tags": [
+        "spine",
+        "discovery",
+        "finance"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "sage-intacct",
+        "shelf": "discovery",
+        "availability": "not_available_yet",
+        "routes": []
+      }
+    },
+    {
       "name": "spine-salesforce",
       "source": "./plugins/salesforce",
       "displayName": "Spine · Salesforce",
@@ -3628,6 +6456,27 @@
           "spine-connector",
           "composio-managed"
         ]
+      }
+    },
+    {
+      "name": "spine-salesforce-marketing-cloud",
+      "source": "./plugins/salesforce-marketing-cloud",
+      "displayName": "Spine · Salesforce Marketing Cloud",
+      "description": "Salesforce Marketing Cloud (Marketing automation and email) Spine Workspace listing. The connection route is not available yet.",
+      "category": "Marketing automation and email",
+      "tags": [
+        "spine",
+        "discovery",
+        "marketing"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "salesforce-marketing-cloud",
+        "shelf": "discovery",
+        "availability": "not_available_yet",
+        "routes": []
       }
     },
     {
@@ -3675,6 +6524,114 @@
         "routes": [
           "composio-user-key"
         ]
+      }
+    },
+    {
+      "name": "spine-sap-concur",
+      "source": "./plugins/sap-concur",
+      "displayName": "Spine · SAP Concur",
+      "description": "SAP Concur (Finance and billing) Spine Workspace listing. The connection route is not available yet.",
+      "category": "Finance and billing",
+      "tags": [
+        "spine",
+        "discovery",
+        "finance"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "sap-concur",
+        "shelf": "discovery",
+        "availability": "not_available_yet",
+        "routes": []
+      }
+    },
+    {
+      "name": "spine-savvycal",
+      "source": "./plugins/savvycal",
+      "displayName": "Spine · SavvyCal",
+      "description": "SavvyCal (Scheduling) Spine Workspace listing. The connection route is not available yet.",
+      "category": "Scheduling",
+      "tags": [
+        "spine",
+        "discovery",
+        "sales",
+        "account-success",
+        "founder-business-ops"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "savvycal",
+        "shelf": "discovery",
+        "availability": "not_available_yet",
+        "routes": []
+      }
+    },
+    {
+      "name": "spine-se-ranking",
+      "source": "./plugins/se-ranking",
+      "displayName": "Spine · SE Ranking",
+      "description": "SE Ranking (SEO and market intelligence) Spine Workspace listing. The connection route is not available yet.",
+      "category": "SEO and market intelligence",
+      "tags": [
+        "spine",
+        "discovery",
+        "marketing",
+        "content"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "se-ranking",
+        "shelf": "discovery",
+        "availability": "not_available_yet",
+        "routes": []
+      }
+    },
+    {
+      "name": "spine-seamless-ai",
+      "source": "./plugins/seamless-ai",
+      "displayName": "Spine · Seamless.AI",
+      "description": "Seamless.AI (Sales engagement and prospecting) Spine Workspace listing. The connection route is not available yet.",
+      "category": "Sales engagement and prospecting",
+      "tags": [
+        "spine",
+        "discovery",
+        "sales"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "seamless-ai",
+        "shelf": "discovery",
+        "availability": "not_available_yet",
+        "routes": []
+      }
+    },
+    {
+      "name": "spine-secureframe",
+      "source": "./plugins/secureframe",
+      "displayName": "Spine · Secureframe",
+      "description": "Secureframe (Legal and compliance) Spine Workspace listing. The connection route is not available yet.",
+      "category": "Legal and compliance",
+      "tags": [
+        "spine",
+        "discovery",
+        "legal-compliance"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "secureframe",
+        "shelf": "discovery",
+        "availability": "not_available_yet",
+        "routes": []
       }
     },
     {
@@ -3829,6 +6786,27 @@
       }
     },
     {
+      "name": "spine-shippo",
+      "source": "./plugins/shippo",
+      "displayName": "Spine · Shippo",
+      "description": "Shippo (Commerce and logistics) Spine Workspace listing. The connection route is not available yet.",
+      "category": "Commerce and logistics",
+      "tags": [
+        "spine",
+        "discovery",
+        "founder-business-ops"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "shippo",
+        "shelf": "discovery",
+        "availability": "not_available_yet",
+        "routes": []
+      }
+    },
+    {
       "name": "spine-shiprocket",
       "source": "./plugins/shiprocket",
       "displayName": "Spine · Shiprocket",
@@ -3850,6 +6828,27 @@
         "routes": [
           "spine-connector"
         ]
+      }
+    },
+    {
+      "name": "spine-shipstation",
+      "source": "./plugins/shipstation",
+      "displayName": "Spine · ShipStation",
+      "description": "ShipStation (Commerce and logistics) Spine Workspace listing. The connection route is not available yet.",
+      "category": "Commerce and logistics",
+      "tags": [
+        "spine",
+        "discovery",
+        "founder-business-ops"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "shipstation",
+        "shelf": "discovery",
+        "availability": "not_available_yet",
+        "routes": []
       }
     },
     {
@@ -3877,6 +6876,50 @@
       }
     },
     {
+      "name": "spine-sigma",
+      "source": "./plugins/sigma",
+      "displayName": "Spine · Sigma Computing",
+      "description": "Sigma Computing (Data and BI) Spine Workspace listing. The connection route is not available yet.",
+      "category": "Data and BI",
+      "tags": [
+        "spine",
+        "discovery",
+        "founder-business-ops",
+        "revops"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "sigma",
+        "shelf": "discovery",
+        "availability": "not_available_yet",
+        "routes": []
+      }
+    },
+    {
+      "name": "spine-signnow",
+      "source": "./plugins/signnow",
+      "displayName": "Spine · signNow",
+      "description": "signNow (Proposals and e-signature) Spine Workspace listing. The connection route is not available yet.",
+      "category": "Proposals and e-signature",
+      "tags": [
+        "spine",
+        "discovery",
+        "sales",
+        "legal-compliance"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "signnow",
+        "shelf": "discovery",
+        "availability": "not_available_yet",
+        "routes": []
+      }
+    },
+    {
       "name": "spine-similarweb",
       "source": "./plugins/similarweb",
       "displayName": "Spine · Similarweb",
@@ -3895,6 +6938,28 @@
         "catalogId": "similarweb",
         "platformId": "similarweb",
         "shelf": "apps",
+        "availability": "not_available_yet",
+        "routes": []
+      }
+    },
+    {
+      "name": "spine-slab",
+      "source": "./plugins/slab",
+      "displayName": "Spine · Slab",
+      "description": "Slab (Files and knowledge) Spine Workspace listing. The connection route is not available yet.",
+      "category": "Files and knowledge",
+      "tags": [
+        "spine",
+        "discovery",
+        "founder-business-ops",
+        "content"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "slab",
+        "shelf": "discovery",
         "availability": "not_available_yet",
         "routes": []
       }
@@ -3925,6 +6990,48 @@
       }
     },
     {
+      "name": "spine-smartlead",
+      "source": "./plugins/smartlead",
+      "displayName": "Spine · Smartlead",
+      "description": "Smartlead (Sales engagement and prospecting) Spine Workspace listing. The connection route is not available yet.",
+      "category": "Sales engagement and prospecting",
+      "tags": [
+        "spine",
+        "discovery",
+        "sales"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "smartlead",
+        "shelf": "discovery",
+        "availability": "not_available_yet",
+        "routes": []
+      }
+    },
+    {
+      "name": "spine-smartrecruiters",
+      "source": "./plugins/smartrecruiters",
+      "displayName": "Spine · SmartRecruiters",
+      "description": "SmartRecruiters (People and recruiting) Spine Workspace listing. The connection route is not available yet.",
+      "category": "People and recruiting",
+      "tags": [
+        "spine",
+        "discovery",
+        "human-resources"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "smartrecruiters",
+        "shelf": "discovery",
+        "availability": "not_available_yet",
+        "routes": []
+      }
+    },
+    {
       "name": "spine-smartsheet",
       "source": "./plugins/smartsheet",
       "displayName": "Spine · Smartsheet",
@@ -3951,6 +7058,27 @@
       }
     },
     {
+      "name": "spine-snapchat-ads",
+      "source": "./plugins/snapchat-ads",
+      "displayName": "Spine · Snapchat Ads",
+      "description": "Snapchat Ads (Advertising) Spine Workspace listing. The connection route is not available yet.",
+      "category": "Advertising",
+      "tags": [
+        "spine",
+        "discovery",
+        "marketing"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "snapchat-ads",
+        "shelf": "discovery",
+        "availability": "not_available_yet",
+        "routes": []
+      }
+    },
+    {
       "name": "spine-snowflake",
       "source": "./plugins/snowflake",
       "displayName": "Spine · Snowflake",
@@ -3974,6 +7102,69 @@
       }
     },
     {
+      "name": "spine-splunk",
+      "source": "./plugins/splunk",
+      "displayName": "Spine · Splunk",
+      "description": "Splunk (Engineering and delivery) Spine Workspace listing. The connection route is not available yet.",
+      "category": "Engineering and delivery",
+      "tags": [
+        "spine",
+        "discovery",
+        "product-engineering"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "splunk",
+        "shelf": "discovery",
+        "availability": "not_available_yet",
+        "routes": []
+      }
+    },
+    {
+      "name": "spine-spotdraft",
+      "source": "./plugins/spotdraft",
+      "displayName": "Spine · SpotDraft",
+      "description": "SpotDraft (Legal and compliance) Spine Workspace listing. The connection route is not available yet.",
+      "category": "Legal and compliance",
+      "tags": [
+        "spine",
+        "discovery",
+        "legal-compliance"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "spotdraft",
+        "shelf": "discovery",
+        "availability": "not_available_yet",
+        "routes": []
+      }
+    },
+    {
+      "name": "spine-sprinto",
+      "source": "./plugins/sprinto",
+      "displayName": "Spine · Sprinto",
+      "description": "Sprinto (Legal and compliance) Spine Workspace listing. The connection route is not available yet.",
+      "category": "Legal and compliance",
+      "tags": [
+        "spine",
+        "discovery",
+        "legal-compliance"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "sprinto",
+        "shelf": "discovery",
+        "availability": "not_available_yet",
+        "routes": []
+      }
+    },
+    {
       "name": "spine-sprout-social",
       "source": "./plugins/sprout-social",
       "displayName": "Spine · Sprout Social",
@@ -3992,6 +7183,93 @@
         "catalogId": "sprout-social",
         "platformId": "sprout-social",
         "shelf": "apps",
+        "availability": "not_available_yet",
+        "routes": []
+      }
+    },
+    {
+      "name": "spine-spyfu",
+      "source": "./plugins/spyfu",
+      "displayName": "Spine · SpyFu",
+      "description": "SpyFu (SEO and market intelligence) Spine Workspace listing. The connection route is not available yet.",
+      "category": "SEO and market intelligence",
+      "tags": [
+        "spine",
+        "discovery",
+        "marketing",
+        "content"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "spyfu",
+        "shelf": "discovery",
+        "availability": "not_available_yet",
+        "routes": []
+      }
+    },
+    {
+      "name": "spine-square",
+      "source": "./plugins/square",
+      "displayName": "Spine · Square",
+      "description": "Square (Finance and billing) Spine Workspace listing. The connection route is not available yet.",
+      "category": "Finance and billing",
+      "tags": [
+        "spine",
+        "discovery",
+        "finance"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "square",
+        "shelf": "discovery",
+        "availability": "not_available_yet",
+        "routes": []
+      }
+    },
+    {
+      "name": "spine-squarespace",
+      "source": "./plugins/squarespace",
+      "displayName": "Spine · Squarespace",
+      "description": "Squarespace (Content, CMS and design) Spine Workspace listing. The connection route is not available yet.",
+      "category": "Content, CMS and design",
+      "tags": [
+        "spine",
+        "discovery",
+        "content",
+        "marketing"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "squarespace",
+        "shelf": "discovery",
+        "availability": "not_available_yet",
+        "routes": []
+      }
+    },
+    {
+      "name": "spine-storyblok",
+      "source": "./plugins/storyblok",
+      "displayName": "Spine · Storyblok",
+      "description": "Storyblok (Content, CMS and design) Spine Workspace listing. The connection route is not available yet.",
+      "category": "Content, CMS and design",
+      "tags": [
+        "spine",
+        "discovery",
+        "content",
+        "marketing"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "storyblok",
+        "shelf": "discovery",
         "availability": "not_available_yet",
         "routes": []
       }
@@ -4042,6 +7320,49 @@
           "spine-connector",
           "composio-managed"
         ]
+      }
+    },
+    {
+      "name": "spine-sugarcrm",
+      "source": "./plugins/sugarcrm",
+      "displayName": "Spine · SugarCRM",
+      "description": "SugarCRM (CRM) Spine Workspace listing. The connection route is not available yet.",
+      "category": "CRM",
+      "tags": [
+        "spine",
+        "discovery",
+        "sales",
+        "revops",
+        "account-success"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "sugarcrm",
+        "shelf": "discovery",
+        "availability": "not_available_yet",
+        "routes": []
+      }
+    },
+    {
+      "name": "spine-supabase",
+      "source": "./plugins/supabase",
+      "displayName": "Spine · Supabase",
+      "description": "Supabase (Project infrastructure) Spine Workspace listing. The connection route is not available yet.",
+      "category": "Project infrastructure",
+      "tags": [
+        "spine",
+        "project"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "supabase",
+        "shelf": "project",
+        "availability": "not_available_yet",
+        "routes": []
       }
     },
     {
@@ -4168,6 +7489,71 @@
       }
     },
     {
+      "name": "spine-teamtailor",
+      "source": "./plugins/teamtailor",
+      "displayName": "Spine · Teamtailor",
+      "description": "Teamtailor (People and recruiting) Spine Workspace listing. The connection route is not available yet.",
+      "category": "People and recruiting",
+      "tags": [
+        "spine",
+        "discovery",
+        "human-resources"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "teamtailor",
+        "shelf": "discovery",
+        "availability": "not_available_yet",
+        "routes": []
+      }
+    },
+    {
+      "name": "spine-teamwork",
+      "source": "./plugins/teamwork",
+      "displayName": "Spine · Teamwork.com",
+      "description": "Teamwork.com (Work management) Spine Workspace listing. The connection route is not available yet.",
+      "category": "Work management",
+      "tags": [
+        "spine",
+        "discovery",
+        "services",
+        "product-engineering",
+        "founder-business-ops"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "teamwork",
+        "shelf": "discovery",
+        "availability": "not_available_yet",
+        "routes": []
+      }
+    },
+    {
+      "name": "spine-telegram",
+      "source": "./plugins/telegram",
+      "displayName": "Spine · Telegram",
+      "description": "Telegram (Communication) Spine Workspace listing. The connection route is not available yet.",
+      "category": "Communication",
+      "tags": [
+        "spine",
+        "discovery",
+        "founder-business-ops"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "telegram",
+        "shelf": "discovery",
+        "availability": "not_available_yet",
+        "routes": []
+      }
+    },
+    {
       "name": "spine-terraform",
       "source": "./plugins/terraform",
       "displayName": "Spine · Terraform",
@@ -4183,6 +7569,94 @@
       "metadata": {
         "catalogId": "terraform",
         "shelf": "project",
+        "availability": "not_available_yet",
+        "routes": []
+      }
+    },
+    {
+      "name": "spine-thoughtspot",
+      "source": "./plugins/thoughtspot",
+      "displayName": "Spine · ThoughtSpot",
+      "description": "ThoughtSpot (Data and BI) Spine Workspace listing. The connection route is not available yet.",
+      "category": "Data and BI",
+      "tags": [
+        "spine",
+        "discovery",
+        "founder-business-ops",
+        "revops"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "thoughtspot",
+        "shelf": "discovery",
+        "availability": "not_available_yet",
+        "routes": []
+      }
+    },
+    {
+      "name": "spine-threads",
+      "source": "./plugins/threads",
+      "displayName": "Spine · Threads",
+      "description": "Threads (Social media) Spine Workspace listing. The connection route is not available yet.",
+      "category": "Social media",
+      "tags": [
+        "spine",
+        "discovery",
+        "marketing",
+        "content"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "threads",
+        "shelf": "discovery",
+        "availability": "not_available_yet",
+        "routes": []
+      }
+    },
+    {
+      "name": "spine-tidio",
+      "source": "./plugins/tidio",
+      "displayName": "Spine · Tidio",
+      "description": "Tidio (Customer support) Spine Workspace listing. The connection route is not available yet.",
+      "category": "Customer support",
+      "tags": [
+        "spine",
+        "discovery",
+        "support",
+        "technical-account-success"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "tidio",
+        "shelf": "discovery",
+        "availability": "not_available_yet",
+        "routes": []
+      }
+    },
+    {
+      "name": "spine-tiktok",
+      "source": "./plugins/tiktok",
+      "displayName": "Spine · TikTok",
+      "description": "TikTok (Social media) Spine Workspace listing. The connection route is not available yet.",
+      "category": "Social media",
+      "tags": [
+        "spine",
+        "discovery",
+        "marketing",
+        "content"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "tiktok",
+        "shelf": "discovery",
         "availability": "not_available_yet",
         "routes": []
       }
@@ -4209,6 +7683,51 @@
         "routes": [
           "composio-managed"
         ]
+      }
+    },
+    {
+      "name": "spine-tldv",
+      "source": "./plugins/tldv",
+      "displayName": "Spine · tl;dv",
+      "description": "tl;dv (Conversation intelligence) Spine Workspace listing. The connection route is not available yet.",
+      "category": "Conversation intelligence",
+      "tags": [
+        "spine",
+        "discovery",
+        "sales",
+        "account-success"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "tldv",
+        "shelf": "discovery",
+        "availability": "not_available_yet",
+        "routes": []
+      }
+    },
+    {
+      "name": "spine-todoist",
+      "source": "./plugins/todoist",
+      "displayName": "Spine · Todoist",
+      "description": "Todoist (Work management) Spine Workspace listing. The connection route is not available yet.",
+      "category": "Work management",
+      "tags": [
+        "spine",
+        "discovery",
+        "services",
+        "product-engineering",
+        "founder-business-ops"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "todoist",
+        "shelf": "discovery",
+        "availability": "not_available_yet",
+        "routes": []
       }
     },
     {
@@ -4336,6 +7855,49 @@
       }
     },
     {
+      "name": "spine-ukg-pro",
+      "source": "./plugins/ukg-pro",
+      "displayName": "Spine · UKG Pro",
+      "description": "UKG Pro (People and recruiting) Spine Workspace listing. The connection route is not available yet.",
+      "category": "People and recruiting",
+      "tags": [
+        "spine",
+        "discovery",
+        "human-resources"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "ukg-pro",
+        "shelf": "discovery",
+        "availability": "not_available_yet",
+        "routes": []
+      }
+    },
+    {
+      "name": "spine-userpilot",
+      "source": "./plugins/userpilot",
+      "displayName": "Spine · Userpilot",
+      "description": "Userpilot (Web and product analytics) Spine Workspace listing. The connection route is not available yet.",
+      "category": "Web and product analytics",
+      "tags": [
+        "spine",
+        "discovery",
+        "marketing",
+        "product-engineering"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "userpilot",
+        "shelf": "discovery",
+        "availability": "not_available_yet",
+        "routes": []
+      }
+    },
+    {
       "name": "spine-vanta",
       "source": "./plugins/vanta",
       "displayName": "Spine · Vanta",
@@ -4401,6 +7963,27 @@
       }
     },
     {
+      "name": "spine-vonage",
+      "source": "./plugins/vonage",
+      "displayName": "Spine · Vonage",
+      "description": "Vonage (Communication) Spine Workspace listing. The connection route is not available yet.",
+      "category": "Communication",
+      "tags": [
+        "spine",
+        "discovery",
+        "founder-business-ops"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "vonage",
+        "shelf": "discovery",
+        "availability": "not_available_yet",
+        "routes": []
+      }
+    },
+    {
       "name": "spine-vyapar",
       "source": "./plugins/vyapar",
       "displayName": "Spine · Vyapar",
@@ -4425,6 +8008,28 @@
       }
     },
     {
+      "name": "spine-walkme",
+      "source": "./plugins/walkme",
+      "displayName": "Spine · WalkMe",
+      "description": "WalkMe (Web and product analytics) Spine Workspace listing. The connection route is not available yet.",
+      "category": "Web and product analytics",
+      "tags": [
+        "spine",
+        "discovery",
+        "marketing",
+        "product-engineering"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "walkme",
+        "shelf": "discovery",
+        "availability": "not_available_yet",
+        "routes": []
+      }
+    },
+    {
       "name": "spine-webengage",
       "source": "./plugins/webengage",
       "displayName": "Spine · WebEngage",
@@ -4442,6 +8047,27 @@
         "catalogId": "webengage",
         "platformId": "webengage",
         "shelf": "apps",
+        "availability": "not_available_yet",
+        "routes": []
+      }
+    },
+    {
+      "name": "spine-webex",
+      "source": "./plugins/webex",
+      "displayName": "Spine · Webex",
+      "description": "Webex (Communication) Spine Workspace listing. The connection route is not available yet.",
+      "category": "Communication",
+      "tags": [
+        "spine",
+        "discovery",
+        "founder-business-ops"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "webex",
+        "shelf": "discovery",
         "availability": "not_available_yet",
         "routes": []
       }
@@ -4496,6 +8122,49 @@
       }
     },
     {
+      "name": "spine-wise",
+      "source": "./plugins/wise",
+      "displayName": "Spine · Wise",
+      "description": "Wise (Finance and billing) Spine Workspace listing. The connection route is not available yet.",
+      "category": "Finance and billing",
+      "tags": [
+        "spine",
+        "discovery",
+        "finance"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "wise",
+        "shelf": "discovery",
+        "availability": "not_available_yet",
+        "routes": []
+      }
+    },
+    {
+      "name": "spine-wix",
+      "source": "./plugins/wix",
+      "displayName": "Spine · Wix",
+      "description": "Wix (Content, CMS and design) Spine Workspace listing. The connection route is not available yet.",
+      "category": "Content, CMS and design",
+      "tags": [
+        "spine",
+        "discovery",
+        "content",
+        "marketing"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "wix",
+        "shelf": "discovery",
+        "availability": "not_available_yet",
+        "routes": []
+      }
+    },
+    {
       "name": "spine-woocommerce",
       "source": "./plugins/woocommerce",
       "displayName": "Spine · WooCommerce",
@@ -4538,6 +8207,27 @@
         "catalogId": "wordpress",
         "platformId": "wordpress",
         "shelf": "apps",
+        "availability": "not_available_yet",
+        "routes": []
+      }
+    },
+    {
+      "name": "spine-workable",
+      "source": "./plugins/workable",
+      "displayName": "Spine · Workable",
+      "description": "Workable (People and recruiting) Spine Workspace listing. The connection route is not available yet.",
+      "category": "People and recruiting",
+      "tags": [
+        "spine",
+        "discovery",
+        "human-resources"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "workable",
+        "shelf": "discovery",
         "availability": "not_available_yet",
         "routes": []
       }
@@ -4614,6 +8304,27 @@
       }
     },
     {
+      "name": "spine-x-ads",
+      "source": "./plugins/x-ads",
+      "displayName": "Spine · X Ads",
+      "description": "X Ads (Advertising) Spine Workspace listing. The connection route is not available yet.",
+      "category": "Advertising",
+      "tags": [
+        "spine",
+        "discovery",
+        "marketing"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "x-ads",
+        "shelf": "discovery",
+        "availability": "not_available_yet",
+        "routes": []
+      }
+    },
+    {
       "name": "spine-xero",
       "source": "./plugins/xero",
       "displayName": "Spine · Xero",
@@ -4635,6 +8346,29 @@
         "routes": [
           "spine-connector"
         ]
+      }
+    },
+    {
+      "name": "spine-youcanbookme",
+      "source": "./plugins/youcanbookme",
+      "displayName": "Spine · YouCanBook.me",
+      "description": "YouCanBook.me (Scheduling) Spine Workspace listing. The connection route is not available yet.",
+      "category": "Scheduling",
+      "tags": [
+        "spine",
+        "discovery",
+        "sales",
+        "account-success",
+        "founder-business-ops"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "youcanbookme",
+        "shelf": "discovery",
+        "availability": "not_available_yet",
+        "routes": []
       }
     },
     {
@@ -4713,6 +8447,48 @@
       }
     },
     {
+      "name": "spine-zoho-calendar",
+      "source": "./plugins/zoho-calendar",
+      "displayName": "Spine · Zoho Calendar",
+      "description": "Zoho Calendar (Calendar) Spine Workspace listing. The connection route is not available yet.",
+      "category": "Calendar",
+      "tags": [
+        "spine",
+        "discovery",
+        "founder-business-ops"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "zoho-calendar",
+        "shelf": "discovery",
+        "availability": "not_available_yet",
+        "routes": []
+      }
+    },
+    {
+      "name": "spine-zoho-campaigns",
+      "source": "./plugins/zoho-campaigns",
+      "displayName": "Spine · Zoho Campaigns",
+      "description": "Zoho Campaigns (Marketing automation and email) Spine Workspace listing. The connection route is not available yet.",
+      "category": "Marketing automation and email",
+      "tags": [
+        "spine",
+        "discovery",
+        "marketing"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "zoho-campaigns",
+        "shelf": "discovery",
+        "availability": "not_available_yet",
+        "routes": []
+      }
+    },
+    {
       "name": "spine-zoho-crm",
       "source": "./plugins/zoho-crm",
       "displayName": "Spine · Zoho CRM",
@@ -4739,6 +8515,49 @@
       }
     },
     {
+      "name": "spine-zoho-desk",
+      "source": "./plugins/zoho-desk",
+      "displayName": "Spine · Zoho Desk",
+      "description": "Zoho Desk (Customer support) Spine Workspace listing. The connection route is not available yet.",
+      "category": "Customer support",
+      "tags": [
+        "spine",
+        "discovery",
+        "support",
+        "technical-account-success"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "zoho-desk",
+        "shelf": "discovery",
+        "availability": "not_available_yet",
+        "routes": []
+      }
+    },
+    {
+      "name": "spine-zoho-inventory",
+      "source": "./plugins/zoho-inventory",
+      "displayName": "Spine · Zoho Inventory",
+      "description": "Zoho Inventory (Commerce and logistics) Spine Workspace listing. The connection route is not available yet.",
+      "category": "Commerce and logistics",
+      "tags": [
+        "spine",
+        "discovery",
+        "founder-business-ops"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "zoho-inventory",
+        "shelf": "discovery",
+        "availability": "not_available_yet",
+        "routes": []
+      }
+    },
+    {
       "name": "spine-zoho-people",
       "source": "./plugins/zoho-people",
       "displayName": "Spine · Zoho People",
@@ -4756,6 +8575,29 @@
         "catalogId": "zoho-people",
         "platformId": "zoho-people",
         "shelf": "apps",
+        "availability": "not_available_yet",
+        "routes": []
+      }
+    },
+    {
+      "name": "spine-zoho-projects",
+      "source": "./plugins/zoho-projects",
+      "displayName": "Spine · Zoho Projects",
+      "description": "Zoho Projects (Work management) Spine Workspace listing. The connection route is not available yet.",
+      "category": "Work management",
+      "tags": [
+        "spine",
+        "discovery",
+        "services",
+        "product-engineering",
+        "founder-business-ops"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "zoho-projects",
+        "shelf": "discovery",
         "availability": "not_available_yet",
         "routes": []
       }
@@ -4826,6 +8668,27 @@
         "catalogId": "zoominfo",
         "platformId": "zoominfo",
         "shelf": "apps",
+        "availability": "not_available_yet",
+        "routes": []
+      }
+    },
+    {
+      "name": "spine-zuora",
+      "source": "./plugins/zuora",
+      "displayName": "Spine · Zuora",
+      "description": "Zuora (Finance and billing) Spine Workspace listing. The connection route is not available yet.",
+      "category": "Finance and billing",
+      "tags": [
+        "spine",
+        "discovery",
+        "finance"
+      ],
+      "dependencies": [
+        "spine-network"
+      ],
+      "metadata": {
+        "catalogId": "zuora",
+        "shelf": "discovery",
         "availability": "not_available_yet",
         "routes": []
       }

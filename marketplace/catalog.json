@@ -16,15 +16,15 @@
   },
   "provenance": {
     "algorithm": "sha256",
-    "catalogChecksum": "sha256:09c9f48c241c49b6c9ad42aa852a7e6e5ccb80df121c8274d5d3f9aad15d00f3",
+    "catalogChecksum": "sha256:b6e3aea6d7de00ba28fbfcfcbe3630510af1705b157783fc6d21ac421d8c0d2c",
     "gatewaySource": "https://gateway.spineworkspace.com/api/v1/connectors/catalog",
     "mcpRevision": "f9cd42b622a6b75c3e6a73a72c94dbff0c18e7ce",
     "artifacts": {
-      "external": "sha256:4b2ec5ba3611fe56c22566f51b69be280eb94ed54e02d9394971b434988c331b",
+      "external": "sha256:208a7568af522eeea900eba8ff21b73ac178b43326b671ddb638e2f7ea72feeb",
       "internal": "sha256:f843573d6753ef1e3d9dd67e70df501c998b31f12960e1f4cb81a3bd99f358e4",
       "distribution": "sha256:8ffc55f919849af5724a492435c482251ec0e202a0fe3e45cd696ea282176aea",
       "domainPacks": "sha256:886ac39d3fc186a0cf589cf34b7d16cfb12a7ec7ee8c8745bd546fae56c5dec4",
-      "claudeMarketplace": "sha256:9b68a4bda2110af7fba856fa31cfff812679a3cc9f9a68a0ef012b479366894b",
+      "claudeMarketplace": "sha256:36121526a780af9e6e11a7051672f23789f0361e3c001db9dc4d9c15a2c13b33",
       "schema": "sha256:eb5aff3c2461764a70c5e822bcb0e6554f3b4f15d6a14f7a4ad5e0f291b1e192"
     }
   },
@@ -42,13 +42,13 @@
     }
   },
   "counts": {
-    "external": 224,
+    "external": 404,
     "internal": 157,
     "distribution": 10,
     "domainPacks": 13,
     "domainSkills": 42,
     "domainWorkflows": 28,
-    "claudePlugins": 201
+    "claudePlugins": 381
   },
   "note": "Public discovery and distribution. Installation, connection, and authorization live in Platform."
 }
