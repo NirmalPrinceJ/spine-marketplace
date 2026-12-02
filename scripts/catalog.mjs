@@ -3,6 +3,7 @@ import { createHash } from "node:crypto";
 import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import Ajv from "ajv/dist/2020.js";
+import { buildAppShelves } from "./app-shelves.mjs";
 import { buildDistribution } from "./distribution.mjs";
 import { buildDomainPacks, domainPackPath } from "./domain-packs.mjs";
 import {
@@ -28,24 +29,8 @@ for (const hostId of hostDistribution.keys()) {
 }
 
 const connectorIds = new Set(gateway.external.apps.map((app) => app.id));
-const ungrouped = new Map(gateway.external.apps.map((app) => [app.id, app]));
-const [coreApps, composioApps, ...specialtyApps] = editorial.appShelves.map((group) => ({
-  ...group,
-  packages: group.packages.map(({ id, platformId = id, name, reads }) => {
-    const app = ungrouped.get(platformId);
-    if (app) {
-      ungrouped.delete(platformId);
-      return appPackage(app, id, reads);
-    }
-    assert(name && !connectorIds.has(platformId), `Missing or duplicated Gateway app: ${platformId}`);
-    return {
-      id, name, category: group.name, kind: "connector", source: "spine-catalog",
-      routes: [], availability: "not_available_yet", liveRead: false,
-      ...(reads && { reads }),
-      note: "Discovery listing awaiting a Platform connection route.",
-    };
-  }),
-}));
+const { shelves: appShelves, remaining: remainingApps } = buildAppShelves(editorial.appShelves, gateway.external);
+const [coreApps, composioApps, ...specialtyApps] = appShelves;
 const hostAliases = new Map(Object.entries(editorial.hostAliases));
 const mcpLegacyIds = new Map(Object.entries(editorial.mcpLegacyIds));
 
@@ -75,7 +60,7 @@ const external = [
   ...specialtyApps,
   {
     id: "apps", name: "More Platform connectors", file: "platform-connectors",
-    packages: [...ungrouped.values()].map((app) => appPackage(app)),
+    packages: remainingApps,
   },
 ];
 
@@ -219,16 +204,6 @@ for (const dir of ["marketplace/external", "marketplace/internal", "distribution
 }
 assert.equal(stale.length, 0, `Missing, stale or unexpected catalog files:\n${stale.join("\n")}`);
 console.log(`${mode === "--check" ? "Verified" : "Generated"} ${externalCount} external listings, ${internalPackages.length} internal listings and ${distribution.length} distribution packages.`);
-
-function appPackage(app, id = app.id, reads) {
-  return {
-    ...app, id, platformId: app.id, kind: "connector", source: "platform-gateway",
-    ...(reads && { reads }),
-    note: app.routes.length
-      ? "Connection options are listed by the Gateway. Account access follows Platform authorization."
-      : "Listed by the Gateway. Connection options are pending.",
-  };
-}
 
 function gatewayGroup(id, name, file, kind, rows, note) {
   return {
