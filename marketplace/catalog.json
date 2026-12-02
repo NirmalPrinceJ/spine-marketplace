@@ -15,15 +15,15 @@
   },
   "provenance": {
     "algorithm": "sha256",
-    "catalogChecksum": "sha256:b617fc3210884de96aca7d2339dbf3db2794fe76077cfa49cb7a9663d142b216",
+    "catalogChecksum": "sha256:3962ba521ad02aafba39630c71275a9df5445eef928c91fd5e0475d71d5784c0",
     "gatewaySource": "https://gateway.spineworkspace.com/api/v1/connectors/catalog",
     "mcpRevision": "f9cd42b622a6b75c3e6a73a72c94dbff0c18e7ce",
     "artifacts": {
       "external": "sha256:208a7568af522eeea900eba8ff21b73ac178b43326b671ddb638e2f7ea72feeb",
-      "internal": "sha256:f843573d6753ef1e3d9dd67e70df501c998b31f12960e1f4cb81a3bd99f358e4",
+      "internal": "sha256:dbe84f90d463bea0e5ba39a7c053198d359a1bf994aeff9e8751d40ff633447e",
       "distribution": "sha256:8ffc55f919849af5724a492435c482251ec0e202a0fe3e45cd696ea282176aea",
-      "domainPacks": "sha256:886ac39d3fc186a0cf589cf34b7d16cfb12a7ec7ee8c8745bd546fae56c5dec4",
-      "schema": "sha256:eb5aff3c2461764a70c5e822bcb0e6554f3b4f15d6a14f7a4ad5e0f291b1e192"
+      "domainPacks": "sha256:4e2cada384da1f3f43b1f79b02159dd6b60170d8470154aab201a7cfdccb6a49",
+      "schema": "sha256:eb7ba647629a00faf58cbedbec2c8f4a7bcbe6eec7d37ccce308774788010536"
     }
   },
   "gateway": {
@@ -41,11 +41,11 @@
   },
   "counts": {
     "external": 404,
-    "internal": 157,
+    "internal": 194,
     "distribution": 10,
     "domainPacks": 13,
-    "domainSkills": 42,
-    "domainWorkflows": 28
+    "domainSkills": 60,
+    "domainWorkflows": 47
   },
   "note": "Public discovery and distribution. Installation, connection, and authorization live in Platform."
 }

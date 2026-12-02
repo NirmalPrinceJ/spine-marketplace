@@ -135,6 +135,31 @@
     {
       "source": "spine-catalog",
       "category": "Workflows",
+      "id": "workflow-executive-strategic-planning",
+      "kind": "workflow",
+      "name": "Strategic planning cycle",
+      "domainId": "executive",
+      "delivery": "catalog-template",
+      "note": "Turn planning evidence into adopted objectives the operating review can track.",
+      "trigger": "Leadership opens an annual or quarterly planning cycle.",
+      "skillIds": [
+        "skill-executive-strategy-context",
+        "skill-executive-objective-evidence",
+        "skill-executive-decision-brief"
+      ],
+      "approval": {
+        "reviewer": "Executive sponsor",
+        "requiredFor": "Adopting new objectives, targets and owners"
+      },
+      "output": "Adopted plan with versioned objectives, owners and target dates",
+      "verification": "Read back each adopted objective version and confirm it has an owner, a KPI and a target date.",
+      "market": "internal",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Workflows",
       "id": "workflow-sales-pipeline-forecast",
       "kind": "workflow",
       "name": "Pipeline and forecast review",
@@ -183,6 +208,54 @@
     {
       "source": "spine-catalog",
       "category": "Workflows",
+      "id": "workflow-sales-deal-inspection",
+      "kind": "workflow",
+      "name": "Deal inspection",
+      "domainId": "sales",
+      "delivery": "catalog-template",
+      "note": "Check each committed deal against its evidence before it counts in the forecast.",
+      "trigger": "A manager inspects a committed or at-risk deal before forecast call.",
+      "skillIds": [
+        "skill-sales-deal-qualification",
+        "skill-sales-account-research"
+      ],
+      "approval": {
+        "reviewer": "Sales manager",
+        "requiredFor": "Changing deal stage, close date, amount or forecast category"
+      },
+      "output": "Inspection notes and approved deal updates",
+      "verification": "Confirm approved field changes are reflected on the CRM record with their evidence links.",
+      "market": "internal",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Workflows",
+      "id": "workflow-sales-opportunity-planning",
+      "kind": "workflow",
+      "name": "Account and opportunity planning",
+      "domainId": "sales",
+      "delivery": "catalog-template",
+      "note": "Move from account research to an owned opportunity plan.",
+      "trigger": "A new strategic opportunity is created or an account plan is due.",
+      "skillIds": [
+        "skill-sales-account-research",
+        "skill-sales-opportunity-plan"
+      ],
+      "approval": {
+        "reviewer": "Account owner",
+        "requiredFor": "Publishing the plan and assigning next steps to others"
+      },
+      "output": "Published opportunity plan linked to the account",
+      "verification": "Confirm every next step has an owner and date and is visible on the linked opportunity.",
+      "market": "internal",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Workflows",
       "id": "workflow-revenue-operations-revenue-data-quality",
       "kind": "workflow",
       "name": "Revenue data quality review",
@@ -224,6 +297,54 @@
       },
       "output": "Versioned routing proposal and verification plan",
       "verification": "Read back the activated rule version and compare approved sample assignments to expected ownership.",
+      "market": "internal",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Workflows",
+      "id": "workflow-revenue-operations-forecast-reconciliation",
+      "kind": "workflow",
+      "name": "Forecast reconciliation",
+      "domainId": "revenue-operations",
+      "delivery": "catalog-template",
+      "note": "Close the loop between forecast, bookings and billing.",
+      "trigger": "A forecast period closes or finance requests a bookings reconciliation.",
+      "skillIds": [
+        "skill-revenue-operations-pipeline-reconciliation",
+        "skill-revenue-operations-forecast-reconciliation"
+      ],
+      "approval": {
+        "reviewer": "RevOps lead",
+        "requiredFor": "Correcting system-of-record values or restating forecast figures"
+      },
+      "output": "Reconciled forecast and approved record corrections",
+      "verification": "Re-run the reconciliation after corrections and confirm remaining differences are explained.",
+      "market": "internal",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Workflows",
+      "id": "workflow-revenue-operations-revenue-leakage-review",
+      "kind": "workflow",
+      "name": "Revenue leakage review",
+      "domainId": "revenue-operations",
+      "delivery": "catalog-template",
+      "note": "Turn leakage findings into owned recovery actions.",
+      "trigger": "A scheduled leakage review runs or a billing anomaly signal fires.",
+      "skillIds": [
+        "skill-revenue-operations-revenue-leakage",
+        "skill-revenue-operations-funnel-diagnostics"
+      ],
+      "approval": {
+        "reviewer": "Finance and RevOps owners",
+        "requiredFor": "Issuing billing corrections or contacting customers"
+      },
+      "output": "Approved recovery actions with owners",
+      "verification": "Confirm each recovery action is reflected in billing and the register item is closed with evidence.",
       "market": "internal",
       "published": true,
       "connected": false
@@ -329,6 +450,30 @@
     {
       "source": "spine-catalog",
       "category": "Workflows",
+      "id": "workflow-customer-success-quarterly-business-review",
+      "kind": "workflow",
+      "name": "Quarterly business review",
+      "domainId": "customer-success",
+      "delivery": "catalog-template",
+      "note": "Run a QBR from evidence and record what was agreed.",
+      "trigger": "A customer's QBR is scheduled.",
+      "skillIds": [
+        "skill-customer-success-account-health",
+        "skill-customer-success-qbr-prep"
+      ],
+      "approval": {
+        "reviewer": "Account Success owner",
+        "requiredFor": "Sharing QBR material with the customer and committing next-quarter goals"
+      },
+      "output": "Customer-ready QBR and updated success plan",
+      "verification": "Match every QBR metric to its source and confirm agreed goals are recorded in the success plan.",
+      "market": "internal",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Workflows",
       "id": "workflow-customer-support-case-escalation",
       "kind": "workflow",
       "name": "Case triage and escalation",
@@ -370,6 +515,30 @@
       },
       "output": "Verified case outcome and approved customer follow-up",
       "verification": "Read back the source case status and verify the resolution evidence and any communication receipt.",
+      "market": "internal",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Workflows",
+      "id": "workflow-customer-support-sla-management",
+      "kind": "workflow",
+      "name": "SLA management",
+      "domainId": "customer-support",
+      "delivery": "catalog-template",
+      "note": "Prevent SLA breaches with owned, approved interventions.",
+      "trigger": "A case approaches its SLA threshold or queue load exceeds plan.",
+      "skillIds": [
+        "skill-customer-support-sla-risk",
+        "skill-customer-support-case-triage"
+      ],
+      "approval": {
+        "reviewer": "Support lead",
+        "requiredFor": "Reassigning cases, changing priority or notifying customers of delays"
+      },
+      "output": "Approved reassignments and customer notices",
+      "verification": "Confirm reassigned cases have new owners and check breach status at the SLA deadline.",
       "market": "internal",
       "published": true,
       "connected": false
@@ -425,6 +594,30 @@
     {
       "source": "spine-catalog",
       "category": "Workflows",
+      "id": "workflow-marketing-lead-qualification-handoff",
+      "kind": "workflow",
+      "name": "Lead qualification and Sales handoff",
+      "domainId": "marketing",
+      "delivery": "catalog-template",
+      "note": "Hand Sales only leads with recorded qualification evidence.",
+      "trigger": "New inbound leads arrive or a campaign response batch is ready.",
+      "skillIds": [
+        "skill-marketing-lead-qualification",
+        "skill-marketing-audience-review"
+      ],
+      "approval": {
+        "reviewer": "Marketing operations owner",
+        "requiredFor": "Changing lead status or routing leads to Sales"
+      },
+      "output": "Routed qualified leads with qualification notes",
+      "verification": "Confirm routed leads appear in the CRM with owner, status and qualification evidence.",
+      "market": "internal",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Workflows",
       "id": "workflow-finance-period-close",
       "kind": "workflow",
       "name": "Period close evidence review",
@@ -466,6 +659,54 @@
       },
       "output": "Documented billing decision and independent readback",
       "verification": "Verify the expected amount, currency and invoice status against the billing provider receipt and readback.",
+      "market": "internal",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Workflows",
+      "id": "workflow-finance-cash-flow-review",
+      "kind": "workflow",
+      "name": "Cash flow review",
+      "domainId": "finance",
+      "delivery": "catalog-template",
+      "note": "Keep cash decisions tied to a current, reviewed forecast.",
+      "trigger": "The weekly cash review opens or a low-balance signal fires.",
+      "skillIds": [
+        "skill-finance-cash-forecast",
+        "skill-finance-variance-review"
+      ],
+      "approval": {
+        "reviewer": "Finance controller",
+        "requiredFor": "Changing payment runs or committing spend decisions"
+      },
+      "output": "Reviewed cash forecast and approved payment decisions",
+      "verification": "Compare the forecast with actual balances at the next review and record the variance.",
+      "market": "internal",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Workflows",
+      "id": "workflow-finance-collections-follow-up",
+      "kind": "workflow",
+      "name": "Collections follow-up",
+      "domainId": "finance",
+      "delivery": "catalog-template",
+      "note": "Chase overdue invoices with reconciled, approved outreach.",
+      "trigger": "Invoices pass their due date or the collections cycle starts.",
+      "skillIds": [
+        "skill-finance-collections-review",
+        "skill-finance-invoice-reconciliation"
+      ],
+      "approval": {
+        "reviewer": "Accounts receivable owner",
+        "requiredFor": "Sending reminders, offering payment plans or escalating accounts"
+      },
+      "output": "Sent reminders and recorded payment commitments",
+      "verification": "Confirm each reminder was sent and track promised payments against receipts.",
       "market": "internal",
       "published": true,
       "connected": false
@@ -521,6 +762,30 @@
     {
       "source": "spine-catalog",
       "category": "Workflows",
+      "id": "workflow-operations-process-optimization",
+      "kind": "workflow",
+      "name": "Process optimization",
+      "domainId": "operations",
+      "delivery": "catalog-template",
+      "note": "Change a process only with a measured baseline and target.",
+      "trigger": "A process misses its cycle-time target or an improvement review is scheduled.",
+      "skillIds": [
+        "skill-operations-cycle-time-analysis",
+        "skill-operations-improvement-case"
+      ],
+      "approval": {
+        "reviewer": "Process owner",
+        "requiredFor": "Changing the process, its owners or its targets"
+      },
+      "output": "Approved improvement with baseline and target measures",
+      "verification": "Measure cycle time after the change against the recorded baseline.",
+      "market": "internal",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Workflows",
       "id": "workflow-product-discovery-prioritization",
       "kind": "workflow",
       "name": "Discovery and roadmap prioritization",
@@ -562,6 +827,31 @@
       },
       "output": "Release adoption review with agreed success measures and follow-up",
       "verification": "Compare reported adoption to the approved measurement window and confirm owned follow-up Work.",
+      "market": "internal",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Workflows",
+      "id": "workflow-product-roadmap-planning",
+      "kind": "workflow",
+      "name": "Roadmap planning",
+      "domainId": "product",
+      "delivery": "catalog-template",
+      "note": "Commit roadmap items that trace back to adoption and feedback evidence.",
+      "trigger": "A quarterly roadmap planning session opens.",
+      "skillIds": [
+        "skill-product-adoption-review",
+        "skill-product-feedback-synthesis",
+        "skill-product-priority-brief"
+      ],
+      "approval": {
+        "reviewer": "Product lead",
+        "requiredFor": "Committing roadmap items and communicating them outside Product"
+      },
+      "output": "Committed roadmap with evidence for each item",
+      "verification": "Confirm every committed item links to adoption or feedback evidence and has an owner.",
       "market": "internal",
       "published": true,
       "connected": false
@@ -617,6 +907,54 @@
     {
       "source": "spine-catalog",
       "category": "Workflows",
+      "id": "workflow-engineering-delivery-tracking",
+      "kind": "workflow",
+      "name": "Delivery tracking",
+      "domainId": "engineering",
+      "delivery": "catalog-template",
+      "note": "Keep delivery commitments current and owned.",
+      "trigger": "A weekly delivery review opens or a milestone date approaches.",
+      "skillIds": [
+        "skill-engineering-delivery-status",
+        "skill-engineering-delivery-risk"
+      ],
+      "approval": {
+        "reviewer": "Engineering manager",
+        "requiredFor": "Moving milestone dates or changing committed scope"
+      },
+      "output": "Delivery report and approved scope or date changes",
+      "verification": "Confirm changed dates and scope are reflected on the milestone and communicated to dependents.",
+      "market": "internal",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Workflows",
+      "id": "workflow-engineering-post-incident-review",
+      "kind": "workflow",
+      "name": "Post-incident review",
+      "domainId": "engineering",
+      "delivery": "catalog-template",
+      "note": "Learn from incidents with evidence-based reviews and owned follow-ups.",
+      "trigger": "An incident is resolved and its review is due.",
+      "skillIds": [
+        "skill-engineering-incident-evidence",
+        "skill-engineering-postmortem-prep"
+      ],
+      "approval": {
+        "reviewer": "Incident commander",
+        "requiredFor": "Publishing the review and assigning corrective actions"
+      },
+      "output": "Published post-incident review with owned corrective actions",
+      "verification": "Confirm each corrective action has an owner and due date and track it to closure.",
+      "market": "internal",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Workflows",
       "id": "workflow-people-hiring-process-review",
       "kind": "workflow",
       "name": "Hiring process coordination review",
@@ -658,6 +996,54 @@
       },
       "output": "Onboarding checklist with verified readiness and outstanding tasks",
       "verification": "Read back approved access and task statuses from the responsible source systems.",
+      "market": "internal",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Workflows",
+      "id": "workflow-people-workforce-planning",
+      "kind": "workflow",
+      "name": "Workforce planning",
+      "domainId": "people",
+      "delivery": "catalog-template",
+      "note": "Open roles only against an approved plan.",
+      "trigger": "Annual planning opens or a team requests headcount.",
+      "skillIds": [
+        "skill-people-workforce-plan",
+        "skill-people-policy-guidance"
+      ],
+      "approval": {
+        "reviewer": "People lead and budget owner",
+        "requiredFor": "Approving headcount and opening roles"
+      },
+      "output": "Approved workforce plan and opened roles",
+      "verification": "Confirm opened roles match the approved plan and budget.",
+      "market": "internal",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Workflows",
+      "id": "workflow-people-performance-review-cycle",
+      "kind": "workflow",
+      "name": "Performance review cycle",
+      "domainId": "people",
+      "delivery": "catalog-template",
+      "note": "Run review cycles on policy and deadlines, with decisions left to people.",
+      "trigger": "A scheduled performance review cycle starts.",
+      "skillIds": [
+        "skill-people-performance-review-prep",
+        "skill-people-policy-guidance"
+      ],
+      "approval": {
+        "reviewer": "People lead",
+        "requiredFor": "Launching the cycle and finalizing any rating or compensation outcome"
+      },
+      "output": "Launched review cycle and tracked completion",
+      "verification": "Confirm every participant has a completed review by the deadline and outcomes were approved by People.",
       "market": "internal",
       "published": true,
       "connected": false
@@ -713,6 +1099,30 @@
     {
       "source": "spine-catalog",
       "category": "Workflows",
+      "id": "workflow-legal-obligation-tracking",
+      "kind": "workflow",
+      "name": "Contract obligation tracking",
+      "domainId": "legal",
+      "delivery": "catalog-template",
+      "note": "Meet contract obligations on time with recorded decisions.",
+      "trigger": "An obligation deadline enters its notice window.",
+      "skillIds": [
+        "skill-legal-obligation-index",
+        "skill-legal-obligation-deadlines"
+      ],
+      "approval": {
+        "reviewer": "Legal owner",
+        "requiredFor": "Sending notices, renewing or terminating agreements"
+      },
+      "output": "Actioned obligations with recorded decisions",
+      "verification": "Confirm each due obligation has a recorded decision and evidence before its deadline.",
+      "market": "internal",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Workflows",
       "id": "workflow-platform-administration-connector-activation-verification",
       "kind": "workflow",
       "name": "Connector activation verification",
@@ -754,6 +1164,54 @@
       },
       "output": "Resume checkpoint with verified Work ID, decisions and next action",
       "verification": "Read back the same Work on the destination through Spine Network MCP and compare the scoped IW-Continuity references with Platform.",
+      "market": "internal",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Workflows",
+      "id": "workflow-platform-administration-governance-review",
+      "kind": "workflow",
+      "name": "Governance review",
+      "domainId": "platform-administration",
+      "delivery": "catalog-template",
+      "note": "Keep approval policies and capability grants aligned with actual use.",
+      "trigger": "A scheduled governance review opens or a policy exception is reported.",
+      "skillIds": [
+        "skill-platform-administration-governance-audit",
+        "skill-platform-administration-mcp-access-review"
+      ],
+      "approval": {
+        "reviewer": "Platform administrator",
+        "requiredFor": "Changing approval policies or revoking capability grants"
+      },
+      "output": "Governance review with approved policy and access changes",
+      "verification": "Re-run the audit after changes and confirm the reported gaps are closed.",
+      "market": "internal",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Workflows",
+      "id": "workflow-platform-administration-tenant-administration",
+      "kind": "workflow",
+      "name": "Tenant administration review",
+      "domainId": "platform-administration",
+      "delivery": "catalog-template",
+      "note": "Administer tenants through reviewed, recorded changes.",
+      "trigger": "A tenant is onboarded, its plan changes, or configuration drift is reported.",
+      "skillIds": [
+        "skill-platform-administration-tenant-config-review",
+        "skill-platform-administration-connector-readiness"
+      ],
+      "approval": {
+        "reviewer": "Tenant administrator",
+        "requiredFor": "Changing tenant settings, roles or connected sources"
+      },
+      "output": "Approved tenant configuration changes",
+      "verification": "Read back tenant settings after the change and confirm they match the approved request.",
       "market": "internal",
       "published": true,
       "connected": false

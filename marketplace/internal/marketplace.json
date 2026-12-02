@@ -411,6 +411,17 @@
       "category": "skill"
     },
     {
+      "id": "skill-executive-strategy-context",
+      "name": "Assemble strategic planning context",
+      "kind": "skill",
+      "published": true,
+      "connected": false,
+      "source": "spine-catalog",
+      "domainId": "executive",
+      "delivery": "catalog-template",
+      "category": "skill"
+    },
+    {
       "id": "skill-sales-deal-qualification",
       "name": "Qualify deal evidence",
       "kind": "skill",
@@ -444,6 +455,28 @@
       "category": "skill"
     },
     {
+      "id": "skill-sales-account-research",
+      "name": "Research a target account",
+      "kind": "skill",
+      "published": true,
+      "connected": false,
+      "source": "spine-catalog",
+      "domainId": "sales",
+      "delivery": "catalog-template",
+      "category": "skill"
+    },
+    {
+      "id": "skill-sales-opportunity-plan",
+      "name": "Draft an opportunity plan",
+      "kind": "skill",
+      "published": true,
+      "connected": false,
+      "source": "spine-catalog",
+      "domainId": "sales",
+      "delivery": "catalog-template",
+      "category": "skill"
+    },
+    {
       "id": "skill-revenue-operations-pipeline-reconciliation",
       "name": "Reconcile pipeline records",
       "kind": "skill",
@@ -468,6 +501,28 @@
     {
       "id": "skill-revenue-operations-routing-impact",
       "name": "Assess routing change impact",
+      "kind": "skill",
+      "published": true,
+      "connected": false,
+      "source": "spine-catalog",
+      "domainId": "revenue-operations",
+      "delivery": "catalog-template",
+      "category": "skill"
+    },
+    {
+      "id": "skill-revenue-operations-forecast-reconciliation",
+      "name": "Reconcile forecast to bookings",
+      "kind": "skill",
+      "published": true,
+      "connected": false,
+      "source": "spine-catalog",
+      "domainId": "revenue-operations",
+      "delivery": "catalog-template",
+      "category": "skill"
+    },
+    {
+      "id": "skill-revenue-operations-revenue-leakage",
+      "name": "Detect revenue leakage",
       "kind": "skill",
       "published": true,
       "connected": false,
@@ -546,6 +601,17 @@
       "category": "skill"
     },
     {
+      "id": "skill-customer-success-qbr-prep",
+      "name": "Prepare a QBR",
+      "kind": "skill",
+      "published": true,
+      "connected": false,
+      "source": "spine-catalog",
+      "domainId": "customer-success",
+      "delivery": "catalog-template",
+      "category": "skill"
+    },
+    {
       "id": "skill-customer-support-case-triage",
       "name": "Triage case evidence",
       "kind": "skill",
@@ -570,6 +636,17 @@
     {
       "id": "skill-customer-support-resolution-review",
       "name": "Verify resolution evidence",
+      "kind": "skill",
+      "published": true,
+      "connected": false,
+      "source": "spine-catalog",
+      "domainId": "customer-support",
+      "delivery": "catalog-template",
+      "category": "skill"
+    },
+    {
+      "id": "skill-customer-support-sla-risk",
+      "name": "Assess SLA risk",
       "kind": "skill",
       "published": true,
       "connected": false,
@@ -612,6 +689,17 @@
       "category": "skill"
     },
     {
+      "id": "skill-marketing-lead-qualification",
+      "name": "Qualify inbound leads",
+      "kind": "skill",
+      "published": true,
+      "connected": false,
+      "source": "spine-catalog",
+      "domainId": "marketing",
+      "delivery": "catalog-template",
+      "category": "skill"
+    },
+    {
       "id": "skill-finance-invoice-reconciliation",
       "name": "Reconcile invoice evidence",
       "kind": "skill",
@@ -645,6 +733,28 @@
       "category": "skill"
     },
     {
+      "id": "skill-finance-cash-forecast",
+      "name": "Forecast cash position",
+      "kind": "skill",
+      "published": true,
+      "connected": false,
+      "source": "spine-catalog",
+      "domainId": "finance",
+      "delivery": "catalog-template",
+      "category": "skill"
+    },
+    {
+      "id": "skill-finance-collections-review",
+      "name": "Review collections",
+      "kind": "skill",
+      "published": true,
+      "connected": false,
+      "source": "spine-catalog",
+      "domainId": "finance",
+      "delivery": "catalog-template",
+      "category": "skill"
+    },
+    {
       "id": "skill-operations-handoff-mapping",
       "name": "Trace process handoffs",
       "kind": "skill",
@@ -669,6 +779,17 @@
     {
       "id": "skill-operations-runbook-readiness",
       "name": "Review runbook readiness",
+      "kind": "skill",
+      "published": true,
+      "connected": false,
+      "source": "spine-catalog",
+      "domainId": "operations",
+      "delivery": "catalog-template",
+      "category": "skill"
+    },
+    {
+      "id": "skill-operations-improvement-case",
+      "name": "Build a process improvement case",
       "kind": "skill",
       "published": true,
       "connected": false,
@@ -744,6 +865,28 @@
       "category": "skill"
     },
     {
+      "id": "skill-engineering-delivery-status",
+      "name": "Report delivery status",
+      "kind": "skill",
+      "published": true,
+      "connected": false,
+      "source": "spine-catalog",
+      "domainId": "engineering",
+      "delivery": "catalog-template",
+      "category": "skill"
+    },
+    {
+      "id": "skill-engineering-postmortem-prep",
+      "name": "Prepare a post-incident review",
+      "kind": "skill",
+      "published": true,
+      "connected": false,
+      "source": "spine-catalog",
+      "domainId": "engineering",
+      "delivery": "catalog-template",
+      "category": "skill"
+    },
+    {
       "id": "skill-people-hiring-coordination",
       "name": "Prepare hiring process coordination",
       "kind": "skill",
@@ -768,6 +911,28 @@
     {
       "id": "skill-people-policy-guidance",
       "name": "Find approved People policy",
+      "kind": "skill",
+      "published": true,
+      "connected": false,
+      "source": "spine-catalog",
+      "domainId": "people",
+      "delivery": "catalog-template",
+      "category": "skill"
+    },
+    {
+      "id": "skill-people-workforce-plan",
+      "name": "Draft a workforce plan",
+      "kind": "skill",
+      "published": true,
+      "connected": false,
+      "source": "spine-catalog",
+      "domainId": "people",
+      "delivery": "catalog-template",
+      "category": "skill"
+    },
+    {
+      "id": "skill-people-performance-review-prep",
+      "name": "Prepare a performance review cycle",
       "kind": "skill",
       "published": true,
       "connected": false,
@@ -810,6 +975,17 @@
       "category": "skill"
     },
     {
+      "id": "skill-legal-obligation-deadlines",
+      "name": "Track obligation deadlines",
+      "kind": "skill",
+      "published": true,
+      "connected": false,
+      "source": "spine-catalog",
+      "domainId": "legal",
+      "delivery": "catalog-template",
+      "category": "skill"
+    },
+    {
       "id": "skill-platform-administration-connector-readiness",
       "name": "Review connector activation readiness",
       "kind": "skill",
@@ -834,6 +1010,28 @@
     {
       "id": "skill-platform-administration-continuity-validation",
       "name": "Verify an IW-Continuity handoff",
+      "kind": "skill",
+      "published": true,
+      "connected": false,
+      "source": "spine-catalog",
+      "domainId": "platform-administration",
+      "delivery": "catalog-template",
+      "category": "skill"
+    },
+    {
+      "id": "skill-platform-administration-governance-audit",
+      "name": "Audit governance policy",
+      "kind": "skill",
+      "published": true,
+      "connected": false,
+      "source": "spine-catalog",
+      "domainId": "platform-administration",
+      "delivery": "catalog-template",
+      "category": "skill"
+    },
+    {
+      "id": "skill-platform-administration-tenant-config-review",
+      "name": "Review tenant configuration",
       "kind": "skill",
       "published": true,
       "connected": false,
@@ -903,6 +1101,17 @@
       "category": "workflow"
     },
     {
+      "id": "workflow-executive-strategic-planning",
+      "name": "Strategic planning cycle",
+      "kind": "workflow",
+      "published": true,
+      "connected": false,
+      "source": "spine-catalog",
+      "domainId": "executive",
+      "delivery": "catalog-template",
+      "category": "workflow"
+    },
+    {
       "id": "workflow-sales-pipeline-forecast",
       "name": "Pipeline and forecast review",
       "kind": "workflow",
@@ -925,6 +1134,28 @@
       "category": "workflow"
     },
     {
+      "id": "workflow-sales-deal-inspection",
+      "name": "Deal inspection",
+      "kind": "workflow",
+      "published": true,
+      "connected": false,
+      "source": "spine-catalog",
+      "domainId": "sales",
+      "delivery": "catalog-template",
+      "category": "workflow"
+    },
+    {
+      "id": "workflow-sales-opportunity-planning",
+      "name": "Account and opportunity planning",
+      "kind": "workflow",
+      "published": true,
+      "connected": false,
+      "source": "spine-catalog",
+      "domainId": "sales",
+      "delivery": "catalog-template",
+      "category": "workflow"
+    },
+    {
       "id": "workflow-revenue-operations-revenue-data-quality",
       "name": "Revenue data quality review",
       "kind": "workflow",
@@ -938,6 +1169,28 @@
     {
       "id": "workflow-revenue-operations-routing-change",
       "name": "Routing and ownership change",
+      "kind": "workflow",
+      "published": true,
+      "connected": false,
+      "source": "spine-catalog",
+      "domainId": "revenue-operations",
+      "delivery": "catalog-template",
+      "category": "workflow"
+    },
+    {
+      "id": "workflow-revenue-operations-forecast-reconciliation",
+      "name": "Forecast reconciliation",
+      "kind": "workflow",
+      "published": true,
+      "connected": false,
+      "source": "spine-catalog",
+      "domainId": "revenue-operations",
+      "delivery": "catalog-template",
+      "category": "workflow"
+    },
+    {
+      "id": "workflow-revenue-operations-revenue-leakage-review",
+      "name": "Revenue leakage review",
       "kind": "workflow",
       "published": true,
       "connected": false,
@@ -993,6 +1246,17 @@
       "category": "workflow"
     },
     {
+      "id": "workflow-customer-success-quarterly-business-review",
+      "name": "Quarterly business review",
+      "kind": "workflow",
+      "published": true,
+      "connected": false,
+      "source": "spine-catalog",
+      "domainId": "customer-success",
+      "delivery": "catalog-template",
+      "category": "workflow"
+    },
+    {
       "id": "workflow-customer-support-case-escalation",
       "name": "Case triage and escalation",
       "kind": "workflow",
@@ -1006,6 +1270,17 @@
     {
       "id": "workflow-customer-support-case-closeout",
       "name": "Case closeout and customer follow-up",
+      "kind": "workflow",
+      "published": true,
+      "connected": false,
+      "source": "spine-catalog",
+      "domainId": "customer-support",
+      "delivery": "catalog-template",
+      "category": "workflow"
+    },
+    {
+      "id": "workflow-customer-support-sla-management",
+      "name": "SLA management",
       "kind": "workflow",
       "published": true,
       "connected": false,
@@ -1037,6 +1312,17 @@
       "category": "workflow"
     },
     {
+      "id": "workflow-marketing-lead-qualification-handoff",
+      "name": "Lead qualification and Sales handoff",
+      "kind": "workflow",
+      "published": true,
+      "connected": false,
+      "source": "spine-catalog",
+      "domainId": "marketing",
+      "delivery": "catalog-template",
+      "category": "workflow"
+    },
+    {
       "id": "workflow-finance-period-close",
       "name": "Period close evidence review",
       "kind": "workflow",
@@ -1050,6 +1336,28 @@
     {
       "id": "workflow-finance-billing-exception-resolution",
       "name": "Billing exception resolution",
+      "kind": "workflow",
+      "published": true,
+      "connected": false,
+      "source": "spine-catalog",
+      "domainId": "finance",
+      "delivery": "catalog-template",
+      "category": "workflow"
+    },
+    {
+      "id": "workflow-finance-cash-flow-review",
+      "name": "Cash flow review",
+      "kind": "workflow",
+      "published": true,
+      "connected": false,
+      "source": "spine-catalog",
+      "domainId": "finance",
+      "delivery": "catalog-template",
+      "category": "workflow"
+    },
+    {
+      "id": "workflow-finance-collections-follow-up",
+      "name": "Collections follow-up",
       "kind": "workflow",
       "published": true,
       "connected": false,
@@ -1081,6 +1389,17 @@
       "category": "workflow"
     },
     {
+      "id": "workflow-operations-process-optimization",
+      "name": "Process optimization",
+      "kind": "workflow",
+      "published": true,
+      "connected": false,
+      "source": "spine-catalog",
+      "domainId": "operations",
+      "delivery": "catalog-template",
+      "category": "workflow"
+    },
+    {
       "id": "workflow-product-discovery-prioritization",
       "name": "Discovery and roadmap prioritization",
       "kind": "workflow",
@@ -1094,6 +1413,17 @@
     {
       "id": "workflow-product-release-adoption",
       "name": "Feature release adoption review",
+      "kind": "workflow",
+      "published": true,
+      "connected": false,
+      "source": "spine-catalog",
+      "domainId": "product",
+      "delivery": "catalog-template",
+      "category": "workflow"
+    },
+    {
+      "id": "workflow-product-roadmap-planning",
+      "name": "Roadmap planning",
       "kind": "workflow",
       "published": true,
       "connected": false,
@@ -1125,6 +1455,28 @@
       "category": "workflow"
     },
     {
+      "id": "workflow-engineering-delivery-tracking",
+      "name": "Delivery tracking",
+      "kind": "workflow",
+      "published": true,
+      "connected": false,
+      "source": "spine-catalog",
+      "domainId": "engineering",
+      "delivery": "catalog-template",
+      "category": "workflow"
+    },
+    {
+      "id": "workflow-engineering-post-incident-review",
+      "name": "Post-incident review",
+      "kind": "workflow",
+      "published": true,
+      "connected": false,
+      "source": "spine-catalog",
+      "domainId": "engineering",
+      "delivery": "catalog-template",
+      "category": "workflow"
+    },
+    {
       "id": "workflow-people-hiring-process-review",
       "name": "Hiring process coordination review",
       "kind": "workflow",
@@ -1138,6 +1490,28 @@
     {
       "id": "workflow-people-joiner-onboarding",
       "name": "Employee onboarding readiness review",
+      "kind": "workflow",
+      "published": true,
+      "connected": false,
+      "source": "spine-catalog",
+      "domainId": "people",
+      "delivery": "catalog-template",
+      "category": "workflow"
+    },
+    {
+      "id": "workflow-people-workforce-planning",
+      "name": "Workforce planning",
+      "kind": "workflow",
+      "published": true,
+      "connected": false,
+      "source": "spine-catalog",
+      "domainId": "people",
+      "delivery": "catalog-template",
+      "category": "workflow"
+    },
+    {
+      "id": "workflow-people-performance-review-cycle",
+      "name": "Performance review cycle",
       "kind": "workflow",
       "published": true,
       "connected": false,
@@ -1169,6 +1543,17 @@
       "category": "workflow"
     },
     {
+      "id": "workflow-legal-obligation-tracking",
+      "name": "Contract obligation tracking",
+      "kind": "workflow",
+      "published": true,
+      "connected": false,
+      "source": "spine-catalog",
+      "domainId": "legal",
+      "delivery": "catalog-template",
+      "category": "workflow"
+    },
+    {
       "id": "workflow-platform-administration-connector-activation-verification",
       "name": "Connector activation verification",
       "kind": "workflow",
@@ -1182,6 +1567,28 @@
     {
       "id": "workflow-platform-administration-cross-host-resume",
       "name": "Verify cross-host Work resume",
+      "kind": "workflow",
+      "published": true,
+      "connected": false,
+      "source": "spine-catalog",
+      "domainId": "platform-administration",
+      "delivery": "catalog-template",
+      "category": "workflow"
+    },
+    {
+      "id": "workflow-platform-administration-governance-review",
+      "name": "Governance review",
+      "kind": "workflow",
+      "published": true,
+      "connected": false,
+      "source": "spine-catalog",
+      "domainId": "platform-administration",
+      "delivery": "catalog-template",
+      "category": "workflow"
+    },
+    {
+      "id": "workflow-platform-administration-tenant-administration",
+      "name": "Tenant administration review",
       "kind": "workflow",
       "published": true,
       "connected": false,

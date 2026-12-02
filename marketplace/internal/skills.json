@@ -122,6 +122,12 @@
         "cap-get_kpis",
         "cap-get_evidence"
       ],
+      "supportedConnectorIds": [
+        "google-sheets",
+        "notion",
+        "metabase",
+        "tableau"
+      ],
       "output": "Objective scorecard with source references and evidence gaps",
       "market": "internal",
       "published": true,
@@ -146,6 +152,12 @@
         "cap-get_commitments",
         "cap-get_related"
       ],
+      "supportedConnectorIds": [
+        "notion",
+        "confluence",
+        "google-docs",
+        "slack"
+      ],
       "output": "Decision brief with options, dependencies and proposed owners",
       "market": "internal",
       "published": true,
@@ -169,7 +181,44 @@
         "cap-get_work",
         "cap-get_impact_summary"
       ],
+      "supportedConnectorIds": [
+        "jira",
+        "asana",
+        "monday",
+        "smartsheet"
+      ],
       "output": "Portfolio impact brief ordered by affected objectives and Work",
+      "market": "internal",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Skills",
+      "id": "skill-executive-strategy-context",
+      "kind": "skill",
+      "name": "Assemble strategic planning context",
+      "domainId": "executive",
+      "delivery": "catalog-template",
+      "note": "Ground a planning cycle in what the last plan delivered and what has changed since.",
+      "reads": [
+        "Adopted objectives",
+        "Market signals",
+        "Prior plan outcomes"
+      ],
+      "capabilityIds": [
+        "cap-get_goals",
+        "cap-get_signals",
+        "cap-get_history",
+        "cap-get_business_context"
+      ],
+      "supportedConnectorIds": [
+        "google-docs",
+        "notion",
+        "confluence",
+        "similarweb"
+      ],
+      "output": "Planning pack with prior outcomes, market signals and candidate objectives",
       "market": "internal",
       "published": true,
       "connected": false
@@ -193,6 +242,12 @@
         "cap-get_entity_detail",
         "cap-get_related",
         "cap-get_evidence"
+      ],
+      "supportedConnectorIds": [
+        "salesforce",
+        "hubspot",
+        "dynamics-365",
+        "gong"
       ],
       "output": "Opportunity brief with verified signals and missing qualification evidence",
       "market": "internal",
@@ -218,6 +273,12 @@
         "cap-get_changes",
         "cap-get_commitments"
       ],
+      "supportedConnectorIds": [
+        "salesforce",
+        "hubspot",
+        "dynamics-365",
+        "clari"
+      ],
       "output": "Forecast variance brief with traceable deals and assumptions",
       "market": "internal",
       "published": true,
@@ -242,7 +303,81 @@
         "cap-get_commitments",
         "cap-get_work"
       ],
+      "supportedConnectorIds": [
+        "salesforce",
+        "hubspot",
+        "dynamics-365",
+        "docusign",
+        "slack"
+      ],
       "output": "Account Success handoff brief linked to the originating Work",
+      "market": "internal",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Skills",
+      "id": "skill-sales-account-research",
+      "kind": "skill",
+      "name": "Research a target account",
+      "domainId": "sales",
+      "delivery": "catalog-template",
+      "note": "Collect what is already known about an account before outreach or a planning session.",
+      "reads": [
+        "Account record",
+        "Contacts",
+        "Firmographic signals",
+        "Prior interactions"
+      ],
+      "capabilityIds": [
+        "cap-get_entity_detail",
+        "cap-get_related",
+        "cap-get_signals",
+        "cap-get_history"
+      ],
+      "supportedConnectorIds": [
+        "salesforce",
+        "hubspot",
+        "dynamics-365",
+        "apollo",
+        "crunchbase",
+        "zoominfo",
+        "linkedin-sales-navigator"
+      ],
+      "output": "Account brief with buying group, signals and open questions",
+      "market": "internal",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Skills",
+      "id": "skill-sales-opportunity-plan",
+      "kind": "skill",
+      "name": "Draft an opportunity plan",
+      "domainId": "sales",
+      "delivery": "catalog-template",
+      "note": "Turn account evidence into a stage-by-stage plan with named owners.",
+      "reads": [
+        "Opportunity",
+        "Buying group",
+        "Mutual plan commitments"
+      ],
+      "capabilityIds": [
+        "cap-get_entity_detail",
+        "cap-get_commitments",
+        "cap-get_available_actions",
+        "cap-prepare_action"
+      ],
+      "supportedConnectorIds": [
+        "salesforce",
+        "hubspot",
+        "dynamics-365",
+        "gong",
+        "google-docs"
+      ],
+      "output": "Opportunity plan with next steps, owners and exit criteria per stage",
       "market": "internal",
       "published": true,
       "connected": false
@@ -265,6 +400,12 @@
         "cap-get_changes",
         "cap-get_related",
         "cap-get_evidence"
+      ],
+      "supportedConnectorIds": [
+        "salesforce",
+        "hubspot",
+        "dynamics-365",
+        "google-sheets"
       ],
       "output": "Discrepancy register with source versions and affected records",
       "market": "internal",
@@ -290,6 +431,13 @@
         "cap-get_history",
         "cap-get_signals"
       ],
+      "supportedConnectorIds": [
+        "salesforce",
+        "hubspot",
+        "dynamics-365",
+        "hubspot-marketing",
+        "google-analytics"
+      ],
       "output": "Funnel variance brief with impacted stages and evidence gaps",
       "market": "internal",
       "published": true,
@@ -314,7 +462,78 @@
         "cap-get_change_impact",
         "cap-get_available_actions"
       ],
+      "supportedConnectorIds": [
+        "salesforce",
+        "hubspot",
+        "dynamics-365",
+        "chili-piper"
+      ],
       "output": "Proposed routing change with affected owners and verification conditions",
+      "market": "internal",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Skills",
+      "id": "skill-revenue-operations-forecast-reconciliation",
+      "kind": "skill",
+      "name": "Reconcile forecast to bookings",
+      "domainId": "revenue-operations",
+      "delivery": "catalog-template",
+      "note": "Compare what was forecast, booked and billed and explain every difference.",
+      "reads": [
+        "Submitted forecast",
+        "Closed bookings",
+        "Billing records"
+      ],
+      "capabilityIds": [
+        "cap-get_kpis",
+        "cap-get_changes",
+        "cap-get_evidence"
+      ],
+      "supportedConnectorIds": [
+        "salesforce",
+        "hubspot",
+        "dynamics-365",
+        "clari",
+        "netsuite",
+        "quickbooks"
+      ],
+      "output": "Forecast-to-bookings reconciliation with unexplained differences",
+      "market": "internal",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Skills",
+      "id": "skill-revenue-operations-revenue-leakage",
+      "kind": "skill",
+      "name": "Detect revenue leakage",
+      "domainId": "revenue-operations",
+      "delivery": "catalog-template",
+      "note": "Find unbilled usage, expired discounts and contract-to-billing mismatches.",
+      "reads": [
+        "Contracts",
+        "Subscriptions",
+        "Invoices",
+        "Discount approvals"
+      ],
+      "capabilityIds": [
+        "cap-get_signals",
+        "cap-get_entity_detail",
+        "cap-get_change_impact"
+      ],
+      "supportedConnectorIds": [
+        "salesforce",
+        "hubspot",
+        "dynamics-365",
+        "stripe",
+        "chargebee",
+        "recurly"
+      ],
+      "output": "Leakage register ordered by estimated value with source evidence",
       "market": "internal",
       "published": true,
       "connected": false
@@ -337,6 +556,13 @@
         "cap-get_context",
         "cap-get_signals",
         "cap-get_evidence"
+      ],
+      "supportedConnectorIds": [
+        "gainsight",
+        "vitally",
+        "churnzero",
+        "salesforce",
+        "hubspot"
       ],
       "output": "Account health brief with cited drivers and confidence gaps",
       "market": "internal",
@@ -363,6 +589,12 @@
         "cap-get_commitments",
         "cap-get_history"
       ],
+      "supportedConnectorIds": [
+        "salesforce",
+        "hubspot",
+        "gainsight",
+        "chargebee"
+      ],
       "output": "Renewal brief with value evidence, owners and decision dates",
       "market": "internal",
       "published": true,
@@ -387,6 +619,12 @@
         "cap-get_goals",
         "cap-get_signals",
         "cap-get_work"
+      ],
+      "supportedConnectorIds": [
+        "gainsight",
+        "vitally",
+        "google-docs",
+        "notion"
       ],
       "output": "Draft success plan with milestones, dependencies and proposed owners",
       "market": "internal",
@@ -414,6 +652,12 @@
         "cap-get_changes",
         "cap-get_evidence"
       ],
+      "supportedConnectorIds": [
+        "datadog",
+        "sentry",
+        "jira",
+        "zendesk"
+      ],
       "output": "Technical health brief with confirmed signals and investigation priorities",
       "market": "internal",
       "published": true,
@@ -439,6 +683,12 @@
         "cap-get_context",
         "cap-get_related",
         "cap-get_work"
+      ],
+      "supportedConnectorIds": [
+        "jira",
+        "zendesk",
+        "slack",
+        "pagerduty"
       ],
       "output": "Engineering handoff with severity, impact, Work ID and evidence",
       "market": "internal",
@@ -466,7 +716,46 @@
         "cap-get_commitments",
         "cap-get_evidence"
       ],
+      "supportedConnectorIds": [
+        "jira",
+        "asana",
+        "confluence",
+        "smartsheet"
+      ],
       "output": "Readiness brief with customer acceptance, open risks and validation evidence",
+      "market": "internal",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Skills",
+      "id": "skill-customer-success-qbr-prep",
+      "kind": "skill",
+      "name": "Prepare a QBR",
+      "domainId": "customer-success",
+      "delivery": "catalog-template",
+      "note": "Show the value delivered against the success plan and agree next-quarter goals.",
+      "reads": [
+        "Account health",
+        "Adoption metrics",
+        "Success plan outcomes",
+        "Open issues"
+      ],
+      "capabilityIds": [
+        "cap-get_kpis",
+        "cap-get_impact_summary",
+        "cap-get_commitments",
+        "cap-get_entity_detail"
+      ],
+      "supportedConnectorIds": [
+        "gainsight",
+        "salesforce",
+        "hubspot",
+        "amplitude",
+        "google-docs"
+      ],
+      "output": "QBR deck outline with value delivered, risks and proposed next-quarter goals",
       "market": "internal",
       "published": true,
       "connected": false
@@ -489,6 +778,13 @@
         "cap-get_context",
         "cap-get_signals",
         "cap-get_related"
+      ],
+      "supportedConnectorIds": [
+        "zendesk",
+        "freshdesk",
+        "intercom",
+        "jira-service-management",
+        "servicenow"
       ],
       "output": "Case triage brief with urgency, owner and escalation criteria",
       "market": "internal",
@@ -514,6 +810,13 @@
         "cap-get_relevant_knowledge",
         "cap-get_commitments"
       ],
+      "supportedConnectorIds": [
+        "zendesk",
+        "freshdesk",
+        "intercom",
+        "helpscout",
+        "front"
+      ],
       "output": "Reviewed-source response draft with evidence references",
       "market": "internal",
       "published": true,
@@ -538,7 +841,44 @@
         "cap-get_evidence",
         "cap-get_related"
       ],
+      "supportedConnectorIds": [
+        "zendesk",
+        "freshdesk",
+        "intercom",
+        "jira"
+      ],
       "output": "Resolution brief with remaining follow-up and customer verification",
+      "market": "internal",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Skills",
+      "id": "skill-customer-support-sla-risk",
+      "kind": "skill",
+      "name": "Assess SLA risk",
+      "domainId": "customer-support",
+      "delivery": "catalog-template",
+      "note": "Find cases about to breach SLA while there is still time to act.",
+      "reads": [
+        "Open cases",
+        "SLA policies",
+        "Queue load"
+      ],
+      "capabilityIds": [
+        "cap-get_signals",
+        "cap-get_work",
+        "cap-get_kpis"
+      ],
+      "supportedConnectorIds": [
+        "zendesk",
+        "freshdesk",
+        "jira-service-management",
+        "servicenow",
+        "pagerduty"
+      ],
+      "output": "SLA risk list with breach times, owners and proposed reassignments",
       "market": "internal",
       "published": true,
       "connected": false
@@ -561,6 +901,12 @@
         "cap-get_goals",
         "cap-get_context",
         "cap-get_relevant_knowledge"
+      ],
+      "supportedConnectorIds": [
+        "hubspot-marketing",
+        "marketo",
+        "mailchimp",
+        "google-docs"
       ],
       "output": "Campaign brief with audience, messaging, owner and success measures",
       "market": "internal",
@@ -586,6 +932,12 @@
         "cap-get_related",
         "cap-get_evidence"
       ],
+      "supportedConnectorIds": [
+        "hubspot-marketing",
+        "marketo",
+        "segment",
+        "salesforce"
+      ],
       "output": "Audience readiness brief with evidence and unresolved approval checks",
       "market": "internal",
       "published": true,
@@ -610,7 +962,45 @@
         "cap-get_changes",
         "cap-get_evidence"
       ],
+      "supportedConnectorIds": [
+        "google-analytics",
+        "google-ads",
+        "meta-ads",
+        "linkedin-ads",
+        "hubspot-marketing"
+      ],
       "output": "Performance brief with contributing channels and attribution limits",
+      "market": "internal",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Skills",
+      "id": "skill-marketing-lead-qualification",
+      "kind": "skill",
+      "name": "Qualify inbound leads",
+      "domainId": "marketing",
+      "delivery": "catalog-template",
+      "note": "Score inbound leads against the agreed profile before they reach Sales.",
+      "reads": [
+        "Lead records",
+        "Engagement history",
+        "Ideal customer profile"
+      ],
+      "capabilityIds": [
+        "cap-get_entity_detail",
+        "cap-get_history",
+        "cap-get_relevant_knowledge"
+      ],
+      "supportedConnectorIds": [
+        "hubspot-marketing",
+        "marketo",
+        "salesforce",
+        "hubspot",
+        "clay"
+      ],
+      "output": "Qualified lead list with fit, intent and routing recommendation",
       "market": "internal",
       "published": true,
       "connected": false
@@ -633,6 +1023,13 @@
         "cap-get_entity_detail",
         "cap-get_related",
         "cap-get_evidence"
+      ],
+      "supportedConnectorIds": [
+        "quickbooks",
+        "xero",
+        "netsuite",
+        "stripe",
+        "bill"
       ],
       "output": "Invoice reconciliation list with matched receipts and unresolved differences",
       "market": "internal",
@@ -658,6 +1055,12 @@
         "cap-get_changes",
         "cap-get_evidence"
       ],
+      "supportedConnectorIds": [
+        "netsuite",
+        "quickbooks",
+        "xero",
+        "google-sheets"
+      ],
       "output": "Source-backed variance brief with timing and data gaps",
       "market": "internal",
       "published": true,
@@ -682,7 +1085,78 @@
         "cap-get_history",
         "cap-get_available_actions"
       ],
+      "supportedConnectorIds": [
+        "stripe",
+        "chargebee",
+        "recurly",
+        "paddle",
+        "razorpay"
+      ],
       "output": "Billing exception brief with proposed resolution and expected readback",
+      "market": "internal",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Skills",
+      "id": "skill-finance-cash-forecast",
+      "kind": "skill",
+      "name": "Forecast cash position",
+      "domainId": "finance",
+      "delivery": "catalog-template",
+      "note": "Project cash from receivables, payables and committed spend.",
+      "reads": [
+        "Bank balances",
+        "Receivables",
+        "Payables",
+        "Committed spend"
+      ],
+      "capabilityIds": [
+        "cap-get_kpis",
+        "cap-get_commitments",
+        "cap-get_signals"
+      ],
+      "supportedConnectorIds": [
+        "netsuite",
+        "quickbooks",
+        "xero",
+        "brex",
+        "google-sheets"
+      ],
+      "output": "13-week cash view with assumptions and low-balance risks",
+      "market": "internal",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Skills",
+      "id": "skill-finance-collections-review",
+      "kind": "skill",
+      "name": "Review collections",
+      "domainId": "finance",
+      "delivery": "catalog-template",
+      "note": "Prioritize overdue accounts and prepare reminders for approval.",
+      "reads": [
+        "Aged receivables",
+        "Payment history",
+        "Customer contacts"
+      ],
+      "capabilityIds": [
+        "cap-get_entity_detail",
+        "cap-get_history",
+        "cap-get_available_actions",
+        "cap-prepare_action"
+      ],
+      "supportedConnectorIds": [
+        "quickbooks",
+        "xero",
+        "netsuite",
+        "stripe",
+        "chargebee"
+      ],
+      "output": "Collections worklist with prioritized accounts and drafted reminders",
       "market": "internal",
       "published": true,
       "connected": false
@@ -705,6 +1179,12 @@
         "cap-get_work",
         "cap-get_related",
         "cap-get_commitments"
+      ],
+      "supportedConnectorIds": [
+        "asana",
+        "monday",
+        "jira",
+        "smartsheet"
       ],
       "output": "Process map with pending handoffs, owners and blocking commitments",
       "market": "internal",
@@ -730,6 +1210,12 @@
         "cap-get_history",
         "cap-get_signals"
       ],
+      "supportedConnectorIds": [
+        "jira",
+        "asana",
+        "monday",
+        "clickup"
+      ],
       "output": "Bottleneck brief with elapsed-time breakdown and source context",
       "market": "internal",
       "published": true,
@@ -754,7 +1240,42 @@
         "cap-get_related",
         "cap-get_evidence"
       ],
+      "supportedConnectorIds": [
+        "confluence",
+        "notion",
+        "google-docs"
+      ],
       "output": "Runbook revision brief with control checks and validation criteria",
+      "market": "internal",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Skills",
+      "id": "skill-operations-improvement-case",
+      "kind": "skill",
+      "name": "Build a process improvement case",
+      "domainId": "operations",
+      "delivery": "catalog-template",
+      "note": "Quantify a process bottleneck and the change expected to remove it.",
+      "reads": [
+        "Cycle-time history",
+        "Handoff map",
+        "Exception volume"
+      ],
+      "capabilityIds": [
+        "cap-get_kpis",
+        "cap-get_change_impact",
+        "cap-get_related"
+      ],
+      "supportedConnectorIds": [
+        "asana",
+        "jira",
+        "google-sheets",
+        "notion"
+      ],
+      "output": "Improvement proposal with expected impact, owners and measures",
       "market": "internal",
       "published": true,
       "connected": false
@@ -777,6 +1298,13 @@
         "cap-get_context",
         "cap-get_related",
         "cap-get_evidence"
+      ],
+      "supportedConnectorIds": [
+        "intercom",
+        "zendesk",
+        "gong",
+        "typeform",
+        "surveymonkey"
       ],
       "output": "Evidence-linked feedback themes with affected customers and gaps",
       "market": "internal",
@@ -802,6 +1330,13 @@
         "cap-get_changes",
         "cap-get_signals"
       ],
+      "supportedConnectorIds": [
+        "amplitude",
+        "mixpanel",
+        "pendo",
+        "posthog",
+        "heap"
+      ],
       "output": "Adoption brief with measured usage and unresolved friction",
       "market": "internal",
       "published": true,
@@ -825,6 +1360,11 @@
         "cap-get_goals",
         "cap-get_work",
         "cap-get_impact_summary"
+      ],
+      "supportedConnectorIds": [
+        "jira",
+        "linear",
+        "notion"
       ],
       "output": "Roadmap options with evidence, trade-offs and known dependencies",
       "market": "internal",
@@ -850,6 +1390,13 @@
         "cap-get_changes",
         "cap-get_evidence"
       ],
+      "supportedConnectorIds": [
+        "pagerduty",
+        "datadog",
+        "sentry",
+        "github",
+        "slack"
+      ],
       "output": "Incident timeline with affected services and verified observations",
       "market": "internal",
       "published": true,
@@ -873,6 +1420,12 @@
         "cap-get_work",
         "cap-get_evidence",
         "cap-get_change_impact"
+      ],
+      "supportedConnectorIds": [
+        "github",
+        "gitlab",
+        "jira",
+        "linear"
       ],
       "output": "Readiness brief with test coverage, change risk and rollback checks",
       "market": "internal",
@@ -898,7 +1451,75 @@
         "cap-get_related",
         "cap-get_commitments"
       ],
+      "supportedConnectorIds": [
+        "jira",
+        "linear",
+        "github",
+        "gitlab"
+      ],
       "output": "Delivery risk brief with dependencies, owners and checkpoints",
+      "market": "internal",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Skills",
+      "id": "skill-engineering-delivery-status",
+      "kind": "skill",
+      "name": "Report delivery status",
+      "domainId": "engineering",
+      "delivery": "catalog-template",
+      "note": "Compare delivery commitments with the current state of the Work.",
+      "reads": [
+        "Planned Work",
+        "Issue and pull request status",
+        "Milestones"
+      ],
+      "capabilityIds": [
+        "cap-get_work",
+        "cap-get_changes",
+        "cap-get_commitments"
+      ],
+      "supportedConnectorIds": [
+        "jira",
+        "linear",
+        "github",
+        "gitlab",
+        "asana"
+      ],
+      "output": "Delivery status by milestone with slipped items and causes",
+      "market": "internal",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Skills",
+      "id": "skill-engineering-postmortem-prep",
+      "kind": "skill",
+      "name": "Prepare a post-incident review",
+      "domainId": "engineering",
+      "delivery": "catalog-template",
+      "note": "Assemble a blameless review from recorded incident evidence.",
+      "reads": [
+        "Incident timeline",
+        "Alerts",
+        "Changes before the incident"
+      ],
+      "capabilityIds": [
+        "cap-get_history",
+        "cap-get_change_impact",
+        "cap-get_evidence"
+      ],
+      "supportedConnectorIds": [
+        "pagerduty",
+        "datadog",
+        "sentry",
+        "confluence",
+        "notion"
+      ],
+      "output": "Post-incident review draft with timeline, contributing factors and actions",
       "market": "internal",
       "published": true,
       "connected": false
@@ -921,6 +1542,12 @@
         "cap-get_work",
         "cap-get_context",
         "cap-get_commitments"
+      ],
+      "supportedConnectorIds": [
+        "greenhouse",
+        "lever",
+        "ashby",
+        "google-calendar"
       ],
       "output": "Process brief with interview schedules, owners and outstanding steps",
       "market": "internal",
@@ -946,6 +1573,12 @@
         "cap-get_related",
         "cap-get_evidence"
       ],
+      "supportedConnectorIds": [
+        "bamboohr",
+        "rippling",
+        "hibob",
+        "workday"
+      ],
       "output": "Onboarding readiness brief with restricted references and responsible owners",
       "market": "internal",
       "published": true,
@@ -970,7 +1603,75 @@
         "cap-get_history",
         "cap-get_evidence"
       ],
+      "supportedConnectorIds": [
+        "confluence",
+        "notion",
+        "google-drive",
+        "sharepoint"
+      ],
       "output": "Policy references and questions for the authorized People owner",
+      "market": "internal",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Skills",
+      "id": "skill-people-workforce-plan",
+      "kind": "skill",
+      "name": "Draft a workforce plan",
+      "domainId": "people",
+      "delivery": "catalog-template",
+      "note": "Align hiring needs with goals and approved budget.",
+      "reads": [
+        "Headcount",
+        "Open roles",
+        "Attrition",
+        "Budget"
+      ],
+      "capabilityIds": [
+        "cap-get_kpis",
+        "cap-get_goals",
+        "cap-get_commitments"
+      ],
+      "supportedConnectorIds": [
+        "workday",
+        "bamboohr",
+        "rippling",
+        "hibob",
+        "google-sheets"
+      ],
+      "output": "Workforce plan with hiring needs by team and budget impact",
+      "market": "internal",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Skills",
+      "id": "skill-people-performance-review-prep",
+      "kind": "skill",
+      "name": "Prepare a performance review cycle",
+      "domainId": "people",
+      "delivery": "catalog-template",
+      "note": "Organize the review cycle. Individual ratings stay with managers and People.",
+      "reads": [
+        "Review calendar",
+        "Goals",
+        "Approved review policy"
+      ],
+      "capabilityIds": [
+        "cap-get_goals",
+        "cap-get_relevant_knowledge",
+        "cap-get_work"
+      ],
+      "supportedConnectorIds": [
+        "workday",
+        "hibob",
+        "bamboohr",
+        "rippling"
+      ],
+      "output": "Review cycle plan with participants, deadlines and policy references",
       "market": "internal",
       "published": true,
       "connected": false
@@ -993,6 +1694,12 @@
         "cap-get_history",
         "cap-get_relevant_knowledge",
         "cap-get_evidence"
+      ],
+      "supportedConnectorIds": [
+        "ironclad",
+        "docusign",
+        "google-drive",
+        "sharepoint"
       ],
       "output": "Versioned review packet with sourced differences and questions for counsel",
       "market": "internal",
@@ -1018,6 +1725,11 @@
         "cap-get_commitments",
         "cap-get_related"
       ],
+      "supportedConnectorIds": [
+        "ironclad",
+        "docusign",
+        "salesforce"
+      ],
       "output": "Obligation review list with source references, dates and owners",
       "market": "internal",
       "published": true,
@@ -1042,7 +1754,43 @@
         "cap-get_signals",
         "cap-get_work"
       ],
+      "supportedConnectorIds": [
+        "vanta",
+        "drata",
+        "onetrust",
+        "google-drive"
+      ],
       "output": "Control evidence packet with scope, dates and evidence gaps",
+      "market": "internal",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Skills",
+      "id": "skill-legal-obligation-deadlines",
+      "kind": "skill",
+      "name": "Track obligation deadlines",
+      "domainId": "legal",
+      "delivery": "catalog-template",
+      "note": "Surface notice periods, renewals and deliverables before they are missed.",
+      "reads": [
+        "Approved obligations",
+        "Renewal and notice dates",
+        "Owners"
+      ],
+      "capabilityIds": [
+        "cap-get_commitments",
+        "cap-get_signals",
+        "cap-get_work"
+      ],
+      "supportedConnectorIds": [
+        "ironclad",
+        "docusign",
+        "google-calendar",
+        "outlook-calendar"
+      ],
+      "output": "Upcoming obligation calendar with owners and required actions",
       "market": "internal",
       "published": true,
       "connected": false
@@ -1116,6 +1864,54 @@
         "cap-get_work"
       ],
       "output": "Continuity verification brief with matched Work, decisions and outstanding steps",
+      "market": "internal",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Skills",
+      "id": "skill-platform-administration-governance-audit",
+      "kind": "skill",
+      "name": "Audit governance policy",
+      "domainId": "platform-administration",
+      "delivery": "catalog-template",
+      "note": "Check that governed actions followed their approval policy.",
+      "reads": [
+        "Approval policies",
+        "Action history",
+        "Capability grants"
+      ],
+      "capabilityIds": [
+        "cap-get_history",
+        "cap-get_evidence",
+        "cap-get_available_actions"
+      ],
+      "output": "Governance audit with policy gaps and unapproved actions",
+      "market": "internal",
+      "published": true,
+      "connected": false
+    },
+    {
+      "source": "spine-catalog",
+      "category": "Skills",
+      "id": "skill-platform-administration-tenant-config-review",
+      "kind": "skill",
+      "name": "Review tenant configuration",
+      "domainId": "platform-administration",
+      "delivery": "catalog-template",
+      "note": "Review tenant settings and roles for drift from the approved baseline.",
+      "reads": [
+        "Tenant settings",
+        "Connected sources",
+        "Member roles"
+      ],
+      "capabilityIds": [
+        "cap-get_business_context",
+        "cap-get_entity_detail",
+        "cap-get_changes"
+      ],
+      "output": "Tenant configuration report with recent changes and drift",
       "market": "internal",
       "published": true,
       "connected": false

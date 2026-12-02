@@ -23,7 +23,7 @@ The Platform Gateway supplies the public app, AI host, third-party MCP, accelera
 
 The domain packs cover the 13 Platform domain apps. The Customer Success pack has dedicated Technical Account Success entries alongside Account Success. Filter the catalog by `domainId` and, for a scoped entry, `surfaceSlug`. [Domain packs](marketplace/internal/domain-packs.json)
 
-- Skills declare required context, public MCP capability references, and the artifact they prepare. [Skills](marketplace/internal/skills.json)
+- Skills declare required context, public MCP capability references, the Gateway connectors they support (`supportedConnectorIds`), and the artifact they prepare. A supported connector can still be `not_available_yet`; check its availability in the external catalog. [Skills](marketplace/internal/skills.json)
 - Workflows declare an ordered list of skills, a trigger, the authorized human approval point, an output, and the evidence needed to verify the result. [Workflows](marketplace/internal/workflows.json)
 - Spine Network MCP opens permitted Work and capabilities on supported hosts. IW-Continuity Bridge carries scoped context and commitments so an authorized participant can resume the same Work ID. Both have reusable skills and workflows in the domain pack index.
 

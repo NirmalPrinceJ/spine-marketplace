@@ -30,11 +30,13 @@
       "skillIds": [
         "skill-executive-objective-evidence",
         "skill-executive-decision-brief",
-        "skill-executive-portfolio-impact"
+        "skill-executive-portfolio-impact",
+        "skill-executive-strategy-context"
       ],
       "workflowIds": [
         "workflow-executive-operating-review",
-        "workflow-executive-decision-follow-through"
+        "workflow-executive-decision-follow-through",
+        "workflow-executive-strategic-planning"
       ]
     },
     {
@@ -47,11 +49,15 @@
       "skillIds": [
         "skill-sales-deal-qualification",
         "skill-sales-forecast-review",
-        "skill-sales-customer-handoff"
+        "skill-sales-customer-handoff",
+        "skill-sales-account-research",
+        "skill-sales-opportunity-plan"
       ],
       "workflowIds": [
         "workflow-sales-pipeline-forecast",
-        "workflow-sales-closed-won-transition"
+        "workflow-sales-closed-won-transition",
+        "workflow-sales-deal-inspection",
+        "workflow-sales-opportunity-planning"
       ]
     },
     {
@@ -64,11 +70,15 @@
       "skillIds": [
         "skill-revenue-operations-pipeline-reconciliation",
         "skill-revenue-operations-funnel-diagnostics",
-        "skill-revenue-operations-routing-impact"
+        "skill-revenue-operations-routing-impact",
+        "skill-revenue-operations-forecast-reconciliation",
+        "skill-revenue-operations-revenue-leakage"
       ],
       "workflowIds": [
         "workflow-revenue-operations-revenue-data-quality",
-        "workflow-revenue-operations-routing-change"
+        "workflow-revenue-operations-routing-change",
+        "workflow-revenue-operations-forecast-reconciliation",
+        "workflow-revenue-operations-revenue-leakage-review"
       ]
     },
     {
@@ -86,13 +96,15 @@
         "skill-customer-success-success-plan",
         "skill-customer-success-integration-diagnostics",
         "skill-customer-success-technical-escalation",
-        "skill-customer-success-implementation-readiness"
+        "skill-customer-success-implementation-readiness",
+        "skill-customer-success-qbr-prep"
       ],
       "workflowIds": [
         "workflow-customer-success-at-risk-intervention",
         "workflow-customer-success-renewal-review",
         "workflow-customer-success-technical-escalation",
-        "workflow-customer-success-implementation-gate"
+        "workflow-customer-success-implementation-gate",
+        "workflow-customer-success-quarterly-business-review"
       ]
     },
     {
@@ -106,11 +118,13 @@
       "skillIds": [
         "skill-customer-support-case-triage",
         "skill-customer-support-response-draft",
-        "skill-customer-support-resolution-review"
+        "skill-customer-support-resolution-review",
+        "skill-customer-support-sla-risk"
       ],
       "workflowIds": [
         "workflow-customer-support-case-escalation",
-        "workflow-customer-support-case-closeout"
+        "workflow-customer-support-case-closeout",
+        "workflow-customer-support-sla-management"
       ]
     },
     {
@@ -125,11 +139,13 @@
       "skillIds": [
         "skill-marketing-campaign-brief",
         "skill-marketing-audience-review",
-        "skill-marketing-performance-attribution"
+        "skill-marketing-performance-attribution",
+        "skill-marketing-lead-qualification"
       ],
       "workflowIds": [
         "workflow-marketing-campaign-launch",
-        "workflow-marketing-campaign-performance"
+        "workflow-marketing-campaign-performance",
+        "workflow-marketing-lead-qualification-handoff"
       ]
     },
     {
@@ -142,11 +158,15 @@
       "skillIds": [
         "skill-finance-invoice-reconciliation",
         "skill-finance-variance-review",
-        "skill-finance-billing-exception"
+        "skill-finance-billing-exception",
+        "skill-finance-cash-forecast",
+        "skill-finance-collections-review"
       ],
       "workflowIds": [
         "workflow-finance-period-close",
-        "workflow-finance-billing-exception-resolution"
+        "workflow-finance-billing-exception-resolution",
+        "workflow-finance-cash-flow-review",
+        "workflow-finance-collections-follow-up"
       ]
     },
     {
@@ -161,11 +181,13 @@
       "skillIds": [
         "skill-operations-handoff-mapping",
         "skill-operations-cycle-time-analysis",
-        "skill-operations-runbook-readiness"
+        "skill-operations-runbook-readiness",
+        "skill-operations-improvement-case"
       ],
       "workflowIds": [
         "workflow-operations-process-exception",
-        "workflow-operations-runbook-change"
+        "workflow-operations-runbook-change",
+        "workflow-operations-process-optimization"
       ]
     },
     {
@@ -182,7 +204,8 @@
       ],
       "workflowIds": [
         "workflow-product-discovery-prioritization",
-        "workflow-product-release-adoption"
+        "workflow-product-release-adoption",
+        "workflow-product-roadmap-planning"
       ]
     },
     {
@@ -196,11 +219,15 @@
       "skillIds": [
         "skill-engineering-incident-evidence",
         "skill-engineering-release-readiness",
-        "skill-engineering-delivery-risk"
+        "skill-engineering-delivery-risk",
+        "skill-engineering-delivery-status",
+        "skill-engineering-postmortem-prep"
       ],
       "workflowIds": [
         "workflow-engineering-incident-recovery",
-        "workflow-engineering-release-gate"
+        "workflow-engineering-release-gate",
+        "workflow-engineering-delivery-tracking",
+        "workflow-engineering-post-incident-review"
       ]
     },
     {
@@ -213,11 +240,15 @@
       "skillIds": [
         "skill-people-hiring-coordination",
         "skill-people-onboarding-readiness",
-        "skill-people-policy-guidance"
+        "skill-people-policy-guidance",
+        "skill-people-workforce-plan",
+        "skill-people-performance-review-prep"
       ],
       "workflowIds": [
         "workflow-people-hiring-process-review",
-        "workflow-people-joiner-onboarding"
+        "workflow-people-joiner-onboarding",
+        "workflow-people-workforce-planning",
+        "workflow-people-performance-review-cycle"
       ]
     },
     {
@@ -230,11 +261,13 @@
       "skillIds": [
         "skill-legal-contract-review-prep",
         "skill-legal-obligation-index",
-        "skill-legal-control-evidence"
+        "skill-legal-control-evidence",
+        "skill-legal-obligation-deadlines"
       ],
       "workflowIds": [
         "workflow-legal-contract-review",
-        "workflow-legal-compliance-evidence-review"
+        "workflow-legal-compliance-evidence-review",
+        "workflow-legal-obligation-tracking"
       ]
     },
     {
@@ -245,11 +278,15 @@
       "skillIds": [
         "skill-platform-administration-connector-readiness",
         "skill-platform-administration-mcp-access-review",
-        "skill-platform-administration-continuity-validation"
+        "skill-platform-administration-continuity-validation",
+        "skill-platform-administration-governance-audit",
+        "skill-platform-administration-tenant-config-review"
       ],
       "workflowIds": [
         "workflow-platform-administration-connector-activation-verification",
-        "workflow-platform-administration-cross-host-resume"
+        "workflow-platform-administration-cross-host-resume",
+        "workflow-platform-administration-governance-review",
+        "workflow-platform-administration-tenant-administration"
       ]
     }
   ]
