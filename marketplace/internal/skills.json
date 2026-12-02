@@ -15,7 +15,15 @@
       "note": "Reusable skill name. Not installed.",
       "market": "internal",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -29,7 +37,15 @@
       "note": "Reusable skill name. Not installed.",
       "market": "internal",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -43,7 +59,15 @@
       "note": "Reusable skill name. Not installed.",
       "market": "internal",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -57,7 +81,15 @@
       "note": "Reusable skill name. Not installed.",
       "market": "internal",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -78,7 +110,15 @@
       "note": "Inspect the context and capabilities the Platform actually grants for the selected Work.",
       "market": "internal",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -101,7 +141,15 @@
       "note": "Use permitted context and evidence references to prepare a handoff for an authorized participant.",
       "market": "internal",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -131,7 +179,15 @@
       "output": "Objective scorecard with source references and evidence gaps",
       "market": "internal",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -161,7 +217,15 @@
       "output": "Decision brief with options, dependencies and proposed owners",
       "market": "internal",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -190,7 +254,15 @@
       "output": "Portfolio impact brief ordered by affected objectives and Work",
       "market": "internal",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -221,7 +293,15 @@
       "output": "Planning pack with prior outcomes, market signals and candidate objectives",
       "market": "internal",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -252,7 +332,15 @@
       "output": "Opportunity brief with verified signals and missing qualification evidence",
       "market": "internal",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -282,7 +370,15 @@
       "output": "Forecast variance brief with traceable deals and assumptions",
       "market": "internal",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -313,7 +409,15 @@
       "output": "Account Success handoff brief linked to the originating Work",
       "market": "internal",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -348,7 +452,15 @@
       "output": "Account brief with buying group, signals and open questions",
       "market": "internal",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -380,7 +492,15 @@
       "output": "Opportunity plan with next steps, owners and exit criteria per stage",
       "market": "internal",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -410,7 +530,15 @@
       "output": "Discrepancy register with source versions and affected records",
       "market": "internal",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -441,7 +569,15 @@
       "output": "Funnel variance brief with impacted stages and evidence gaps",
       "market": "internal",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -471,7 +607,15 @@
       "output": "Proposed routing change with affected owners and verification conditions",
       "market": "internal",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -503,7 +647,15 @@
       "output": "Forecast-to-bookings reconciliation with unexplained differences",
       "market": "internal",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -536,7 +688,15 @@
       "output": "Leakage register ordered by estimated value with source evidence",
       "market": "internal",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -567,7 +727,15 @@
       "output": "Account health brief with cited drivers and confidence gaps",
       "market": "internal",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -598,7 +766,15 @@
       "output": "Renewal brief with value evidence, owners and decision dates",
       "market": "internal",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -629,7 +805,15 @@
       "output": "Draft success plan with milestones, dependencies and proposed owners",
       "market": "internal",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -661,7 +845,15 @@
       "output": "Technical health brief with confirmed signals and investigation priorities",
       "market": "internal",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -693,7 +885,15 @@
       "output": "Engineering handoff with severity, impact, Work ID and evidence",
       "market": "internal",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -725,7 +925,15 @@
       "output": "Readiness brief with customer acceptance, open risks and validation evidence",
       "market": "internal",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -758,7 +966,15 @@
       "output": "QBR deck outline with value delivered, risks and proposed next-quarter goals",
       "market": "internal",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -789,7 +1005,15 @@
       "output": "Case triage brief with urgency, owner and escalation criteria",
       "market": "internal",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -820,7 +1044,15 @@
       "output": "Reviewed-source response draft with evidence references",
       "market": "internal",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -850,7 +1082,15 @@
       "output": "Resolution brief with remaining follow-up and customer verification",
       "market": "internal",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -881,7 +1121,15 @@
       "output": "SLA risk list with breach times, owners and proposed reassignments",
       "market": "internal",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -911,7 +1159,15 @@
       "output": "Campaign brief with audience, messaging, owner and success measures",
       "market": "internal",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -941,7 +1197,15 @@
       "output": "Audience readiness brief with evidence and unresolved approval checks",
       "market": "internal",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -972,7 +1236,15 @@
       "output": "Performance brief with contributing channels and attribution limits",
       "market": "internal",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -1003,7 +1275,15 @@
       "output": "Qualified lead list with fit, intent and routing recommendation",
       "market": "internal",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -1034,7 +1314,15 @@
       "output": "Invoice reconciliation list with matched receipts and unresolved differences",
       "market": "internal",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -1064,7 +1352,15 @@
       "output": "Source-backed variance brief with timing and data gaps",
       "market": "internal",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -1095,7 +1391,15 @@
       "output": "Billing exception brief with proposed resolution and expected readback",
       "market": "internal",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -1127,7 +1431,15 @@
       "output": "13-week cash view with assumptions and low-balance risks",
       "market": "internal",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -1159,7 +1471,15 @@
       "output": "Collections worklist with prioritized accounts and drafted reminders",
       "market": "internal",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -1189,7 +1509,15 @@
       "output": "Process map with pending handoffs, owners and blocking commitments",
       "market": "internal",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -1219,7 +1547,15 @@
       "output": "Bottleneck brief with elapsed-time breakdown and source context",
       "market": "internal",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -1248,7 +1584,15 @@
       "output": "Runbook revision brief with control checks and validation criteria",
       "market": "internal",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -1278,7 +1622,15 @@
       "output": "Improvement proposal with expected impact, owners and measures",
       "market": "internal",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -1309,7 +1661,15 @@
       "output": "Evidence-linked feedback themes with affected customers and gaps",
       "market": "internal",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -1340,7 +1700,15 @@
       "output": "Adoption brief with measured usage and unresolved friction",
       "market": "internal",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -1369,7 +1737,15 @@
       "output": "Roadmap options with evidence, trade-offs and known dependencies",
       "market": "internal",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -1400,7 +1776,15 @@
       "output": "Incident timeline with affected services and verified observations",
       "market": "internal",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -1430,7 +1814,15 @@
       "output": "Readiness brief with test coverage, change risk and rollback checks",
       "market": "internal",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -1460,7 +1852,15 @@
       "output": "Delivery risk brief with dependencies, owners and checkpoints",
       "market": "internal",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -1491,7 +1891,15 @@
       "output": "Delivery status by milestone with slipped items and causes",
       "market": "internal",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -1522,7 +1930,15 @@
       "output": "Post-incident review draft with timeline, contributing factors and actions",
       "market": "internal",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -1552,7 +1968,15 @@
       "output": "Process brief with interview schedules, owners and outstanding steps",
       "market": "internal",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -1582,7 +2006,15 @@
       "output": "Onboarding readiness brief with restricted references and responsible owners",
       "market": "internal",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -1612,7 +2044,15 @@
       "output": "Policy references and questions for the authorized People owner",
       "market": "internal",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -1644,7 +2084,15 @@
       "output": "Workforce plan with hiring needs by team and budget impact",
       "market": "internal",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -1674,7 +2122,15 @@
       "output": "Review cycle plan with participants, deadlines and policy references",
       "market": "internal",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -1704,7 +2160,15 @@
       "output": "Versioned review packet with sourced differences and questions for counsel",
       "market": "internal",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -1733,7 +2197,15 @@
       "output": "Obligation review list with source references, dates and owners",
       "market": "internal",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -1763,7 +2235,15 @@
       "output": "Control evidence packet with scope, dates and evidence gaps",
       "market": "internal",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -1793,7 +2273,15 @@
       "output": "Upcoming obligation calendar with owners and required actions",
       "market": "internal",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -1817,7 +2305,15 @@
       "output": "Connector activation brief with allowed scope and missing readiness evidence",
       "market": "internal",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -1841,7 +2337,15 @@
       "output": "Access review with effective capability scope and policy dependencies",
       "market": "internal",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -1866,7 +2370,15 @@
       "output": "Continuity verification brief with matched Work, decisions and outstanding steps",
       "market": "internal",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -1890,7 +2402,15 @@
       "output": "Governance audit with policy gaps and unapproved actions",
       "market": "internal",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "spine-catalog",
@@ -1914,7 +2434,15 @@
       "output": "Tenant configuration report with recent changes and drift",
       "market": "internal",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     }
   ]
 }

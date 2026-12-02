@@ -12,7 +12,15 @@
       "note": "Public MCP contract name. Workspace policy governs tool access and execution.",
       "market": "internal",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "public-mcp-contract",
@@ -23,7 +31,15 @@
       "note": "Public MCP contract name. Workspace policy governs tool access and execution.",
       "market": "internal",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "public-mcp-contract",
@@ -34,7 +50,15 @@
       "note": "Public MCP contract name. Workspace policy governs tool access and execution.",
       "market": "internal",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "public-mcp-contract",
@@ -45,7 +69,15 @@
       "note": "Public MCP contract name. Workspace policy governs tool access and execution.",
       "market": "internal",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "public-mcp-contract",
@@ -56,7 +88,15 @@
       "note": "Public MCP contract name. Workspace policy governs tool access and execution.",
       "market": "internal",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "public-mcp-contract",
@@ -67,7 +107,15 @@
       "note": "Public MCP contract name. Workspace policy governs tool access and execution.",
       "market": "internal",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "public-mcp-contract",
@@ -78,7 +126,15 @@
       "note": "Public MCP contract name. Workspace policy governs tool access and execution.",
       "market": "internal",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "public-mcp-contract",
@@ -89,7 +145,15 @@
       "note": "Public MCP contract name. Workspace policy governs tool access and execution.",
       "market": "internal",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "public-mcp-contract",
@@ -100,7 +164,15 @@
       "note": "Public MCP contract name. Workspace policy governs tool access and execution.",
       "market": "internal",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "public-mcp-contract",
@@ -111,7 +183,15 @@
       "note": "Public MCP contract name. Workspace policy governs tool access and execution.",
       "market": "internal",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "public-mcp-contract",
@@ -122,7 +202,15 @@
       "note": "Public MCP contract name. Workspace policy governs tool access and execution.",
       "market": "internal",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "public-mcp-contract",
@@ -133,7 +221,15 @@
       "note": "Public MCP contract name. Workspace policy governs tool access and execution.",
       "market": "internal",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "public-mcp-contract",
@@ -144,7 +240,15 @@
       "note": "Public MCP contract name. Workspace policy governs tool access and execution.",
       "market": "internal",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "public-mcp-contract",
@@ -155,7 +259,15 @@
       "note": "Public MCP contract name. Workspace policy governs tool access and execution.",
       "market": "internal",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "public-mcp-contract",
@@ -166,7 +278,15 @@
       "note": "Public MCP contract name. Workspace policy governs tool access and execution.",
       "market": "internal",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "public-mcp-contract",
@@ -177,7 +297,15 @@
       "note": "Public MCP contract name. Workspace policy governs tool access and execution.",
       "market": "internal",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "public-mcp-contract",
@@ -188,7 +316,15 @@
       "note": "Public MCP contract name. Workspace policy governs tool access and execution.",
       "market": "internal",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "public-mcp-contract",
@@ -199,7 +335,15 @@
       "note": "Public MCP contract name. Workspace policy governs tool access and execution.",
       "market": "internal",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "public-mcp-contract",
@@ -210,7 +354,15 @@
       "note": "Public MCP contract name. Workspace policy governs tool access and execution.",
       "market": "internal",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "public-mcp-contract",
@@ -221,7 +373,15 @@
       "note": "Public MCP contract name. Workspace policy governs tool access and execution.",
       "market": "internal",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "public-mcp-contract",
@@ -232,7 +392,15 @@
       "note": "Public MCP contract name. Workspace policy governs tool access and execution.",
       "market": "internal",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "public-mcp-contract",
@@ -243,7 +411,15 @@
       "note": "Public MCP contract name. Workspace policy governs tool access and execution.",
       "market": "internal",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "public-mcp-contract",
@@ -254,7 +430,15 @@
       "note": "Public MCP contract name. Workspace policy governs tool access and execution.",
       "market": "internal",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "public-mcp-contract",
@@ -265,7 +449,15 @@
       "note": "Public MCP contract name. Workspace policy governs tool access and execution.",
       "market": "internal",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "public-mcp-contract",
@@ -276,7 +468,15 @@
       "note": "Public MCP contract name. Workspace policy governs tool access and execution.",
       "market": "internal",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "public-mcp-contract",
@@ -287,7 +487,15 @@
       "note": "Public MCP contract name. Workspace policy governs tool access and execution.",
       "market": "internal",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "public-mcp-contract",
@@ -298,7 +506,15 @@
       "note": "Public MCP contract name. Workspace policy governs tool access and execution.",
       "market": "internal",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "public-mcp-contract",
@@ -309,7 +525,15 @@
       "note": "Public MCP contract name. Workspace policy governs tool access and execution.",
       "market": "internal",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     },
     {
       "source": "public-mcp-contract",
@@ -320,7 +544,15 @@
       "note": "Public MCP contract name. Workspace policy governs tool access and execution.",
       "market": "internal",
       "published": true,
-      "connected": false
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     }
   ]
 }

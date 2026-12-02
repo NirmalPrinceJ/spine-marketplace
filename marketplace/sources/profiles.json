@@ -1,0 +1,49 @@
+{
+  "version": "spine-marketplace-profiles.v1",
+  "note": "Discovery availability by consumption profile, using the canonical runtime profile identifiers development, customer_zero and external. A profile decides which catalog listings an audience can discover. It never grants installation, authorization, activation or execution; One Auth and Platform own those decisions.",
+  "canonical": {
+    "contract": "SpineInnovTech/spineworkspace-live · apps/docs/_archive/architecture/RUNTIME_PROFILE_AND_ENTRY_CHANNEL_CONTRACT.mdx",
+    "identifiers": ["development", "customer_zero", "external"],
+    "notModelled": [
+      "entryChannel (connected_tool | mcp_workbench | plugin_host) is an orthogonal axis, not catalog membership",
+      "surface (dev | test | prod) is a deployment axis, not catalog membership"
+    ],
+    "drift": "packages/types/src/handoff.ts still encodes tenant_class as customer_zero | external. This catalog projects the three-profile runtime axis, not that two-value field."
+  },
+  "profiles": [
+    {
+      "id": "development",
+      "name": "Developer",
+      "audience": "Builds, maintains, deploys and operates the Spine ecosystem.",
+      "environment": "dev",
+      "credentialScope": "engineering",
+      "releaseChannels": ["experimental", "preview", "stable"]
+    },
+    {
+      "id": "customer_zero",
+      "name": "Customer Zero",
+      "audience": "Spine InnovTech operating its own business on Spine Workspace to validate the customer experience.",
+      "environment": "production",
+      "credentialScope": "internal-business",
+      "releaseChannels": ["preview", "stable"]
+    },
+    {
+      "id": "external",
+      "name": "External Customer",
+      "audience": "An independently onboarded organization consuming published Platform capabilities and its own integrations.",
+      "environment": "production",
+      "credentialScope": "customer",
+      "releaseChannels": ["stable"]
+    }
+  ],
+  "defaults": {
+    "profiles": ["development", "customer_zero", "external"],
+    "reason": "A published listing is discoverable by every profile until a listing is explicitly restricted to fewer."
+  },
+  "overrides": {
+    "tenant-mcp-pool": {
+      "profiles": ["development"],
+      "reason": "Shared Platform infrastructure for tenant-scoped MCP registration and access, not a customer-installable capability. Organizations reach their own pool through Platform, never by installing this listing."
+    }
+  }
+}
