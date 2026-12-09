@@ -15,8 +15,11 @@ const routeLabels = {
 };
 
 // Builds a Claude Code plugin marketplace with the Spine Network MCP plugin and one
-// skill plugin per external connector. Connector plugins depend on spine-network, so
-// every installed connector shares the single Spine Network MCP connection.
+// skill plugin per connector the Platform can connect today. Connector plugins depend on
+// spine-network, so every installed connector shares the single Spine Network MCP connection.
+// Discovery listings without a connection route stay in the web catalog only: a plugin in a
+// host's directory reads as "this works". A connector gains its plugin on the first sync after
+// the Gateway publishes a route for it, and loses it if the route is withdrawn.
 export function buildClaudeMarketplace({ connectors, networkSource, tools }) {
   const files = new Map();
   const toolSet = new Set(tools);
@@ -29,14 +32,14 @@ export function buildClaudeMarketplace({ connectors, networkSource, tools }) {
     tags: ["spine", "mcp", "connectors"],
   }];
 
-  for (const connector of [...connectors].sort((a, b) => a.id.localeCompare(b.id))) {
+  const connectable = connectors.filter((connector) => connector.availability === "available");
+  for (const connector of connectable.sort((a, b) => a.id.localeCompare(b.id))) {
+    assert(connector.routes.length > 0, `Connectable connector without a route: ${connector.id}`);
     const name = `spine-${connector.id}`;
     assert.match(name, pluginNamePattern, `Invalid Claude plugin name: ${name}`);
     const dir = `plugins/${connector.id}`;
-    const available = connector.availability === "available";
-    const description = available
-      ? `Work with ${connector.name} (${connector.category}) through Spine Workspace connectors and Spine Network MCP.`
-      : `${connector.name} (${connector.category}) Spine Workspace listing. The connection route is not available yet.`;
+    const description =
+      `Work with ${connector.name} (${connector.category}) through Spine Workspace connectors and Spine Network MCP.`;
 
     files.set(`${dir}/.claude-plugin/plugin.json`, json({
       name,
@@ -73,7 +76,7 @@ export function buildClaudeMarketplace({ connectors, networkSource, tools }) {
   files.set(claudeMarketplacePath, json({
     $schema: "https://json.schemastore.org/claude-code-marketplace.json",
     name: claudeMarketplaceName,
-    description: "Spine Workspace connectors for Claude Code. Install spine-network, then the connector plugins your team uses.",
+    description: "Spine Workspace connectors you can connect today. Install spine-network, then the connector plugins your team uses.",
     owner: author,
     plugins,
   }));
@@ -83,12 +86,8 @@ export function buildClaudeMarketplace({ connectors, networkSource, tools }) {
 function skill(connector, tools) {
   const use = (...names) => names.filter((name) => tools.has(name)).map((name) => `\`${name}\``).join(", ");
   const reads = connector.reads?.length ? connector.reads.join(", ") : null;
-  const routes = connector.routes.length
-    ? connector.routes.map((route) => `- ${routeLabels[route] ?? route}`).join("\n")
-    : "- None yet. The Platform has not published a connection route for this connector.";
-  const description = connector.availability === "available"
-    ? `Use when the user asks about ${connector.name} data, records, changes or actions in Spine Workspace${reads ? ` (for example ${reads.toLowerCase()})` : ""}.`
-    : `Use when the user asks about connecting or using ${connector.name} in Spine Workspace. It is listed but not available to connect yet.`;
+  const routes = connector.routes.map((route) => `- ${routeLabels[route] ?? route}`).join("\n");
+  const description = `Use when the user asks about ${connector.name} data, records, changes or actions in Spine Workspace${reads ? ` (for example ${reads.toLowerCase()})` : ""}.`;
 
   return `---
 name: ${connector.id}
@@ -103,7 +102,7 @@ ${connector.name} is a Spine Workspace **${connector.category}** connector${conn
 |---|---|
 | Catalog ID | \`${connector.id}\` |
 | Platform ID | \`${connector.platformId ?? connector.id}\` |
-| Availability | ${connector.availability === "available" ? "Available" : "Not available yet"} |
+| Availability | Available |
 | Live read | ${connector.liveRead ? "Yes" : "No"} |${reads ? `\n| Reads | ${reads} |` : ""}${connector.domains?.length ? `\n| Domains | ${connector.domains.join(", ")} |` : ""}
 
 Connection routes:
@@ -119,9 +118,7 @@ This plugin depends on the \`${networkPluginName}\` plugin, which provides the S
 3. To change anything in ${connector.name}, call ${use("get_available_actions")}, then ${use("prepare_action")}, and leave the decision to the user through ${use("approve_action")}. Never approve on the user's behalf.
 4. Record outcomes and evidence with ${use("store_in_spine", "get_evidence")} so the Work can be resumed.
 
-${connector.availability === "available"
-    ? `If a tool reports that ${connector.name} is not connected, tell the user to connect it in Spine Workspace (Connections, signed in through One Auth).`
-    : `${connector.name} cannot be connected yet because the Platform has no connection route for it. If a tool reports that it is not connected, tell the user it is listed but not available yet, and do not send them to Connections to set it up.`} Connection state, permissions and approvals belong to the Platform; this catalog entry does not mean the workspace has ${connector.name} connected.
+If a tool reports that ${connector.name} is not connected, tell the user to connect it in Spine Workspace (Connections, signed in through One Auth). Connection state, permissions and approvals belong to the Platform; this catalog entry does not mean the workspace has ${connector.name} connected.
 `;
 }
 

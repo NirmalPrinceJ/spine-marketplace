@@ -18,7 +18,7 @@
   },
   "provenance": {
     "algorithm": "sha256",
-    "catalogChecksum": "sha256:8f8a0f7b5df3aba664b6b790e5e0da913e6af520e31d5b1d95813490b2428813",
+    "catalogChecksum": "sha256:eddeaec0b19fb5b6f2ef508384a0646fe0bb5c674a407406f6ab0fbe5af4b858",
     "gatewaySource": "https://gateway.spineworkspace.com/api/v1/connectors/catalog",
     "mcpRevision": "f9cd42b622a6b75c3e6a73a72c94dbff0c18e7ce",
     "artifacts": {
@@ -26,7 +26,7 @@
       "internal": "sha256:c684fb29eeea5a0566804e85d0e945540f6c2912d4e6d2f85dcec62cd2695dbe",
       "distribution": "sha256:8ffc55f919849af5724a492435c482251ec0e202a0fe3e45cd696ea282176aea",
       "domainPacks": "sha256:4e2cada384da1f3f43b1f79b02159dd6b60170d8470154aab201a7cfdccb6a49",
-      "claudeMarketplace": "sha256:36121526a780af9e6e11a7051672f23789f0361e3c001db9dc4d9c15a2c13b33",
+      "claudeMarketplace": "sha256:2a7b438f1dd1cd359a682616ce2825d280c24c9e1af10099015c7c5cd80cdd2f",
       "profilesIndex": "sha256:1b9310ae259b3a67c909547e7070e6184c413842f42c8244375e712062e1ec5b",
       "profilesDevelopment": "sha256:d00351e6026d23147a7fe7a913ecc03c34fa20ad812fb04374ac7e0e8877a991",
       "profilesCustomerZero": "sha256:acf697356f3bbefde401366755bb1eaee1ba73ec47e625aa6ae4b5801acc0e36",
@@ -57,7 +57,7 @@
     "domainPacks": 13,
     "domainSkills": 60,
     "domainWorkflows": 47,
-    "claudePlugins": 381,
+    "claudePlugins": 129,
     "profiles": {
       "development": 1083,
       "customer_zero": 1082,

@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import { createHash } from "node:crypto";
-import { existsSync, readFileSync } from "node:fs";
+import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import test from "node:test";
 import {
@@ -115,7 +115,7 @@ test("catalog.json carries verified SHA-256 provenance checksums and runtime com
   assert.equal(catalog.provenance.artifacts.claudeMarketplace, digest(catalog.claudeMarketplace));
 });
 
-test("Claude marketplace lists every connector as a plugin that depends on Spine Network", () => {
+test("Claude marketplace lists every connectable connector as a plugin that depends on Spine Network", () => {
   const market = read(".claude-plugin/marketplace.json");
   assert.equal(market.name, "spineworkspace");
   const [network, ...connectors] = market.plugins;
@@ -123,18 +123,23 @@ test("Claude marketplace lists every connector as a plugin that depends on Spine
   assert.equal(read(`${network.source}/.claude-plugin/plugin.json`).name, network.name);
   assert.deepEqual(read(`${network.source}/.mcp.json`).mcpServers.spine, { type: "http", url: mcpEndpoint });
   const { shelves } = read("marketplace/external/marketplace.json");
-  const expected = shelves.flatMap((shelf) => shelf.packages)
-    .filter((pkg) => pkg.kind === "connector").map(({ id }) => id).sort();
-  assert.deepEqual(connectors.map((plugin) => plugin.metadata.catalogId).sort(), expected);
+  const listed = shelves.flatMap((shelf) => shelf.packages).filter((pkg) => pkg.kind === "connector");
+  const connectable = listed.filter((pkg) => pkg.availability === "available").map(({ id }) => id).sort();
+  assert(connectable.length > 0 && connectable.length < listed.length);
+  assert.deepEqual(connectors.map((plugin) => plugin.metadata.catalogId).sort(), connectable);
+  assert.deepEqual(readdirSync(join(root, "plugins")).sort(), connectable, "plugins/ holds only connectable connectors");
   for (const plugin of connectors) {
     const id = plugin.metadata.catalogId;
     assert.equal(plugin.name, `spine-${id}`);
     assert.equal(plugin.source, `./plugins/${id}`);
     assert.deepEqual(plugin.dependencies, ["spine-network"]);
+    assert.equal(plugin.metadata.availability, "available", id);
+    assert(plugin.metadata.routes.length > 0, `${id} needs a connection route`);
     assert.equal(read(`plugins/${id}/.claude-plugin/plugin.json`).name, plugin.name);
     assert(!existsSync(join(root, `plugins/${id}/.mcp.json`)), `${id} must reuse the shared MCP server`);
     const skill = readFileSync(join(root, `plugins/${id}/skills/${id}/SKILL.md`), "utf8");
     assert.match(skill, new RegExp(`^---\\nname: ${id}\\ndescription: "`, "u"));
-    assert.equal(skill.includes("connect it in Spine Workspace"), plugin.metadata.availability === "available", id);
+    assert(skill.includes("connect it in Spine Workspace"), id);
+    assert(!skill.includes("not available yet"), id);
   }
 });
