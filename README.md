@@ -11,7 +11,7 @@ Public discovery catalog and distribution packages for Spine Workspace. Start wi
 | Live status | Which listings have a passing live probe and may be installed | [Live status](marketplace/live-status.json) |
 | AI providers | Candidate inference providers, with no credential held and no capability asserted | [AI providers](marketplace/external/ai-providers.json) |
 | AI models | Model inventory synced from a public provider catalog, with provenance and digest | [AI models](marketplace/external/ai-models.json) |
-| Claude Code marketplace | The Spine Network plugin and one plugin for each Spine Workspace connector | [Claude marketplace](.claude-plugin/marketplace.json) |
+| Claude Code marketplace | The Spine Network plugin and one plugin for each connector the Platform can connect today | [Claude marketplace](.claude-plugin/marketplace.json) |
 
 The Platform Gateway supplies the public app, AI host, third-party MCP, accelerator, and bundle inventories. The repository maintains editorial shelves and adds discovery entries for Spine packages. One Auth and the Platform connection registry own identity, installation, authorization, and account state. [Public Gateway catalog](https://gateway.spineworkspace.com/api/v1/connectors/catalog)
 
@@ -108,7 +108,7 @@ Use `https://mcp.spineworkspace.com/mcp` with Streamable HTTP and OAuth. Add the
 
 ## Claude Code marketplace
 
-This repository is a Claude Code plugin marketplace named `spineworkspace`. It lists the `spine-network` plugin and one plugin per Spine Workspace connector: every `connector` listing on the external shelves, including connectors whose route is not available yet.
+This repository is a Claude Code plugin marketplace named `spineworkspace`. It lists the `spine-network` plugin and one plugin for each connectable connector: every `connector` listing on the external shelves whose `availability` is `available`, which means the Gateway publishes at least one connection route for it. Connectors whose route is not available yet stay in the web catalog only, because a plugin in Claude's directory reads as something that works.
 
 ```bash
 claude plugin marketplace add NirmalPrinceJ/spine-marketplace
@@ -118,6 +118,7 @@ claude plugin install spine-hubspot@spineworkspace   # any connector: spine-<cat
 
 - Each connector plugin is `plugins/<catalog id>/` with one skill that tells Claude how to reach that connector through the Spine Network MCP tools and the human approval step.
 - Connector plugins declare `spine-network` as a dependency, so installing one installs the shared MCP server. They carry no MCP server of their own, so every connector uses the same One Auth connection.
+- A connector gains its plugin on the first catalog sync after the Gateway publishes a route for it, and loses the plugin if the route is withdrawn. `npm run generate` removes plugin files the catalog no longer produces.
 - Inside a session, `/plugin marketplace add NirmalPrinceJ/spine-marketplace` and `/plugin` do the same thing.
 
 The marketplace and plugins are generated from the catalog by `npm run generate`. Do not edit `.claude-plugin/` or `plugins/` by hand. Run `claude plugin validate .` to check them with Claude Code.

@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import { createHash } from "node:crypto";
-import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
+import { existsSync, mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import Ajv from "ajv/dist/2020.js";
 import { buildAppShelves } from "./app-shelves.mjs";
@@ -271,17 +271,29 @@ for (const [path, content] of files) {
     writeFileSync(target, content);
   }
 }
+// These directories hold generated files only. Generating removes any file the catalog no
+// longer produces (for example a Claude plugin whose connector lost its route); checking reports it.
 for (const dir of ["marketplace/external", "marketplace/internal", "marketplace/profiles", "distribution", "plugins", ".claude-plugin"]) {
   if (!existsSync(join(root, dir))) continue;
   for (const entry of readdirSync(join(root, dir), { recursive: true, withFileTypes: true })) {
     if (entry.isFile()) {
       const path = join(entry.parentPath, entry.name).slice(root.length).replaceAll("\\", "/");
-      if (!files.has(path)) stale.push(path);
+      if (files.has(path)) continue;
+      if (mode === "--check") stale.push(path);
+      else rmSync(join(root, path));
     }
   }
+  if (mode !== "--check") removeEmptyDirectories(join(root, dir));
 }
 assert.equal(stale.length, 0, `Missing, stale or unexpected catalog files:\n${stale.join("\n")}`);
 console.log(`${mode === "--check" ? "Verified" : "Generated"} ${externalCount} external listings, ${internalPackages.length} internal listings, ${distribution.length} distribution packages and ${claudeMarketplace.plugins.length} Claude plugins.`);
+
+function removeEmptyDirectories(dir) {
+  for (const entry of readdirSync(dir, { withFileTypes: true })) {
+    if (entry.isDirectory()) removeEmptyDirectories(join(dir, entry.name));
+  }
+  if (readdirSync(dir).length === 0) rmSync(dir, { recursive: true });
+}
 
 function gatewayGroup(id, name, file, kind, rows, note) {
   return {
